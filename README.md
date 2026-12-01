@@ -23,7 +23,13 @@ then open http://localhost:8000.
 
 ## Ask tab
 
-Typed questions go to OpenAI. Paste your OpenAI key in the **Your OpenAI key** box on the Ask tab each time you use it. The key stays in that browser tab only; it is never saved or sent anywhere except OpenAI. The five suggested questions work without a key.
+Typed questions go to OpenAI. Paste your OpenAI key in the **Your OpenAI key** box on the Ask tab each time you use it. The key stays in that browser tab only; it is never saved or sent anywhere except OpenAI. The eleven suggested questions work without a key.
+
+## Demo, links and print
+
+- **Demo** in the header walks through five screens: Overview, a DMart opening, the map, a voice note and Ask. Adding `#demo` to the address starts it on open.
+- **Share** copies a link to the exact view: tab, period, filters and the opening or note on screen.
+- **Print** gives a clean page; choose Save as PDF to send it.
 
 ## What is inside
 

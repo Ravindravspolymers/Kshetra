@@ -1,9 +1,3 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>html{color-scheme:light;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}body{margin:0;font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Kshetra Sales</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,10 +110,27 @@ svg text{font:var(--s) Geist,system-ui,sans-serif;fill:var(--mute);paint-order:s
 .soon p{max-width:52ch;margin:0 auto;font-size:var(--m)}
 .soon button{all:unset;cursor:pointer;margin-top:22px;background:var(--acc);color:light-dark(#fff,#0c100e);padding:11px 22px;border-radius:999px;font-size:var(--m);font-weight:500}
 footer{padding-block:28px 40px;font-size:var(--s);color:var(--mute)}
+.ins .so{display:block;color:var(--mute);margin-top:3px}.nxh{margin-top:22px}.nx{list-style:none}
 @media(max-width:600px){.top{gap:12px}.logo span{display:none}.panel{padding:18px 16px 14px}.row{grid-template-columns:minmax(78px,32%) 1fr auto;gap:8px}
  .sheet{left:0!important;right:0;top:auto!important;bottom:0;width:auto;border-radius:20px 20px 0 0;max-height:75vh;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
  .scrim{background:rgb(0 0 0/.3)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+nav button .s{display:none}
+.tools{display:flex;gap:2px;flex:none}.tools button{all:unset;cursor:pointer;font-size:var(--s);color:var(--mute);padding:7px 10px;border-radius:999px}.tools button:hover{color:var(--ink);background:var(--soft)}
+.demo{position:fixed;left:50%;transform:translateX(-50%);bottom:20px;z-index:35;display:flex;gap:8px;align-items:center;background:var(--ink);color:var(--bg);padding:8px 8px 8px 16px;border-radius:14px;width:max-content;max-width:min(600px,calc(100vw - 32px));box-shadow:0 12px 32px rgb(0 0 0/.22);font-size:var(--s);line-height:1.35}
+.demo[hidden]{display:none}.demo button{all:unset;cursor:pointer;font-weight:600;padding:10px 14px;border-radius:10px;background:var(--acc);color:#fff;flex:none}.demo #demoX{background:transparent;color:inherit;padding:10px}
+.about{margin-top:10px}.about summary{cursor:pointer;color:var(--acc);display:inline}.about p{margin:8px 0 0;max-width:72ch}
+@media print{nav,.tools,.demo,.filters #reset,.leaflet-control-container,.more-btn,.card .dt,.how summary::after{display:none!important}header{position:static;backdrop-filter:none;-webkit-backdrop-filter:none;background:none}.filters{-webkit-mask-image:none;mask-image:none;flex-wrap:wrap}body{padding:0}.panel,.card,.kpis{break-inside:avoid}}
+details.how summary{cursor:pointer;list-style:none}details.how summary::-webkit-details-marker{display:none}details.how summary::after{content:" More";color:var(--acc);font-weight:500}details.how[open] summary::after{content:""}details.how[open] summary{margin-bottom:6px}
+.fnote{font-size:var(--s);color:var(--mute);white-space:nowrap}
+@media(max-width:600px){header{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--bg)}
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:30;margin:0;gap:0;justify-content:space-around;background:var(--bg);border-top:1px solid var(--line);padding:4px 2px calc(4px + env(safe-area-inset-bottom,0px))}
+  nav button{flex:1;text-align:center;font-size:var(--s);padding:0 2px;min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:10px}
+  nav button .l{display:none}nav button .s{display:inline}
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}
+  .filters{-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent);padding-right:48px}
+  .pop .tbl,.more .tbl{font-size:var(--m)}.tools{margin-left:auto}.demo{bottom:calc(68px + env(safe-area-inset-bottom,0px))}}
+@media(pointer:coarse){.pill{height:44px}.more-btn,#reset{min-height:44px;box-sizing:border-box}.mleg button,.sheet button{min-height:44px}}
 .ck{display:flex;align-items:center;gap:10px;padding:9px 10px;font-size:var(--m);border-radius:10px;cursor:pointer}
 .ck:hover{background:var(--soft)}
 .ck input{width:18px;height:18px;margin:0;accent-color:var(--acc);flex:none}
@@ -162,8 +173,6 @@ footer{padding-block:28px 40px;font-size:var(--s);color:var(--mute)}
 .ans .tscroll{margin:10px 0}.ans .src,.qa .src{font-size:var(--s);color:var(--mute);margin-top:8px}
 .ans .wait{color:var(--mute)}
 </style>
-</head>
-<body>
 <style>
 .fyh{display:flex;justify-content:space-between;align-items:center;margin:8px 4px 2px 12px}
 .fyh h4{margin:0}
@@ -271,13 +280,14 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
   <div class="wrap top">
     <div class="logo"><i></i><b>Kshetra</b><span>Integrated sales</span></div>
     <nav id="nav" aria-label="Sections">
-      <button aria-current="page" data-t="Overview">Overview</button>
-      <button data-t="Sales">Sales</button>
-      <button data-t="Map & catchments">Map &amp; catchments</button>
-      <button data-t="Cannibalisation">Cannibalisation</button>
-      <button data-t="Field intel">Field intel</button>
-      <button data-t="Ask">Ask</button>
+      <button aria-current="page" data-t="Overview"><span class="l">Overview</span><span class="s">Overview</span></button>
+      <button data-t="Sales"><span class="l">Sales</span><span class="s">Sales</span></button>
+      <button data-t="Map & catchments"><span class="l">Map &amp; catchments</span><span class="s">Map</span></button>
+      <button data-t="Cannibalisation"><span class="l">Cannibalisation</span><span class="s">Openings</span></button>
+      <button data-t="Field intel"><span class="l">Field intel</span><span class="s">Field</span></button>
+      <button data-t="Ask"><span class="l">Ask</span><span class="s">Ask</span></button>
     </nav>
+    <div class="tools"><button id="shareB" title="Copy a link to this view">Share</button><button id="printB">Print</button><button id="demoB">Demo</button></div>
   </div>
   <div class="wrap filters" id="filters">
     <button class="pill" id="pPer" aria-haspopup="dialog"><span>Period</span><b id="perLab">Q4 FY23</b></button>
@@ -285,15 +295,17 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
     <button class="pill" id="pCh" aria-haspopup="dialog"><span>Channel</span><b id="chLab">All channels</b></button>
     <label class="pill"><span>Catchment</span><select id="fStore"><option value="all">All catchments</option></select></label>
     <button id="reset" hidden>Reset</button>
+    <span class="fnote" id="fNote" hidden>Each opening uses its own first 12 months; only Brand applies here.</span>
   </div>
 </header>
 <div class="scrim" id="scrim" hidden></div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Choose period" hidden></div>
+<div class="demo" id="demo" role="status" hidden><span id="demoT"></span><button id="demoN">Next</button><button id="demoX" aria-label="End the demo">×</button></div>
 
 <div id="load" class="wrap">Loading sales…</div>
 <main id="overview" class="wrap" hidden>
   <section class="hero">
-    <div class="sample"><i></i><span>Each catchment is the ring around one of our 25 DMart stores: 3 km in the city, 5 km on the edge, 10 km in the towns. Data from April 2019 to March 2023, always against the same period last year.</span></div>
+    <div class="sample"><i></i><span>Each catchment is the ring around one of the 25 DMart stores we supply: 3 km in the city, 5 km on the edge, 10 km in the towns. Data from April 2019 to March 2023, always against the same period last year.</span></div>
     <h1 id="h1"></h1><p class="sub" id="sub"></p></section>
   <section class="kpis" id="kpis"></section>
   <section class="grid2 main">
@@ -303,7 +315,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
       <div class="legend" id="legend"></div>
       <div class="fig" id="fig"><svg id="chart" role="img" aria-label="Monthly sales by channel"></svg><div class="tip" id="tip"></div></div>
     </div>
-    <div class="panel"><h2>What changed</h2><ul class="ins" id="ins"></ul></div>
+    <div class="panel"><h2>What changed</h2><ul class="ins" id="ins"></ul><h2 class="nxh">Needs you this quarter</h2><ol class="ins nx" id="nx"></ol></div>
   </section>
   <section class="grid2 pair">
     <div class="panel">
@@ -321,7 +333,8 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
       <div class="rows" id="brands"></div>
     </div>
   </section>
-  <footer>Kshetra, from the Sanskrit for a field or territory. Data April 2019 to March 2023; every comparison is against the same period last year.</footer>
+  <footer>Kshetra, from the Sanskrit for a field or territory. Data April 2019 to March 2023; every comparison is against the same period last year.
+    <details class="about"><summary>About the data</summary><p>DMart sales are real store-level sell-out, with the company and brand names changed. The other modern trade accounts, kiranas, e-com apps, field team and voice notes are modelled around them to show how the views work together. Population comes from WorldPop; households use the NFHS-5 household size for each district.</p></details></footer>
 </main>
 
 <main id="sales" class="wrap" hidden>
@@ -351,7 +364,8 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
       <div class="fig" id="mFig"><svg id="mChart" role="img" aria-label="Monthly sales by channel"></svg><div class="tip" id="mTip"></div></div>
     </div>
   </section>
-  <footer>Category share uses DMart's own category totals, so it covers DMart only. Sales cover every channel you pick.</footer>
+  <section class="panel"><h2>Field team: kiranas by DSR</h2><p class="note" id="teamNote"></p><div class="rhead" id="teamHead"></div><div class="rows" id="team"></div><button class="more-btn" id="teamMore" hidden></button></section>
+  <footer>Category share uses DMart's own category totals, so it covers DMart only; other brands are the rest of the category there. Sales cover every channel you pick.</footer>
 </main>
 
 <main id="map" class="wrap" hidden>
@@ -369,7 +383,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
 </main>
 
 <main id="can" class="wrap" hidden>
-  <section class="hero"><h1 id="cH1"></h1><p class="sub" id="cSub"></p><p class="how"><b>How to read this tab.</b> When a new DMart opens, part of what it sells of our brands is new business and part is taken from our older DMarts and the kiranas we serve nearby. Pick an opening to see that split for its first 12 months, or draw your own area on the map.</p></section>
+  <section class="hero"><h1 id="cH1"></h1><p class="sub" id="cSub"></p><details class="how"><summary><b>How to read this tab:</b> how much of a new DMart’s sales came out of our existing outlets.</summary>When a new DMart opens, part of what it sells of our brands is new business and part is taken from our older DMarts and the kiranas we serve nearby. Pick an opening to see that split for its first 12 months, or draw your own area on the map. Only the Brand filter applies here.</details></section>
   <section class="grid2 main" style="margin-top:0">
     <div class="panel"><div class="lmap cmap" id="cmap" role="region" aria-label="Map of the opening and the catchments it touched"></div><p class="lcap" id="lcap" hidden>Step 2 of 3: tap the map where the centre of your area should go.</p>
       <div class="actl" id="cAreaCtl" hidden>
@@ -383,11 +397,11 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
     <div class="panel"><h2>Where its sales came from</h2><p class="note" id="cNote"></p><div id="cBody"></div></div>
     <div class="panel" id="cChartP"><h2>Growth vs a year earlier, month by month</h2><p class="note" id="cChNote"></p><div class="legend" id="cLeg"></div><div class="fig" id="cFig"><svg id="cChart" role="img" aria-label="Monthly growth of the affected stores against peers"></svg><div class="tip" id="cTip"></div></div></div>
   </section>
-  <footer>Each DMart opening is judged over its first year against the same months a year earlier. Peers are catchments more than 8 km away with no new DMart within 5 km, so seasons, prices and COVID wash out and the gap is the opening's own effect.</footer>
+  <footer>Each DMart opening is judged over its first year against the same months a year earlier. Nearby means two DMart rings touch or overlap. Peers are catchments more than 8 km away whose rings no new DMart touched, so seasons, prices and COVID wash out and the gap is the opening's own effect.</footer>
 </main>
 
 <main id="fi" class="wrap" hidden>
-  <section class="hero"><h1 id="fH1"></h1><p class="sub" id="fSub"></p><p class="how"><b>How to read this tab.</b> Each dot is a voice note a salesman sent from his beat, placed on the month he sent it. Tap a note to play it, read what he said and see what our sales did in the 3 months after it, against the same months a year earlier.</p></section>
+  <section class="hero"><h1 id="fH1"></h1><p class="sub" id="fSub"></p><details class="how"><summary><b>How to read this tab:</b> did sales move the way the salesman said?</summary>Each dot is a voice note a salesman sent from his beat, placed on the month he sent it. Tap a note to play it, read what he said and see what our sales did in the 3 months after it, against the same months a year earlier. The filters don’t apply here.</details></section>
   <section class="panel"><div class="shead"><h2>Notes over time</h2><div class="legend" id="fLeg" style="margin-top:0"></div></div><div class="fig" id="fTL"><svg id="fTLs" role="img" aria-label="Voice notes by month and kind"></svg></div></section>
   <section class="grid2 main">
     <div class="panel" id="fCard">
@@ -405,7 +419,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
 
 
 <main id="ask" class="wrap" hidden>
-  <section class="hero"><h1>Ask Kshetra</h1><p class="sub">Ask about sales, channels, catchments, brands or field notes. The answer comes first, with the numbers in a table.</p><p class="how"><b>How to use this tab.</b> Tap a question for an instant answer, or type your own. Typed questions need your OpenAI key, which stays in this page only while it is open and is sent to OpenAI alone.</p></section>
+  <section class="hero"><h1>Ask Kshetra</h1><p class="sub">Ask about sales, channels, catchments, brands or field notes. The answer comes first, with the numbers in a table.</p><details class="how"><summary><b>How to use this tab:</b> tap a question, or type your own.</summary>Instant answers are worked out on the page. Typed questions need your OpenAI key, which stays in this page only while it is open and is sent to OpenAI alone. Answers cover all brands, channels and catchments; the filters on other tabs don’t apply here.</details></section>
   <section class="grid2 main">
     <div class="panel"><h2>Answers</h2><div id="aLog"></div><form id="aForm" class="aform" autocomplete="off"><input id="aQ" placeholder="Type a question, e.g. How did GT do in Hosur in FY22?" aria-label="Your question"><button type="submit" id="aGo">Ask</button></form><p class="note" id="aMsg"></p></div>
     <div class="panel"><h2>Try these</h2><div class="rows" id="aSug"></div>
@@ -422,11 +436,11 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const mLab=m=>MON[(m+3)%12]+' '+(2018+Math.floor((m+3)/12));
+const mLab=m=>MON[((m+3)%12+12)%12]+' '+(2018+Math.floor((m+3)/12));
 const fyOf=m=>19+Math.floor(m/12),qOf=m=>Math.floor((m%12)/3)+1;
 const CH=['Modern trade','General trade','E-com'],CV=['--mt','--gt','--qc'];
 const BD={'Kesar Gold':['soap and hand wash','Lux, Lifebuoy'],'Aura':['talc and deo','Fogg, Nivea'],'Sparkle':['liquid detergent','Surf Excel'],'Silken':['fabric softener','Comfort'],'Gleam':['dishwash liquid','Vim'],'Kavach':['hand wash','Dettol'],'Tulsi Pure':['herbal soap','Medimix'],'Nila':['lime soap','Hamam'],'Energo':['glucose drinks','Glucon-D']};
-const M0=12,M1=59,DEF={a:57,b:59,lab:'Q4 FY23',k:'q'};
+const M0=12,M1=59,DEF={a:57,b:59,lab:'Q4 FY23',k:'q'},PLAN=1.12;
 let D,R,MTA,ECA,per={...DEF},CS,sMode='per';
 const allCS=()=>({mt:new Set(MTA),gt:true,ec:new Set(ECA)});
 const fmt=v=>v>=100?'₹'+(v/100).toFixed(1)+' Cr':v>=1?'₹'+v.toFixed(1)+' L':'₹'+Math.round(v*100)+'k';
@@ -438,8 +452,18 @@ const cls=v=>!isFinite(v)||v>=0?'u':'d';
 const lyLab=p=>p.k=='m'?mLab(p.a-12):p.k=='y'?'FY'+(fyOf(p.a)-1):`Q${qOf(p.a)} FY${fyOf(p.a)-1}`;
 const km=(p,q)=>{const r=Math.PI/180,x=(q.lng-p.lng)*r*Math.cos((p.lat+q.lat)/2*r),y=(q.lat-p.lat)*r;return 6371*Math.hypot(x,y)};
 const list=a=>a.length>1?a.slice(0,-1).join(', ')+' and '+a.at(-1):a[0];
+// one rule for "nearby" on every tab: two DMart rings touch or overlap
+const ringsMeet=(p,q)=>km(p,q)<=p.r+q.r+1e-9;
+// kiranas we serve in catchment i, our offtake per outlet a month: the 12 months before its DMart opened (fewer when that runs before April 2018) against the 12 months to month b (from opening, if later)
+const kirBA=(i,bOk,b)=>{const k=D.cat[i],o=k.open,b0=Math.max(0,o-12),nb=o-b0,a0=Math.max(o,b-11),na=b-a0+1,f=r=>r.c==i&&r.ch==1&&bOk(r);
+  return {bf:nb>0?S(b0,o-1,f)/nb*1e5/k.out:null,af:b>=o?S(a0,b,f)/na*1e5/k.out:null,nb,na,b0,a0}};
+// growth on a lockdown base: Apr–Jun 2020 and Apr–Jun 2021
+const LOCK=[[24,26],[36,38]];
+const lockNote=p=>LOCK.some(([x,y])=>p.a-12<=y&&p.b-12>=x)?` ${lyLab(p)} had lockdown months, so growth on it runs high.`:LOCK.some(([x,y])=>p.a<=y&&p.b>=x)?` ${p.lab} had lockdown months, so growth runs low.`:'';
+const ptsTxt=v=>Math.abs(v)<.05?'flat':(v>=0?'+':'−')+Math.abs(v).toFixed(1)+' pts';
 // details popover: hover on a mouse, tap on a phone
 const HOVER=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const touchOut=(el,f)=>{let t;el.addEventListener('touchstart',()=>clearTimeout(t),{passive:true});el.addEventListener('touchend',()=>{clearTimeout(t);t=setTimeout(f,2500)},{passive:true})};
 const vsLY=v=>pct(v)+(isFinite(v)?' vs LY':'');
 const pop=document.createElement('div');pop.className='pop';pop.hidden=true;if(HOVER)pop.style.pointerEvents='none';document.body.appendChild(pop);
 let popFor=null;
@@ -469,8 +493,8 @@ function init(d){
   D.cat.forEach(k=>{k.gt=k.gt.map(x=>x/1e5)});
   $('fBrand').innerHTML='<option value="all">All brands</option>'+d.brands.map((b,i)=>`<option value="${i}">${esc(b)}</option>`).join('');
   const towns=[...new Set(d.cat.map(k=>k.town))];
-  $('fStore').innerHTML='<option value="all">All catchments</option>'+towns.map(t=>{const l=d.cat.map((k,i)=>[k,i]).filter(([k])=>k.town==t);return `<optgroup label="${esc(t)}">${l.length>1?`<option value="t:${esc(t)}">All ${esc(t)} catchments</option>`:''}${l.map(([k,i])=>`<option value="${i}">${esc(k.n)} · ${esc(k.a)}</option>`).join('')}</optgroup>`}).join('');
-  $('load').hidden=true;$('overview').hidden=false;render();
+  $('fStore').innerHTML='<option value="all">All catchments</option>'+towns.map(t=>{const l=d.cat.map((k,i)=>[k,i]).filter(([k])=>k.town==t);return `<optgroup label="${esc(t)}">${l.length>1?`<option value="t:${esc(t)}">All ${esc(t)} catchments</option>`:''}${l.map(([k,i])=>`<option value="${i}">${esc(k.a)} (${esc(k.n)})</option>`).join('')}</optgroup>`}).join('');
+  $('load').hidden=true;go(readState());
 }
 // selection helpers
 const accOn=a=>D.ch[a]==1?CS.gt:D.ch[a]==0?CS.mt.has(a):CS.ec.has(a);
@@ -500,7 +524,7 @@ sheet.addEventListener('change',e=>{const t=e.target;if(!t.dataset.g)return;cons
   if(g=='gt')CS.gt=t.checked;else if(k=='all')CS[g]=t.checked?new Set(g=='mt'?MTA:ECA):new Set();else t.checked?CS[g].add(+k):CS[g].delete(+k);
   if(!CS.mt.size&&!CS.gt&&!CS.ec.size)CS=old;sheet.innerHTML=chHTML();const f=sheet.querySelector(`[data-g="${g}"][data-k="${k}"]`);f&&f.focus();render()});
 
-const render=()=>{hidePop();TAB=="Sales"?renderSales():TAB=="Map & catchments"?renderMap():TAB=="Cannibalisation"?renderCan():TAB=="Field intel"?renderFi():renderOv()};
+const render=()=>{hidePop();TAB=="Sales"?renderSales():TAB=="Map & catchments"?renderMap():TAB=="Cannibalisation"?renderCan():TAB=="Field intel"?renderFi():renderOv();saveState()};
 function renderOv(){
   const fb=$('fBrand').value,fs=$('fStore').value,{a,b}=per,pa=a-12,pb=b-12,n=b-a+1,ly=lyLab(per);
   const st=fs=='all'?D.cat.map((_,i)=>i):fs.startsWith('t:')?D.cat.map((k,i)=>k.town==fs.slice(2)?i:-1).filter(i=>i>=0):[+fs],stS=new Set(st);
@@ -516,63 +540,71 @@ function renderOv(){
   const all3=[0,1,2].map(c=>S(a,b,r=>base(r)&&r.ch==c)),all3P=[0,1,2].map(c=>S(pa,pb,r=>base(r)&&r.ch==c));
   const aT=all3[0]+all3[1]+all3[2]||1,sh=all3.map(v=>v/aT),shP=all3P.map(v=>v/(all3P[0]+all3P[1]+all3P[2]||1));
   const outs=st.reduce((t,i)=>t+D.cat[i].out,0),gtO=v=>v*1e5/outs/n,nowO=gtO(all3[1]),lyO=gtO(all3P[1]);
-  const where=isAll?'':' in '+list(chs.map(c=>c==1?'GT':labC(c))),scope=st.length==1?` in ${D.cat[st[0]].n}`:'';
+  const where=isAll?'':' in '+list(chs.map(c=>c==1?'GT':labC(c))),scope=st.length==1?` in ${D.cat[st[0]].a} (${D.cat[st[0]].n})`:'';
   const head=(bName?bName+' sales':'Sales')+where;
   $('h1').textContent=tot?`${head}${scope} ${!isFinite(gr)?'started at':gr>2?'up '+(gr+1).toFixed(1)+'× to':Math.abs(gr)<.005?'flat at':gr>=0?'up '+Math.abs(gr*100).toFixed(0)+'% to':'down '+Math.abs(gr*100).toFixed(0)+'% to'} ${fmt(tot)} in ${per.lab}${isFinite(gr)?', against '+ly:''}.`:`No ${(bName?bName+' ':'')}sales${where}${scope} in ${per.lab}.`;
-  $('sub').textContent=`Of ${per.lab} sales, modern trade carries ${(sh[0]*100).toFixed(0)}% and GT ${(sh[1]*100).toFixed(0)}%${all3[2]?`; e-com is ${(sh[2]*100).toFixed(1)}%`:', and no dark store served these catchments yet'}.`;
+  $('sub').textContent=`Of ${per.lab} sales, modern trade carries ${(sh[0]*100).toFixed(0)}% and GT ${(sh[1]*100).toFixed(0)}%${all3[2]?`; e-com is ${(sh[2]*100).toFixed(1)}%`:', and no dark store served these catchments yet'}.${lockNote(per)}`;
   // KPI cards
-  const acc=x=>{const v=S(a,b,r=>base(r)&&r.a==x),has=S(a,b,r=>stS.has(r.c)&&r.a==x)>0,ok=new Set(st.filter(i=>{const f=firstM(r=>r.c==i&&r.a==x);return f!=null&&f<=pa}));return [v,S(a,b,r=>base(r)&&r.a==x&&ok.has(r.c)),S(pa,pb,r=>base(r)&&r.a==x&&ok.has(r.c)),has]};
+  const acc=x=>{const v=S(a,b,r=>base(r)&&r.a==x),has=S(a,b,r=>stS.has(r.c)&&r.a==x)>0,ok=new Set(st.filter(i=>{const f=x==0?D.cat[i].open:firstM(r=>r.c==i&&r.a==x);return f!=null&&(f<=pa-12||(x!=0&&f==0))}));return [v,S(a,b,r=>base(r)&&r.a==x&&ok.has(r.c)),S(pa,pb,r=>base(r)&&r.a==x&&ok.has(r.c)),has]};
   const mtAcc=MTA.map(acc),ecAcc=ECA.map(acc);
   let shCard;
   if(chs.length==1&&chs[0]==0&&!mf){const s1=[...CS.mt].reduce((x,k)=>x+mtAcc[MTA.indexOf(k)][0],0)/(all3[0]||1),s0=[...CS.mt].reduce((x,k)=>x+S(pa,pb,r=>base(r)&&r.a==k),0)/(all3P[0]||1);shCard=[labC(0)+' share of modern trade',s1,(s1-s0)*100]}
   else{const ci=chs.length==1?chs[0]:0;shCard=[CH[ci]+' share of sales',sh[ci],(sh[ci]-shP[ci])*100]}
+  const preDM=st.length==1&&D.cat[st[0]].open>b&&shCard[0].startsWith('Modern trade')&&!all3[0];
   const accRow=(x,[v,l,p,has],den)=>`<button data-ch="${x}" ${v?'':'disabled'}><span>${esc(D.acc[x])}</span><b>${v?(v/den*100).toFixed(0)+'% · '+fmt(v)+` <span class="${cls(yoy(l,p))}">${pct(yoy(l,p))}</span>`:has?'No sales':'No store here'}</b></button>`;
-  const opened=st.filter(i=>D.cat[i].open>=3),bef=opened.length==st.length&&opened.length?opened.reduce((t,i)=>{const k=D.cat[i],o=k.open;return t+S(o-3,o-1,r=>r.c==i&&r.ch==1&&bOk(r))/3*1e5},0)/outs:null;
+  const opened=st.filter(i=>D.cat[i].open>=3),bef=opened.length==st.length&&opened.length?opened.reduce((t,i)=>t+kirBA(i,bOk,b).bf*D.cat[i].out,0)/outs:null;
+  const scopeL=st.length==D.cat.length?'all catchments':st.length==1?D.cat[st[0]].a:fs.startsWith('t:')?fs.slice(2):st.length+' catchments';
   const ecM=all3[2]/n;
   $('kpis').innerHTML=[
-   `<div class="card" tabindex="0"><h3>${esc(bName?bName+' sales':isAll?'Total sales':'Sales')}${isAll?'':' · '+esc(chs.map(labC).join(', '))}</h3><div class="big">${fmt(tot)}</div><div class="delta"><b class="${cls(gr)}">${pct(gr,1)}</b> vs ${ly}</div>
-     <span class="dt">Split ▾</span><div class="more"><p class="mh">${esc(bName||'All brands')} by channel, all accounts</p>${chTable([0,1,2],all3,all3P,c=>CH[c])}</div></div>`,
-   `<div class="card" tabindex="0"><h3>${esc(shCard[0])}</h3><div class="big">${(shCard[1]*100).toFixed(0)}%</div><div class="delta"><b class="${cls(shCard[2])}">${shCard[2]>=0?'+':'−'}${Math.abs(shCard[2]).toFixed(1)} pts</b> vs ${ly}</div>
+   `<div class="card" tabindex="0"><h3>${esc(bName?bName+' sales':isAll?'Total sales':'Sales')}${isAll?'':' · '+esc(chs.map(labC).join(', '))}</h3><div class="big">${fmt(tot)}</div><div class="delta"><b class="${cls(gr)}">${pct(gr)}</b> vs ${ly}${totP>0?` · ${Math.round(tot/(totP*PLAN)*100)}% of plan`:''}</div>
+     <span class="dt">Split ▾</span><div class="more"><p class="mh">${esc(bName||'All brands')} by channel, all accounts</p>${chTable([0,1,2],all3,all3P,c=>CH[c])}<div class="f">Plan is ${esc(ly)} plus 12%, a working assumption until real targets are loaded.</div></div></div>`,
+   `<div class="card" tabindex="0"><h3>${esc(shCard[0])}</h3><div class="big">${preDM?'No DMart yet':(shCard[1]*100).toFixed(0)+'%'}</div><div class="delta">${preDM?`DMart opens here in ${mLab(D.cat[st[0]].open)}`:`<b class="${Math.abs(shCard[2])<.05?'':cls(shCard[2])}">${ptsTxt(shCard[2])}</b> vs ${ly}`}</div>
      <div class="split">${[0,1,2].map(c=>`<i style="width:${sh[c]*100}%;background:var(${CV[c]})"></i>`).join('')}</div><span class="dt">Accounts ▾</span>
-     <div class="more"><p class="mh">Each account's share of modern trade · ${esc(per.lab)} sales · growth vs ${esc(ly)}</p>${MTA.map((x,i)=>accRow(x,mtAcc[i],all3[0]||1)).join('')}<p>Growth counts only stores open a full year. Tap an account to see it alone; pick several from Channel.</p></div></div>`,
-   `<div class="card" tabindex="0"><h3>Store offtake per GT outlet</h3><div class="big">${fk(nowO)}<small> /month</small></div><div class="delta"><b class="${cls(nowO-lyO)}">${pct(yoy(nowO,lyO),1)}</b> vs ${ly}${bef?` · was ${fk(bef)} before DMart`:''}</div>
-     <span class="dt">Details ▾</span><div class="more"><div><span>Offtake per outlet, ${esc(ly)}</span><b>${fk(lyO)}</b></div><div><span>GT outlets we serve here</span><b>${outs.toLocaleString('en-IN')}</b></div><div><span>Kiranas in these catchments</span><b>${st.reduce((t,i)=>t+D.cat[i].kir,0).toLocaleString('en-IN')}</b></div><div><span>GT sales a month</span><b>${fmt(all3[1]/n)}</b></div><p>Our GT sales in ${esc(per.lab)} divided by outlets we serve, per month.</p></div></div>`,
+     <div class="more"><p class="mh">Each account's share of modern trade · ${esc(per.lab)} sales · growth vs ${esc(ly)}</p>${MTA.map((x,i)=>accRow(x,mtAcc[i],all3[0]||1)).join('')}<p>Growth counts only stores open a full year before ${esc(ly)}; newer ones show New. Tap an account to see it alone; pick several from Channel.</p></div></div>`,
+   `<div class="card" tabindex="0"><h3>Offtake per kirana · ${esc(scopeL)}</h3><div class="big">${fk(nowO)}<small> /month</small></div><div class="delta"><b class="${cls(nowO-lyO)}">${pct(yoy(nowO,lyO))}</b> vs ${ly}${bef?` · ${fk(bef)} in the year before DMart`:''}</div>
+     <span class="dt">Details ▾</span><div class="more"><div><span>Offtake per kirana, ${esc(ly)}</span><b>${fk(lyO)}</b></div><div><span>GT outlets we serve here</span><b>${outs.toLocaleString('en-IN')}</b></div><div><span>Kiranas in these catchments</span><b>${st.reduce((t,i)=>t+D.cat[i].kir,0).toLocaleString('en-IN')}</b></div><div><span>GT sales a month</span><b>${fmt(all3[1]/n)}</b></div><p>Our GT sales in ${esc(per.lab)} divided by the kiranas we serve, per month. “Year before DMart” averages the 12 months before each DMart opened.</p></div></div>`,
    `<div class="card" tabindex="0"><h3>E-com a month</h3><div class="big">${ecM?fmt(ecM):'Not live'}</div><div class="delta">${ecM?`<b class="${cls(yoy(all3[2],all3P[2]))}">${pct(yoy(all3[2],all3P[2]))}</b> vs ${ly} · ${(sh[2]*100).toFixed(1)}% of sales`:'No dark store serves these catchments yet'}</div>
-     <span class="dt">Apps ▾</span><div class="more">${ecM?`<p class="mh">Each app's share of e-com · ${esc(per.lab)} sales · growth vs ${esc(ly)}</p>`+ECA.map((x,i)=>accRow(x,ecAcc[i],all3[2])).join('')+'<p>Growth counts only catchments live a full year. Tap an app to see it alone.</p>':'<div><span>Swiggy Instamart from Aug 2020, Zepto from Nov 2021, Blinkit from Jan 2022, in the city catchments</span></div>'}</div></div>`].join('');
+     <span class="dt">Apps ▾</span><div class="more">${ecM?`<p class="mh">Each app's share of e-com · ${esc(per.lab)} sales · growth vs ${esc(ly)}</p>`+ECA.map((x,i)=>accRow(x,ecAcc[i],all3[2])).join('')+`<p>Growth counts only catchments live a full year before ${esc(ly)}; newer ones show New. Tap an app to see it alone.</p>`:'<div><span>Swiggy Instamart from Aug 2020, Zepto from Nov 2021, Blinkit from Jan 2022, in the city catchments</span></div>'}</div></div>`].join('');
   // chart series
   const ser=chs.map(c=>{const v=new Array(D.months.length).fill(0);for(const r of R)if(sel(r)&&r.ch==c)for(let m=M0;m<=M1;m++)v[m]+=r.v[m];return {c,lab:c==1?'GT':labC(c),v}});
   $('legend').innerHTML=ser.map(s=>`<span><i class="dot" style="background:var(${CV[s.c]})"></i>${esc(s.lab)}</span>`).join('');
   $('chartNote').textContent=`₹ lakh a month. Shaded: ${per.lab} and ${ly}. Ticks mark DMart openings.`;
   chart.ser=ser;chart.st=st;chart.ec=firstM(r=>base(r)&&r.ch==2&&accOn(r.a));draw();
   // insights
-  const I=[],nm=i=>`${esc(D.cat[i].n)} (${esc(D.cat[i].a)})`;
+  const I=[],NX=[],nm=i=>`${esc(D.cat[i].a)} (${esc(D.cat[i].n)})`,so=t=>`<span class="so">Next: ${t}</span>`;
   if(chs.length>1&&totP){const dl=[0,1,2].filter(c=>chs.includes(c)&&c3[c]>0).map(c=>[c,c3[c]-c3P[c],yoy(c3[c],c3P[c])]).sort((x,y)=>y[1]-x[1]),[t,...rest]=dl;
-    if(t)I.push(`<b>${CH[t[0]]}</b> ${t[1]>=0?'drove':'led the fall in'} ${per.lab}: <b>${fmt(c3[t[0]])}</b>, ${isFinite(t[2])?pct(t[2])+' vs '+ly:'new this year'}.${rest.length?' On the same basis, '+rest.map(x=>`${x[0]==1?'GT':CH[x[0]]} ${isFinite(x[2])?pct(x[2]):'new'}`).join(' and ')+'.':''}`)}
-  if(CS.mt.has(MTA[0])&&st.length>1){const dm=st.filter(i=>D.cat[i].open<=pa).map(i=>[i,yoy(S(a,b,r=>r.c==i&&r.a==0&&bOk(r)),S(pa,pb,r=>r.c==i&&r.a==0&&bOk(r)))]).filter(x=>isFinite(x[1]));
+    const wk=rest.filter(x=>isFinite(x[2])&&x[2]<0)[0];
+    if(t)I.push(`<b>${CH[t[0]]}</b> ${t[1]>=0?'drove':'led the fall in'} ${per.lab}: <b>${fmt(c3[t[0]])}</b>, ${isFinite(t[2])?pct(t[2])+' vs '+ly:'new this year'}.${rest.length?' On the same basis, '+rest.map(x=>`${x[0]==1?'GT':CH[x[0]]} ${isFinite(x[2])?pct(x[2]):'new'}`).join(' and ')+'.':''}`+so(wk?`Find out why ${wk[0]==1?'GT':CH[wk[0]]} fell: coverage, stock or schemes.`:t[1]>=0?`Keep spend behind ${t[0]==1?'GT':CH[t[0]]}; it is carrying growth.`:`Check stock and schemes in ${t[0]==1?'GT':CH[t[0]]} first.`))}
+  if(CS.mt.has(MTA[0])&&st.length>1){const dm=st.filter(i=>D.cat[i].open<=pa-12).map(i=>[i,yoy(S(a,b,r=>r.c==i&&r.a==0&&bOk(r)),S(pa,pb,r=>r.c==i&&r.a==0&&bOk(r)))]).filter(x=>isFinite(x[1]));
     if(dm.length>3){const srt=dm.map(x=>x[1]).sort((x,y)=>x-y),med=srt[srt.length>>1],w=dm.sort((x,y)=>x[1]-y[1])[0];
-      if(med-w[1]>.08){const k=D.cat[w[0]],near=D.cat.map((q,j)=>[q,km(k,q)]).filter(([q,dd])=>q!==k&&dd<k.r+q.r+2&&q.open>b-30&&q.open<=b).sort((x,y)=>x[1]-y[1])[0];
-        I.push(`DMart store offtake slowed in <b>${nm(w[0])}</b>: ${pct(w[1])} vs ${ly}, against ${pct(med)} for the median DMart.${near?` DMart ${esc(near[0].a)} opened ${near[1].toFixed(1)} km away in ${mLab(near[0].open)}.`:''} <a data-go="Cannibalisation">See cannibalisation</a>`)}}}
-  if(CS.gt){const op=st.filter(i=>D.cat[i].open>=3&&D.cat[i].open<=a);if(op.length){const o2=op.reduce((t,i)=>t+D.cat[i].out,0),bb=op.reduce((t,i)=>{const o=D.cat[i].open;return t+S(o-3,o-1,r=>r.c==i&&r.ch==1&&bOk(r))/3},0)*1e5/o2,aa=op.reduce((t,i)=>t+S(a,b,r=>r.c==i&&r.ch==1&&bOk(r)),0)*1e5/o2/n;
-    if(aa<bb)I.push(`In the GT area around ${op.length>1?op.length+' DMarts opened since 2018':'this DMart'}, store offtake per kirana fell from <b>${fk(bb)}</b> before opening to <b>${fk(aa)}</b> a month now (${pct(aa/bb-1)}).`)}}
+      if(med-w[1]>.08){const k=D.cat[w[0]],near=D.cat.map((q,j)=>[q,km(k,q)]).filter(([q,dd])=>q!==k&&ringsMeet(k,q)&&q.open>b-24&&q.open<=b).sort((x,y)=>x[1]-y[1])[0];
+        I.push(`DMart store offtake slowed in <b>${nm(w[0])}</b>: ${pct(w[1])} vs ${ly}, against ${pct(med)} for the median DMart.${near?` DMart ${esc(near[0].a)} opened ${near[1].toFixed(1)} km away in ${mLab(near[0].open)}.`:''} `+so(`Protect shelf and schemes at ${esc(D.cat[w[0]].a)} DMart${near?'; check what the new store took':''}.`)+`<a data-go="Cannibalisation"${near?` data-ev="${D.cat.indexOf(near[0])}"`:''}>See cannibalisation</a>`);NX.push({t:`Protect shelf and schemes at <b>${esc(D.cat[w[0]].a)} DMart</b>: ${pct(w[1])} vs ${ly}, against ${pct(med)} for the median DMart.`,go:'Cannibalisation',ev:near?D.cat.indexOf(near[0]):null})}}}
+  if(CS.gt){const op=st.filter(i=>D.cat[i].open>=3&&D.cat[i].open<=a);if(op.length){const o2=op.reduce((t,i)=>t+D.cat[i].out,0),ba=op.map(i=>[kirBA(i,bOk,b),D.cat[i].out]),bb=ba.reduce((t,[x,o])=>t+x.bf*o,0)/o2,aa=ba.reduce((t,[x,o])=>t+x.af*o,0)/o2;
+    if(aa<bb)I.push(`In the GT area around ${op.length>1?op.length+' DMarts opened since 2018':'this DMart'}, store offtake per kirana fell from <b>${fk(bb)}</b> a month in the year before opening to <b>${fk(aa)}</b> in the 12 months to ${mLab(b)} (${pct(aa/bb-1)}).`+so('Re-plan beats and kirana schemes around these DMarts with the SOs.'))}}
   if(!bName&&st.length>0){const bw=D.brands.map((_,i)=>[i,yoy(S(a,b,r=>stS.has(r.c)&&r.b==i&&accOn(r.a)),S(pa,pb,r=>stS.has(r.c)&&r.b==i&&accOn(r.a)))]).filter(x=>isFinite(x[1])).sort((x,y)=>x[1]-y[1]);
-    if(bw.length&&bw[0][1]<gr-.06)I.push(`<b>${esc(D.brands[bw[0][0]])}</b> offtake ${bw[0][1]<0?'slowed':'lagged'}: ${pct(bw[0][1])} vs ${ly}, against ${pct(gr)} for all brands. <a data-go="Field intel">See field notes</a>`);
-    const bt=bw.at(-1);if(bt&&bt[1]>gr+.15)I.push(`<b>${esc(D.brands[bt[0]])}</b> was the fastest grower at ${pct(bt[1])} vs ${ly}.`)}
+    const bfn=bw.length?FN.map((x,j)=>[x,j]).filter(([x])=>x.s.f.b==bw[0][0]&&x.m<=b).map(([,j])=>j).at(-1)??-1:-1;
+    if(bw.length&&bw[0][1]<gr-.06){I.push(`<b>${esc(D.brands[bw[0][0]])}</b> offtake ${bw[0][1]<0?'slowed':'lagged'}: ${pct(bw[0][1])} vs ${ly}, against ${pct(gr)} for all brands.`+so(`Check ${esc(D.brands[bw[0][0]])} stock and shelf with the field team.`)+(bfn>=0?`<a data-go="Field intel" data-fn="${bfn}">See the field note</a>`:''));NX.push({t:`Check <b>${esc(D.brands[bw[0][0]])}</b> stock and shelf: ${pct(bw[0][1])} vs ${ly}, against ${pct(gr)} for all brands.`,go:bfn>=0?'Field intel':'Sales',fn:bfn>=0?bfn:null})}
+    const bt=bw.at(-1);if(bt&&bt[1]>gr+.15)I.push(`<b>${esc(D.brands[bt[0]])}</b> was the fastest grower at ${pct(bt[1])} vs ${ly}.`+so(`Keep ${esc(D.brands[bt[0]])} in stock and repeat what worked in more stores.`))}
   if(ecM&&st.length>1){const es=st.map(i=>{const t=S(a,b,r=>r.c==i&&bOk(r));return [i,t?S(a,b,r=>r.c==i&&r.ch==2&&bOk(r))/t:0]}).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]);
-    if(es.length)I.push(`E-com now does <b>${fmt(ecM)}</b> a month across ${es.length} catchments, highest in ${nm(es[0][0])} at ${(es[0][1]*100).toFixed(1)}% of our sales there in ${per.lab}.`)}
+    if(es.length)I.push(`E-com now does <b>${fmt(ecM)}</b> a month across ${es.length} catchments, highest in ${nm(es[0][0])} at ${(es[0][1]*100).toFixed(1)}% of our sales there in ${per.lab}.`+so(`List the full range on the apps in ${esc(D.cat[es[0][0]].a)}.`))}
   $('ins').innerHTML=I.slice(0,4).map(t=>`<li><span>${t}</span></li>`).join('')||'<li><span>Nothing stands out against the same period last year.</span></li>';
+  // K28 needs you: the slowest DMart, the lagging brand and the catchment whose kiranas fell most
+  if(CS.gt&&st.length>1){const g=st.filter(i=>D.cat[i].open<=pa-12).map(i=>[i,yoy(S(a,b,r=>r.c==i&&r.ch==1&&bOk(r)),S(pa,pb,r=>r.c==i&&r.ch==1&&bOk(r)))]).filter(x=>isFinite(x[1])).sort((x,y)=>x[1]-y[1])[0];
+    if(g&&g[1]<gr-.05)NX.push({t:`Review beats in <b>${esc(D.cat[g[0]].a)}</b>: kirana offtake ${pct(g[1])} vs ${ly}, the weakest GT area.`,go:'Map & catchments',c:g[0]})}
+  $('nx').innerHTML=NX.length?NX.slice(0,3).map((x,i)=>`<li><span>${x.t} <a data-go="${esc(x.go)}"${x.ev!=null?` data-ev="${x.ev}"`:''}${x.fn!=null?` data-fn="${x.fn}"`:''}${x.c!=null?` data-c="${x.c}"`:''}>Open ${esc(x.go)}</a></span></li>`).join(''):'<li><span>Nothing needs you this quarter on these filters.</span></li>';
   // dumbbell
-  $('dLab').textContent='Now: '+per.lab;$('dNote').textContent=`Each row is a catchment where DMart opened. The line shows how far a typical kirana's monthly sales of our brands moved after DMart came in. ${HOVER?'Hover':'Tap'} a row for the numbers.`;$('dHead').innerHTML=`<span>Catchment · DMart opened</span><span>Per kirana a month, now · change</span>`;
-  const rows=st.filter(i=>D.cat[i].open>=3).map(i=>{const k=D.cat[i],o=k.open,bb=S(o-3,o-1,r=>r.c==i&&r.ch==1&&bOk(r))/3*1e5/k.out,aa=a>=o?S(a,b,r=>r.c==i&&r.ch==1&&bOk(r))/n*1e5/k.out:null;return [i,bb,aa]}).sort((x,y)=>(x[2]==null)-(y[2]==null)||(x[2]/x[1])-(y[2]/y[1]));
+  $('dLab').textContent='Now: 12 months to '+mLab(b);$('dNote').textContent=`Each row is a catchment where DMart opened. The line shows how far a typical kirana's monthly sales of our brands moved: the year before DMart came in against the 12 months to ${mLab(b)}. ${HOVER?'Hover':'Tap'} a row for the numbers.`;$('dHead').innerHTML=`<span>Catchment · DMart opened</span><span>Per kirana a month, now · change</span>`;
+  const rows=st.filter(i=>D.cat[i].open>=3).map(i=>{const x=kirBA(i,bOk,b);return [i,x.bf,x.af,x]}).sort((x,y)=>(x[2]==null)-(y[2]==null)||(x[2]/x[1])-(y[2]/y[1]));
   const mx=Math.max(1,...rows.flatMap(r=>[r[1],r[2]||0]))*1.08;
-  $('dumb')._get=row=>{const [i,bb,aa]=rows[+row.dataset.pi],k=D.cat[i],o=k.open;return [`<div class="h">${esc(k.n)}</div><div class="p">${esc(k.a)} · DMart opened ${mLab(o)} · ${k.out} kiranas</div><table class="tbl"><tr><th></th><th>Per kirana a month</th></tr><tr><td>Before (${mLab(o-3)} to ${mLab(o-1)})</td><td>${fk(bb)}</td></tr><tr><td>Now (${esc(per.lab)})</td><td>${aa==null?'Not open yet':fk(aa)}</td></tr>${aa==null?'':`<tr class="t"><td>Change</td><td class="${cls(aa-bb)}">${pct(aa/bb-1)}</td></tr>`}</table><div class="f">Our brands only, general trade. Before is the average of the 3 months before DMart opened.</div>`]};
-  $('dumb').innerHTML=rows.length?rows.map(([i,bb,aa],ri)=>{const k=D.cat[i],x1=bb/mx*100,x2=aa==null?null:aa/mx*100;return `<div class="row" data-pi="${ri}"><span class="n">${esc(k.n)}<small>DMart ${mLab(k.open)} · before ${rngLab(k.open-3,k.open-1)}</small></span><div class="track">${x2!=null?`<i class="db" style="left:${Math.min(x1,x2)}%;width:${Math.abs(x1-x2)}%"></i><i class="db-b" style="left:${x2}%"></i>`:''}<i class="db-a" style="left:${x1}%"></i></div><span class="v">${aa==null?'Not open':fk(aa)}<small class="${aa==null?'':cls(aa-bb)}">${aa==null?'in this period':pct(aa/bb-1)+' from '+fk(bb)}</small></span></div>`}).join(''):'<p class="empty">DMart opened here before April 2018, so there is no before-and-after for its kiranas in this data.</p>';
+  $('dumb')._get=row=>{const [i,bb,aa,x]=rows[+row.dataset.pi],k=D.cat[i],o=k.open;return [`<div class="h">${esc(k.a)} (${esc(k.n)})</div><div class="p">DMart opened ${mLab(o)} · ${k.out} kiranas</div><table class="tbl"><tr><th></th><th>Per kirana a month</th></tr><tr><td>Before (${rngLab(x.b0,o-1)})</td><td>${fk(bb)}</td></tr><tr><td>Now (${aa==null?esc(per.lab):rngLab(x.a0,b)})</td><td>${aa==null?'Not open yet':fk(aa)}</td></tr>${aa==null?'':`<tr class="t"><td>Change</td><td class="${cls(aa-bb)}">${pct(aa/bb-1)}</td></tr>`}</table><div class="f">Our brands only, general trade. Before averages the ${x.nb} months before DMart opened${x.nb<12?', all the data has':''}; now averages ${x.na==12?'the 12 months':x.na+' months'} to ${mLab(b)}${x.na<12?', since it opened':''}.</div>`]};
+  $('dumb').innerHTML=rows.length?rows.map(([i,bb,aa],ri)=>{const k=D.cat[i],x1=bb/mx*100,x2=aa==null?null:aa/mx*100;return `<div class="row" data-pi="${ri}"><span class="n">${esc(k.a)}<small>${esc(k.n)} · DMart ${mLab(k.open)} · before ${rngLab(Math.max(0,k.open-12),k.open-1)}</small></span><div class="track">${x2!=null?`<i class="db" style="left:${Math.min(x1,x2)}%;width:${Math.abs(x1-x2)}%"></i><i class="db-b" style="left:${x2}%"></i>`:''}<i class="db-a" style="left:${x1}%"></i></div><span class="v">${aa==null?'Not open':fk(aa)}<small class="${aa==null?'':cls(aa-bb)}">${aa==null?'in this period':pct(aa/bb-1)+' from '+fk(bb)}</small></span></div>`}).join(''):'<p class="empty">DMart opened here before April 2018, so there is no before-and-after for its kiranas in this data.</p>';
   // brands
   $('brNote').textContent=`Bars split each brand by channel. ${HOVER?'Hover':'Tap'} a brand for each channel's sales and growth.`;$('bHead').innerHTML=`<span>Brand · competes with</span><span>${esc(per.lab)} sales · growth vs ${esc(ly)}</span>`;
   $('legend2').innerHTML=chs.map(c=>`<span><i class="dot" style="background:var(${CV[c]})"></i>${esc(c==1?'GT':labC(c))}</span>`).join('');
   const bv=D.brands.map((nmB,bi)=>{if(fb!='all'&&bi!=+fb)return null;const v=[0,1,2].map(c=>chs.includes(c)?S(a,b,r=>stS.has(r.c)&&r.b==bi&&r.ch==c&&accOn(r.a)):0),vp=[0,1,2].map(c=>chs.includes(c)?S(pa,pb,r=>stS.has(r.c)&&r.b==bi&&r.ch==c&&accOn(r.a)):0),t=v[0]+v[1]+v[2],p=vp[0]+vp[1]+vp[2];return {nmB,v,vp,t,g:yoy(t,p)}}).filter(x=>x&&x.t>0).sort((x,y)=>y.t-x.t);
   const btot=bv.reduce((x,r)=>x+r.t,0);$('brands')._get=row=>{const r=bv[+row.dataset.pi],B=BD[r.nmB]||['',''];return [`<div class="h">${esc(r.nmB)}</div><div class="p">${esc(B[0])} · ${(r.t/btot*100).toFixed(1)}% of these sales</div>`+chTable(chs,r.v,r.vp,labC)]};
-  const bm=bv[0]?bv[0].t:1;
-  $('brands').innerHTML=bv.length?bv.map((r,ri)=>{const B=BD[r.nmB]||['',''];return `<div class="row" data-pi="${ri}"><span class="n">${esc(r.nmB)}<small>${B[0]} · vs ${B[1]}</small></span><div class="track"><span class="bar" style="width:${r.t/bm*100}%">${chs.map(c=>`<i style="flex:${r.v[c]};background:var(${CV[c]})"></i>`).join('')}</span></div><span class="v">${fmt(r.t)}<small class="${cls(r.g)}">${vsLY(r.g)}</small></span></div>`}).join(''):'<p class="empty">No sales for this selection.</p>';
+  const bm=bv[0]?bv[0].t:1;const bP=r=>{const p=r.vp[0]+r.vp[1]+r.vp[2];return p>0?` · ${Math.round(r.t/(p*PLAN)*100)}% of plan`:''};
+  $('brands').innerHTML=bv.length?bv.map((r,ri)=>{const B=BD[r.nmB]||['',''];return `<div class="row" data-pi="${ri}"><span class="n">${esc(r.nmB)}<small>${B[0]} · vs ${B[1]}</small></span><div class="track"><span class="bar" style="width:${r.t/bm*100}%">${chs.map(c=>`<i style="flex:${r.v[c]};background:var(${CV[c]})"></i>`).join('')}</span></div><span class="v">${fmt(r.t)}<small class="${cls(r.g)}">${vsLY(r.g)}${bP(r)}</small></span></div>`}).join(''):'<p class="empty">No sales for this selection.</p>';
 }
 popRows($('brands'),r=>$('brands')._get(r));popRows($('dumb'),r=>$('dumb')._get(r));
 $('kpis').addEventListener('click',e=>{const cd=e.target.closest('.card');if(!HOVER&&cd&&!e.target.closest('.more')){const was=cd.classList.contains('open');$('kpis').querySelectorAll('.card.open').forEach(x=>x.classList.remove('open'));if(!was)cd.classList.add('open');return}
@@ -602,7 +634,7 @@ function draw(){
     tip.innerHTML=monTip(m,ser.map(s=>({c:s.c,lab:s.lab,v:s.v[m],p:s.v[m-12]})));
     const tw=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(W-tw,x(m)+(x(m)>W/2?-tw-14:14)))+'px';tip.style.top=mt+8+'px';tip.style.opacity=1};
   const out=()=>{tip.style.opacity=0;xh.setAttribute('opacity',0);mk.innerHTML=''};
-  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});hit.addEventListener('mouseleave',out);
+  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});hit.addEventListener('mouseleave',out);touchOut(hit,out);
 }
 const ro=new ResizeObserver(draw);ro.observe(fig);
 // ---------- Sales tab ----------
@@ -613,6 +645,19 @@ const loadSku=()=>K?Promise.resolve():fetch('data/sku.json').then(r=>{if(!r.ok)t
   const L=D.months.length;K.SH=k.share.map(r=>({c:r[0],k:r[1],o:r.slice(2,2+L).map(x=>x/1000),t:r.slice(2+L).map(x=>x/1000)}));
   K.bCats=D.brands.map((_,bi)=>new Set(k.skus.filter(q=>q[2]==bi).map(q=>k.cats[q[3]])))});
 const sumV=(v,a,b)=>{let t=0;for(let m=a;m<=b;m++)t+=v[m];return t};
+const TEAM={'Ramesh':['Mahesh','Kiran Rao'],'Shivakumar':['Ganesh','Kiran Rao'],'Praveen':['Ganesh','Kiran Rao'],'Chandru':['Suresh','Prakash Shetty'],'Lokesh':['Senthil','Prakash Shetty'],'Harish':['Senthil','Prakash Shetty'],'Santhosh':['Mahesh','Kiran Rao'],'Girish':['Senthil','Kiran Rao'],'Madhu':['Suresh','Prakash Shetty'],'Nagesh':['Mahesh','Prakash Shetty'],'Ravi Kumar':['Mahesh','Kiran Rao'],'Yogesh':['Mahesh','Prakash Shetty'],'Prasanna':['Senthil','Prakash Shetty'],'Dinesh':['Suresh','Prakash Shetty'],'Vasanth':['Suresh','Prakash Shetty'],'Anand':['Suresh','Prakash Shetty'],'Kumar':['Mahesh','Prakash Shetty'],'Mohan':['Senthil','Kiran Rao'],'Sathish':['Ganesh','Kiran Rao'],'Arun':['Ganesh','Prakash Shetty'],'Shashi':['Ganesh','Prakash Shetty'],'Raju':['Senthil','Kiran Rao'],'Puneeth':['Senthil','Kiran Rao'],'Darshan':['Suresh','Kiran Rao'],'Vinay':['Suresh','Kiran Rao'],'Kishore':['Senthil','Kiran Rao'],'Basavaraj':['Suresh','Prakash Shetty'],'Mallesh':['Suresh','Prakash Shetty'],'Umesh':['Senthil','Kiran Rao']};
+let teamAll=false;
+// kiranas we serve, grouped by the DSR who serves them: offtake per kirana a month in the period's last quarter against the same quarter last year
+function renderTeam(){
+  if(!MP){$('team').innerHTML='<p class="empty">Loading the field team…</p>';loadMap().then(()=>{if(TAB=='Sales')renderTeam()}).catch(()=>{$('team').innerHTML='<p class="empty">Field team data could not load. Refresh the page to try again.</p>'});return}
+  const fs=$('fStore').value,st=fs=='all'?D.cat.map((_,i)=>i):fs.startsWith('t:')?D.cat.map((k,i)=>k.town==fs.slice(2)?i:-1).filter(i=>i>=0):[+fs],stS=new Set(st),Q=Math.floor(per.b/3),G=new Map();
+  MP.K.forEach(k=>{if(!stS.has(k.c))return;let g=G.get(k.dsr);if(!g)G.set(k.dsr,g={d:k.dsr,n:0,v:0,p:0,dn:0,c:new Set()});g.n++;g.v+=k.q[Q];g.p+=k.q[Q-4];if(kDown(k,Q))g.dn++;g.c.add(k.c)});
+  const L=[...G.values()].map(g=>({...g,g:g.p?g.v/g.p-1:NaN})).sort((x,y)=>x.g-y.g),mx=Math.max(1,...L.map(g=>g.v/g.n)),sh=teamAll?L:L.slice(0,8);
+  $('teamNote').textContent=`Offtake per kirana a month in ${qLab(Q)} against ${qLab(Q-4)}, all brands, weakest first. Brand and channel filters don't apply; the catchment filter does.`;
+  $('teamHead').innerHTML=`<span>DSR · SSM · SO</span><span>Per kirana a month · change</span>`;
+  $('team').innerHTML=sh.length?sh.map(g=>{const t=TEAM[g.d]||['',''],v=g.v/g.n;return `<div class="row"><span class="n">${esc(g.d)}<small>${esc(t[0])} · ${esc(t[1])} · ${g.n} kiranas in ${esc(list([...g.c].map(i=>D.cat[i].a)))}</small></span><div class="track"><span class="bar" style="width:${v/mx*100}%"><i style="flex:1;background:var(--gt)"></i></span></div><span class="v">${fk(v)}<small class="${cls(g.g)}">${pct(g.g)} · ${Math.round(g.dn/g.n*100)}% down</small></span></div>`}).join(''):'<p class="empty">No kiranas we serve in this selection.</p>';
+  $('teamMore').hidden=L.length<=8;$('teamMore').textContent=teamAll?'Show the weakest 8':`Show all ${L.length} DSRs`}
+$('teamMore').onclick=()=>{teamAll=!teamAll;renderTeam()};
 function renderSales(){
   if(!K)return;
   const fb=$('fBrand').value,fs=$('fStore').value,{a,b}=per,pa=a-12,pb=b-12,n=b-a+1,ly=lyLab(per);
@@ -627,7 +672,7 @@ function renderSales(){
     const k=key(r);let g=G.get(k);if(!g)G.set(k,g={k,c:0,p:0,ch:[0,0,0],chP:[0,0,0],sk:new Set()});g.c+=c;g.p+=p;g.ch[r.ch]+=c;g.chP[r.ch]+=p;if(c>0)g.sk.add(r.s);
     if(drill.s==null||r.s==drill.s)for(let m=M0;m<=M1;m++)mon[r.ch][m]+=r.v[m]}
   const L=[...G.values()].filter(g=>g.c>0).sort((x,y)=>y.c-x.c);
-  const nmOf=k=>view=='brand'?[D.brands[k],(BD[D.brands[k]]||[''])[0]]:view=='cat'?[K.cats[k],'']:view=='pack'?[K.bands[k],'']:view=='sku'?[K.skus[k][1],K.skus[k][0]+' · '+K.cats[K.skus[k][3]]]:view=='acc'?[D.acc[k],CH[D.ch[k]]]:[D.cat[k].n,D.cat[k].a];
+  const nmOf=k=>view=='brand'?[D.brands[k],(BD[D.brands[k]]||[''])[0]]:view=='cat'?[K.cats[k],'']:view=='pack'?[K.bands[k],'']:view=='sku'?[K.skus[k][1],K.skus[k][0]+' · '+K.cats[K.skus[k][3]]]:view=='acc'?[D.acc[k],CH[D.ch[k]]]:[D.cat[k].a,D.cat[k].n];
   // segmented control and breadcrumb
   $('seg').innerHTML=VIEWS.map(([v,l])=>`<button data-v="${v}" aria-pressed="${view==v}">${l}</button>`).join('');
   const cr=[];if(drill.b!=null)cr.push(['b',D.brands[drill.b]]);if(drill.k!=null)cr.push(['k',K.cats[drill.k]]);if(drill.p!=null)cr.push(['p',K.bands[drill.p]]);if(drill.s!=null)cr.push(['s',K.skus[drill.s][1]]);
@@ -652,11 +697,11 @@ function renderSales(){
   $('shLy').textContent=hasLy?ly:'No base last year';$('shNow').textContent=per.lab;
   const smx=Math.max(.05,...SL.flatMap(g=>[g.o/g.t,hasLy&&g.tP?g.oP/g.tP:0]))*1.1;
   $('shRows').innerHTML=SL.length?SL.map(g=>{const s1=g.o/g.t,s0=hasLy&&g.tP?g.oP/g.tP:null,x1=s1/smx*100,x0=s0==null?null:s0/smx*100,dp=s0==null?null:(s1-s0)*100;
-    return `<div class="row" data-pi="${g.k}"><span class="n">${esc(K.scat[g.k])}<small>${hasLy&&g.tP?`DMart ${pct(yoy(g.t,g.tP))}, us ${pct(yoy(g.o,g.oP))}`:fmt(g.o)}</small></span><div class="track">${x0!=null?`<i class="db" style="left:${Math.min(x0,x1)}%;width:${Math.abs(x1-x0)}%"></i><i class="db-a" style="left:${x0}%"></i>`:''}<i class="db-a" style="left:${x1}%;background:var(--acc);border-color:var(--acc)"></i></div><span class="v"><span class="shv">${(s1*100).toFixed(1)}%</span><small class="${dp==null?'':cls(dp)}">${dp==null?'share':(dp>=0?'+':'−')+Math.abs(dp).toFixed(1)+' pts vs LY'}</small></span></div>`}).join(''):'<p class="empty">No DMart category data for this selection.</p>';
+    return `<div class="row" data-pi="${g.k}"><span class="n">${esc(K.scat[g.k])}<small>${hasLy&&g.tP?`Other brands ${pct(yoy(g.t-g.o,g.tP-g.oP))}, us ${pct(yoy(g.o,g.oP))}`:fmt(g.o)}</small></span><div class="track">${x0!=null?`<i class="db" style="left:${Math.min(x0,x1)}%;width:${Math.abs(x1-x0)}%"></i><i class="db-a" style="left:${x0}%"></i>`:''}<i class="db-a" style="left:${x1}%;background:var(--acc);border-color:var(--acc)"></i></div><span class="v"><span class="shv">${(s1*100).toFixed(1)}%</span><small class="${dp==null||Math.abs(dp)<.05?'':cls(dp)}">${dp==null?'share':ptsTxt(dp)+' vs LY'}</small></span></div>`}).join(''):'<p class="empty">No DMart category data for this selection.</p>';
   $('shRows')._get=row=>{const g=SG.get(+row.dataset.pi);if(!g)return [''];const L2=hasLy&&g.tP,gr=(x,y)=>`<td class="${cls(yoy(x,y))}">${pct(yoy(x,y))}</td>`;
     return [`<div class="h">${esc(K.scat[g.k])} at DMart</div><div class="p">${st.length==D.cat.length?'All catchments':st.length+' catchment'+(st.length>1?'s':'')}</div><table class="tbl"><tr><th></th><th>${esc(per.lab)}</th>${L2?`<th>${esc(ly)}</th><th>Change</th>`:''}</tr>
-      <tr><td>Our sales</td><td>${fmt(g.o)}</td>${L2?`<td>${fmt(g.oP)}</td>${gr(g.o,g.oP)}`:''}</tr><tr><td>DMart category sales</td><td>${fmt(g.t)}</td>${L2?`<td>${fmt(g.tP)}</td>${gr(g.t,g.tP)}`:''}</tr>
-      <tr class="t"><td>Our share</td><td>${(g.o/g.t*100).toFixed(1)}%</td>${L2?`<td>${(g.oP/g.tP*100).toFixed(1)}%</td><td class="${cls(g.o/g.t-g.oP/g.tP)}">${(g.o/g.t>=g.oP/g.tP?'+':'−')+Math.abs((g.o/g.t-g.oP/g.tP)*100).toFixed(1)} pts</td>`:''}</tr></table>
+      <tr><td>Our sales</td><td>${fmt(g.o)}</td>${L2?`<td>${fmt(g.oP)}</td>${gr(g.o,g.oP)}`:''}</tr><tr><td>Other brands in the category</td><td>${fmt(g.t-g.o)}</td>${L2?`<td>${fmt(g.tP-g.oP)}</td>${gr(g.t-g.o,g.tP-g.oP)}`:''}</tr><tr><td>DMart category sales</td><td>${fmt(g.t)}</td>${L2?`<td>${fmt(g.tP)}</td>${gr(g.t,g.tP)}`:''}</tr>
+      <tr class="t"><td>Our share</td><td>${(g.o/g.t*100).toFixed(1)}%</td>${L2?`<td>${(g.oP/g.tP*100).toFixed(1)}%</td><td class="${Math.abs(g.o/g.t-g.oP/g.tP)<.0005?'':cls(g.o/g.t-g.oP/g.tP)}">${ptsTxt((g.o/g.t-g.oP/g.tP)*100)}</td>`:''}</tr></table>
       <div class="f">${L2?(yoy(g.o,g.oP)<yoy(g.t,g.tP)?'The category grew faster than we did, so our share slipped.':'We grew faster than the category, so our share rose.'):'No DMart category data for last year.'}</div>`]};
   // headline
   const lost=hasLy?SL.filter(g=>g.tP&&g.o>g.oP&&(g.o/g.t)<(g.oP/g.tP)).sort((x,y)=>(x.o/x.t-x.oP/x.tP)-(y.o/y.t-y.oP/y.tP))[0]:null;
@@ -668,7 +713,7 @@ function renderSales(){
   const nSku=new Set();for(const g of G.values())g.sk.forEach(x=>nSku.add(x));
   let skuT=new Map();for(const r of K.R)if(pass(r)){const c=sumV(r.v,a,b);if(c)skuT.set(r.s,(skuT.get(r.s)||0)+c)}
   const t10=[...skuT.values()].sort((x,y)=>y-x).slice(0,10).reduce((x,y)=>x+y,0);
-  $('sSub').textContent=tot?`${fmt(tot)} in ${per.lab}, ${pct(yoy(tot,totP))} vs ${ly}. ${nSku.size} SKUs sold; the top 10 make ${(t10/tot*100).toFixed(0)}% of sales.${lost?` ${K.scat[lost.k]} sales at DMart rose ${Math.round(yoy(lost.t,lost.tP)*100)}% vs ${ly}, faster than ours.`:''}`:'';
+  $('sSub').textContent=tot?`${fmt(tot)} in ${per.lab}, ${pct(yoy(tot,totP))} vs ${ly}. ${nSku.size} SKUs sold; the top 10 make ${(t10/tot*100).toFixed(0)}% of sales.${lost?` ${K.scat[lost.k]} sales at DMart rose ${Math.round(yoy(lost.t,lost.tP)*100)}% vs ${ly}, faster than ours.`:''}${lockNote(per)}`:'';renderTeam();
   // monthly chart
   $('mTitle').textContent=`Monthly sales, ${drill.s!=null?K.skus[drill.s][1]:cr.length?cr.map(x=>x[1]).join(' · '):fb!='all'?D.brands[+fb]:'all brands'}`;
   $('mNote').textContent=`₹ lakh a month by channel. Shaded: ${per.lab} and ${ly}. ${HOVER?'Hover':'Tap'} a month for its growth.${view=='sku'?' Tap a SKU to see it alone.':''}`;
@@ -691,7 +736,7 @@ function drawSales(){
   const move=e=>{const r=mChart.getBoundingClientRect(),px=(e.touches?e.touches[0].clientX:e.clientX)-r.left,m=Math.max(M0,Math.min(M1,M0+Math.floor((px-ml)/bw)));
     mTip.innerHTML=monTip(m,chs.map(c=>({c,lab:c==1?'GT':CH[c],v:mon[c][m],p:mon[c][m-12]})));
     const tw=mTip.offsetWidth;mTip.style.left=Math.max(0,Math.min(W-tw,x(m)+(x(m)>W/2?-tw-10:bw+10)))+'px';mTip.style.top=mt+8+'px';mTip.style.opacity=1};
-  const h=$('mHit');h.addEventListener('mousemove',move);h.addEventListener('touchstart',move,{passive:true});h.addEventListener('touchmove',move,{passive:true});h.addEventListener('mouseleave',()=>{mTip.style.opacity=0});
+  const h=$('mHit');h.addEventListener('mousemove',move);h.addEventListener('touchstart',move,{passive:true});h.addEventListener('touchmove',move,{passive:true});h.addEventListener('mouseleave',()=>{mTip.style.opacity=0});touchOut(h,()=>{mTip.style.opacity=0});
 }
 const roS=new ResizeObserver(drawSales);roS.observe(mFig);
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(!b)return;view=b.dataset.v;showAll=false;if(view!='sku')delete drill.s;render()});
@@ -738,6 +783,7 @@ function mapInit(){
   let bad=0;const fall=()=>{if(tilesOk)return;LM.removeLayer(TL)};
   TL.on('tileload',()=>{if(tilesOk)return;tilesOk=true;LM.removeLayer(base);$('lmap').classList.remove('notiles');LM.attributionControl.setPrefix(false)}).on('tileerror',()=>{if(++bad>=3)fall()});setTimeout(fall,5000);
   LG=L.layerGroup().addTo(LM);
+  LM.on('popupopen',e=>{const el=e.popup.getElement();if(el&&!el._w){el._w=1;el.addEventListener('click',ev=>{const b=ev.target.closest('[data-c]');if(b){LM.closePopup();$('fStore').value=b.dataset.c;render()}})}});
   watchSize(LM,()=>{mapFit='';renderMap()});
 }
 function fitMap(st){
@@ -747,8 +793,9 @@ function fitMap(st){
 function mapScope(){const fs=$('fStore').value,st=fs=='all'?D.cat.map((_,i)=>i):fs.startsWith('t:')?D.cat.map((k,i)=>k.town==fs.slice(2)?i:-1).filter(i=>i>=0):[+fs];return {fs,st,stS:new Set(st)}}
 // kirana sales per outlet (average a month) in quarter Q; down = more than 5% below same quarter last year
 const kDown=(k,Q)=>Q>=4&&k.q[Q]<k.q[Q-4]*.95;
-function crowd(st,T){let best=null;st.forEach(i=>{const k=D.cat[i];if(k.open>T)return;const nb=D.cat.map((_,j)=>j).filter(j=>j!=i&&D.cat[j].open<=T&&kmTo(i,j)<=5).sort((x,y)=>kmTo(i,x)-kmTo(i,y));
+function crowd(st,T){let best=null;st.forEach(i=>{const k=D.cat[i];if(k.open>T)return;const nb=D.cat.map((_,j)=>j).filter(j=>j!=i&&D.cat[j].open<=T&&ringsMeet(D.cat[i],D.cat[j])).sort((x,y)=>kmTo(i,x)-kmTo(i,y));
   if(!nb.length)return;const mx=Math.max(...nb.map(j=>kmTo(i,j)));if(!best||nb.length>best.nb.length||(nb.length==best.nb.length&&mx<best.mx))best={i,nb,mx}});return best}
+const tipI=(ly,fn,opt,ci)=>HOVER?ly.bindTooltip(fn,opt):ly.bindPopup(()=>fn()+(ci!=null?`<button class="go" data-c="${ci}">Open this catchment</button>`:''),{maxWidth:280,closeButton:false});
 function drawMap(st,stS){
   const T=mapT,Q=Math.floor(T/3),C={acc:col('--acc'),gt:col('--gt'),dn:col('--down'),qc:col('--qc'),bg:col('--bg'),ink:col('--ink'),mute:col('--mute')},one=st.length==1,dim=i=>st.length<25&&!stS.has(i);
   LG.clearLayers();
@@ -758,12 +805,12 @@ function drawMap(st,stS){
   KR=KR||L.canvas({padding:.5});
   D.cat.forEach((k,i)=>{if(k.open>T)return;const sel=one&&stS.has(i),nw=T-k.open<12;
     const c=L.circle([k.lat,k.lng],{radius:k.r*1000,color:C.acc,weight:sel?3:nw?2:1.3,opacity:dim(i)?.35:.9,fillColor:C.acc,fillOpacity:sel?.12:nw?.1:.05,dashArray:nw&&!sel?'5 4':null}).addTo(LG);
-    c.bindTooltip(()=>`<b>${esc(k.n)} · ${esc(k.a)}</b><br>${k.r} km ring · DMart since ${mLab2(k.open)}${nw?' · new':''}<br>All our sales in the ring: ${val(r=>r.c==i&&chOk(r))}`,{sticky:true});c.on('click',e=>{L.DomEvent.stop(e);$('fStore').value=String(i);render()})});
+    tipI(c,()=>`<b>${esc(k.a)} (${esc(k.n)})</b><br>${k.r} km ring · DMart since ${mLab2(k.open)}${nw?' · new':''}<br>All our sales in the ring: ${val(r=>r.c==i&&chOk(r))}`,{sticky:true},i);if(HOVER)c.on('click',e=>{L.DomEvent.stop(e);$('fStore').value=String(i);render()})});
   if(CS.gt&&mapLay.k)MP.K.forEach(k=>{const dn=kDown(k,Q),o=dim(k.c)?.25:.9;
-    L.circleMarker([k.lat,k.lng],{renderer:KR,radius:[4,3.2,2.6][k.cl],stroke:false,fillColor:dn?C.dn:C.gt,fillOpacity:o}).addTo(LG).bindTooltip(()=>{const v=k.q[Q],p=k.q[Q-4];return `<b>${esc(k.nm)}</b><br>Class ${'ABC'[k.cl]} kirana · ${esc(k.beat)} · ${esc(k.dsr)}<br>Our offtake: ${fk(v)} a month in ${qLab(Q)}${p>0?`, <span class="${v>=p?'u':'d'}">${pct(v/p-1)}</span> vs ${fk(p)} in ${qLab(Q-4)}`:''}`})});
-  if(mapLay.mt)MP.mt.forEach(([a,c,lab,fm,o,la,ln])=>{if(o>T||!CS.mt.has(a))return;L.circleMarker([la,ln],{radius:6,color:C.acc,weight:2.5,fillColor:C.bg,fillOpacity:1,opacity:dim(c)?.4:1}).addTo(LG).bindTooltip(()=>`<b>${esc(lab)}</b><br>${esc(fm)}${o>M0-12?' · opened '+mLab2(o):''}<br>Our sales here: ${val(r=>r.c==c&&r.a==a,o)}`)});
-  if(mapLay.ds)MP.ds.forEach(([a,c,o,la,ln])=>{if(o>T||!CS.ec.has(a))return;L.circleMarker([la,ln],{radius:5,color:C.bg,weight:1.5,fillColor:C.qc,fillOpacity:dim(c)?.4:1,opacity:dim(c)?.4:1}).addTo(LG).bindTooltip(()=>`<b>${esc(D.acc[a])} dark store</b><br>${esc(D.cat[c].a)} · live since ${mLab2(o)}<br>Our ${esc(D.acc[a])} sales in this catchment: ${val(r=>r.c==c&&r.a==a,o)}`)});
-  D.cat.forEach((k,i)=>{if(k.open>T)return;L.circleMarker([k.lat,k.lng],{radius:one&&stS.has(i)?7:5.5,color:C.bg,weight:2,fillColor:C.acc,fillOpacity:dim(i)?.45:1,opacity:dim(i)?.45:1}).addTo(LG).bindTooltip(()=>`<b>DMart ${esc(k.a)}</b><br>Since ${mLab2(k.open)}<br>Our sales at this DMart: ${val(r=>r.c==i&&r.a==0,k.open)}`).on('click',e=>{L.DomEvent.stop(e);$('fStore').value=String(i);render()})});
+    tipI(L.circleMarker([k.lat,k.lng],{renderer:KR,radius:[4,3.2,2.6][k.cl],stroke:false,fillColor:dn?C.dn:C.gt,fillOpacity:o}).addTo(LG),()=>{const v=k.q[Q],p=k.q[Q-4];return `<b>${esc(k.nm)}</b><br>Class ${'ABC'[k.cl]} kirana · ${esc(k.beat)} · ${esc(k.dsr)}<br>Our offtake: ${fk(v)} a month in ${qLab(Q)}${p>0?`, <span class="${v>=p?'u':'d'}">${pct(v/p-1)}</span> vs ${fk(p)} in ${qLab(Q-4)}`:''}`})});
+  if(mapLay.mt)MP.mt.forEach(([a,c,lab,fm,o,la,ln])=>{if(o>T||!CS.mt.has(a))return;tipI(L.circleMarker([la,ln],{radius:6,color:C.acc,weight:2.5,fillColor:C.bg,fillOpacity:1,opacity:dim(c)?.4:1}).addTo(LG),()=>`<b>${esc(lab)}</b><br>${esc(fm)}${o>M0-12?' · opened '+mLab2(o):''}<br>Our sales here: ${val(r=>r.c==c&&r.a==a,o)}`)});
+  if(mapLay.ds)MP.ds.forEach(([a,c,o,la,ln])=>{if(o>T||!CS.ec.has(a))return;tipI(L.circleMarker([la,ln],{radius:5,color:C.bg,weight:1.5,fillColor:C.qc,fillOpacity:dim(c)?.4:1,opacity:dim(c)?.4:1}).addTo(LG),()=>`<b>${esc(D.acc[a])} dark store</b><br>${esc(D.cat[c].a)} · live since ${mLab2(o)}<br>Our ${esc(D.acc[a])} sales in this catchment: ${val(r=>r.c==c&&r.a==a,o)}`)});
+  D.cat.forEach((k,i)=>{if(k.open>T)return;const pin=L.circleMarker([k.lat,k.lng],{radius:one&&stS.has(i)?7:5.5,color:C.bg,weight:2,fillColor:C.acc,fillOpacity:dim(i)?.45:1,opacity:dim(i)?.45:1}).addTo(LG);tipI(pin,()=>`<b>DMart ${esc(k.a)}</b><br>Since ${mLab2(k.open)}<br>Our sales at this DMart: ${val(r=>r.c==i&&r.a==0,k.open)}`,null,i);if(HOVER)pin.on('click',e=>{L.DomEvent.stop(e);$('fStore').value=String(i);render()})});
 }
 function renderMap(){
   if(!MP||!LM)return;
@@ -789,23 +836,23 @@ function renderMap(){
   const sumC=(i,c,x,y)=>S(x,y,r=>r.c==i&&r.ch==c&&bOk(r)&&accOn(r.a));
   let h1,sub,card;
   if(one!=null){
-    const k=D.cat[one],nb=D.cat.map((_,j)=>j).filter(j=>j!=one&&D.cat[j].open<=T&&kmTo(one,j)<=5).sort((x,y)=>kmTo(one,x)-kmTo(one,y));
+    const k=D.cat[one],nb=D.cat.map((_,j)=>j).filter(j=>j!=one&&D.cat[j].open<=T&&ringsMeet(k,D.cat[j])).sort((x,y)=>kmTo(one,x)-kmTo(one,y));
     const ks=MP.K.filter(x=>x.c==one),kd=ks.filter(x=>kDown(x,Q)).length,kpc=ks.length?Math.round(kd/ks.length*100):0;
     const kv=ks.reduce((t,x)=>t+x.q[Q],0)/(ks.length||1),kp=ks.reduce((t,x)=>t+x.q[Q-4],0)/(ks.length||1);
     const mts=MP.mt.filter(x=>x[4]<=T&&km(k,{lat:x[5],lng:x[6]})<=k.r),dss=MP.ds.filter(x=>x[1]==one&&x[2]<=T).sort((x,y)=>x[2]-y[2]);
     const [pop,hh,sm,off]=MP.st[one];
-    h1=k.open>T?`${k.a}: DMart is still to come, in ${mLab2(k.open)}`:nb.length?`${k.a}: ${word(nb.length)} other DMart${nb.length>1?'s':''} within 5 km`:kpc>=30?`${k.a}: ${kpc==100?'every kirana we serve is':kpc+'% of our kiranas are'} selling less than a year ago`:`${k.a}: ${ppl(pop)} people and ${k.kir.toLocaleString('en-IN')} kiranas in one ring`;
-    sub=`${k.n}, a ${k.r} km ring in ${k.town}. DMart ${k.open>T?'opens':'opened'} here in ${mLab2(k.open)}${nb.length?'; the nearest is '+esc(D.cat[nb[0]].a)+', '+kmTo(one,nb[0]).toFixed(1)+' km away':''}.`;
+    h1=k.open>T?`${k.a}: DMart is still to come, in ${mLab2(k.open)}`:nb.length?`${k.a}: ${word(nb.length)} other DMart${nb.length>1?'s':''} with rings touching this one`:kpc>=30?`${k.a}: ${kpc==100?'every kirana we serve is':kpc+'% of our kiranas are'} selling less than a year ago`:`${k.a}: ${ppl(pop)} people and ${k.kir.toLocaleString('en-IN')} kiranas in one ring`;
+    sub=`${k.a} (${k.n}) is a ${k.r} km ring in ${k.town}. DMart ${k.open>T?'opens':'opened'} here in ${mLab2(k.open)}${nb.length?'; the nearest is '+esc(D.cat[nb[0]].a)+', '+kmTo(one,nb[0]).toFixed(1)+' km away':''}.`;
     const rows=chs.map(c=>{const v=sumC(one,c,a,b),p=sumC(one,c,pa,pb),f=firstM(r=>r.c==one&&r.ch==c&&accOn(r.a)),g=yoy(v,p,f);return `<div><span><i class="dot" style="background:var(${CV[c]})"></i>${CH[c]}</span><b>${v?fmt(v):'None'}${v?` <span class="${cls(g)}">${vsLY(g)}</span>`:''}</b></div>`}).join('');
     const tot=chs.reduce((t,c)=>t+sumC(one,c,a,b),0),totP=chs.reduce((t,c)=>t+sumC(one,c,pa,pb),0),tg=yoy(tot,totP,firstM(r=>r.c==one&&accOn(r.a)));
-    const o=k.open,ba=o>=3&&a>=o&&CS.gt?[S(o-3,o-1,r=>r.c==one&&r.ch==1&&bOk(r))/3*1e5/k.out,S(a,b,r=>r.c==one&&r.ch==1&&bOk(r))/n*1e5/k.out]:null;
-    const near=[nb.length?`<div><span>DMarts within 5 km</span><b>${nb.map(j=>`${esc(D.cat[j].a)} ${kmTo(one,j).toFixed(1)} km`).join(', ')}</b></div>`:'',
+    const o=k.open,bx=kirBA(one,bOk,b),ba=o>=3&&b>=o&&CS.gt?[bx.bf,bx.af]:null;
+    const near=[nb.length?`<div><span>DMarts with rings touching</span><b>${nb.map(j=>`${esc(D.cat[j].a)} ${kmTo(one,j).toFixed(1)} km`).join(', ')}</b></div>`:'',
       `<div><span>Other modern trade in the ring</span><b>${mts.length?mts.map(x=>esc(D.acc[x[0]])).join(', '):'None'}</b></div>`,
       `<div><span>Dark stores</span><b>${dss.length?dss.map(x=>`${esc(D.acc[x[0]])} ${mLab2(x[2])}`).join(', '):'None yet'}</b></div>`].join('');
-    card=`<div class="ct"><h2>${esc(k.n)} · ${esc(k.a)}</h2><p class="note">${esc(k.town)} · ${esc(k.t.toLowerCase())}, ${k.r} km ring · DMart since ${mLab2(k.open)}</p></div>
+    card=`<div class="ct"><h2>${esc(k.a)} (${esc(k.n)})</h2><p class="note">${esc(k.town)}${k.town.toLowerCase().includes(k.t.toLowerCase())?'':' · '+esc(k.t.toLowerCase())}, ${k.r} km ring · DMart since ${mLab2(k.open)}</p></div>
       <div class="facts"><div><span>People</span><b>${ppl(pop)}</b></div><div><span>Households</span><b>${ppl(hh)}</b></div><div><span>Kiranas</span><b>${k.kir.toLocaleString('en-IN')}</b></div><div><span>Affluence</span><b>${esc(k.af)}</b></div></div>
       <h3>Sales in ${esc(per.lab)} <small>vs ${esc(ly)}${fb=='all'?'':' · '+esc(D.brands[+fb])}</small></h3><div class="kv">${rows}<div class="tt"><span>Total</span><b>${tot?fmt(tot):'None'}${tot?` <span class="${cls(tg)}">${vsLY(tg)}</span>`:''}</b></div></div>
-      ${CS.gt?`<h3>Kiranas we serve <small>${qLab(Q)}, all brands</small></h3><div class="kv"><div><span>Served by our DSR</span><b>${ks.length} of ${k.kir.toLocaleString('en-IN')}</b></div><div><span>Offtake per kirana a month</span><b>${fk(kv)} <span class="${cls(kv/kp-1)}">${pct(kv/kp-1)} vs ${qLab(Q-4)}</span></b></div><div><span>Selling less than ${qLab(Q-4)}</span><b>${kd} (${kpc}%)</b></div>${ba?`<div><span>Per outlet, before DMart → ${esc(per.lab)}</span><b>${fk(ba[0])} → ${fk(ba[1])}</b></div>`:''}</div>`:''}
+      ${CS.gt?`<h3>Kiranas we serve <small>${qLab(Q)}, all brands</small></h3><div class="kv"><div><span>Served by our DSR</span><b>${ks.length} of ${k.kir.toLocaleString('en-IN')} (${Math.round(ks.length/k.kir*100)}%)</b></div><div><span>Offtake per kirana a month</span><b>${fk(kv)} <span class="${cls(kv/kp-1)}">${pct(kv/kp-1)} vs ${qLab(Q-4)}</span></b></div><div><span>Selling less than ${qLab(Q-4)}</span><b>${kd} (${kpc}%)</b></div>${ba?`<div><span>Per kirana a month, year before DMart → 12 months to ${mLab2(b)}</span><b>${fk(ba[0])} → ${fk(ba[1])}</b></div>`:''}</div>`:''}
       <h3>Around it <small>as of ${mLab2(T)}</small></h3><div class="kv">${near}</div>
       <button class="more-btn" data-c="all">See all catchments</button>`;
   }else{
@@ -813,30 +860,31 @@ function renderMap(){
     const scope=fs=='all'?'All catchments':fs.slice(2);
     if(cr){const k=D.cat[cr.i],grp=[cr.i,...cr.nb],gk=MP.K.filter(x=>grp.includes(x.c)),gd=gk.length?Math.round(gk.filter(x=>kDown(x,Q)).length/gk.length*100):0;
       const nw=grp.slice().sort((x,y)=>D.cat[y].open-D.cat[x].open)[0],nk=MP.K.filter(x=>x.c==nw),nd=nk.length?Math.round(nk.filter(x=>kDown(x,Q)).length/nk.length*100):0;
-      h1=`${Cap(word(grp.length))} DMarts now sit within ${Math.ceil(cr.mx)} km of ${k.a}`;
+      h1=`${k.a} and ${word(cr.nb.length)} other DMart${cr.nb.length>1?'s':''} sit within ${Math.ceil(cr.mx)} km, rings touching`;
       sub=gd==0&&nd==0?`Their rings overlap, and the kiranas we serve there held up in ${qLab(Q)}.`:`Their rings overlap. In ${qLab(Q)}, ${gd}% of the kiranas we serve across them sold less than a year earlier; at ${esc(D.cat[nw].a)}, the newest (${mLab2(D.cat[nw].open)}), it was ${nd}%.`;
-      I.push(`<b>${Cap(word(grp.length))} DMarts within ${Math.ceil(cr.mx)} km</b> around ${esc(k.a)}: ${list(cr.nb.map(j=>esc(D.cat[j].a)))}. <a data-c="${cr.i}">See ${esc(k.a)}</a>`)}
+      I.push(`<b>${Cap(word(grp.length))} DMarts with rings touching</b> around ${esc(k.a)}: ${list(cr.nb.map(j=>esc(D.cat[j].a)))}. <a data-c="${cr.i}">See ${esc(k.a)}</a>`)}
     else{h1=`${st.length} catchment${st.length>1?'s':''} covering ${ppl(pop)} people`;sub=`${kir.toLocaleString('en-IN')} kiranas sit inside these rings; we serve ${kAll.length.toLocaleString('en-IN')} of them.`}
     const opn=st.filter(i=>D.cat[i].open<=T&&D.cat[i].open>T-12).sort((x,y)=>D.cat[x].open-D.cat[y].open);
     I.push(opn.length?`<b>${Cap(word(opn.length))} DMart${opn.length>1?'s':''} opened</b> in the 12 months to ${mLab2(T)}: ${list(opn.map(i=>`${esc(D.cat[i].a)} (${mLab2(D.cat[i].open)})`))}.`:`No new DMart in the 12 months to ${mLab2(T)}.`);
     if(CS.gt&&kAll.length){const by=st.map(i=>{const x=MP.K.filter(k=>k.c==i);return [i,x.length,x.filter(k=>kDown(k,Q)).length]}).filter(x=>x[1]>=20).sort((x,y)=>y[2]/y[1]-x[2]/x[1])[0];
-      I.push(`<b>${Math.round(kDn/kAll.length*100)}% of the kiranas we serve</b> sold less in ${qLab(Q)} than in ${qLab(Q-4)}.${by&&by[2]?` Worst is ${esc(D.cat[by[0]].a)}, where DMart ${D.cat[by[0]].open<=T?'opened':'opens'} in ${mLab2(D.cat[by[0]].open)}: ${Math.round(by[2]/by[1]*100)}% are down. <a data-c="${by[0]}">See it</a>`:''}`)}
+      I.push(`<b>${Math.round(kDn/kAll.length*100)}% of the ${kAll.length.toLocaleString('en-IN')} kiranas we serve in ${esc(scope.toLowerCase()=='all catchments'?'all catchments':scope)}</b> sold less in ${qLab(Q)} than in ${qLab(Q-4)}.${by&&by[2]?` Worst is ${esc(D.cat[by[0]].a)}, where DMart ${D.cat[by[0]].open<=T?'opened':'opens'} in ${mLab2(D.cat[by[0]].open)}: ${Math.round(by[2]/by[1]*100)}% are down. <a data-c="${by[0]}">See it</a>`:''}`)}
     if(CS.ec.size){const live=MP.ds.filter(x=>stS.has(x[1])&&x[2]<=T&&CS.ec.has(x[0])),cs=new Set(live.map(x=>x[1])),f=Math.min(...MP.ds.filter(x=>stS.has(x[1])&&CS.ec.has(x[0])).map(x=>x[2]));
       const all3=[...cs].filter(c=>new Set(live.filter(x=>x[1]==c).map(x=>x[0])).size==CS.ec.size).length;
       I.push(live.length?`<b>${live.length} dark store${live.length>1?'s':''}</b> serve${live.length>1?'':'s'} ${cs.size} of these catchments${CS.ec.size>1&&all3?all3==cs.size?`, each with all ${word(CS.ec.size)} apps`:`; ${all3} ha${all3>1?'ve':'s'} all ${word(CS.ec.size)} apps`:''}.`:isFinite(f)?`No dark stores yet. The first arrives in ${mLab2(f)}.`:'No dark stores in these catchments yet.')}
     if(CS.mt.size){const m=MP.mt.filter(x=>stS.has(x[1])&&x[4]<=T&&CS.mt.has(x[0])),by={};m.forEach(x=>by[x[0]]=(by[x[0]]||0)+1);const top=Object.entries(by).sort((x,y)=>y[1]-x[1])[0];
       if(m.length)I.push(m.length>1?`<b>${m.length} other modern trade stores</b> sit inside these rings${top[1]>1?`, led by ${esc(D.acc[top[0]])} with ${top[1]}`:''}.`:`<b>One other modern trade store</b> sits inside these rings: ${esc(D.acc[m[0][0]])}.`)}
     card=`<div class="ct"><h2>${esc(scope)}</h2><p class="note">${st.length} ring${st.length>1?'s':''} as of ${mLab2(T)}. Tap a ring for its card.</p></div>
-      <div class="facts"><div><span>People</span><b>${ppl(pop)}</b></div><div><span>Households</span><b>${ppl(hh)}</b></div><div><span>Kiranas</span><b>${kir.toLocaleString('en-IN')}</b></div><div><span>DMarts open</span><b>${dmN}</b></div></div>
+      <div class="facts"><div><span>People</span><b>${ppl(pop)}</b></div><div><span>Households</span><b>${ppl(hh)}</b></div><div><span>Kiranas</span><b>${kir.toLocaleString('en-IN')}</b></div><div><span>We serve</span><b>${kAll.length.toLocaleString('en-IN')} (${Math.round(kAll.length/kir*100)}%)</b></div><div><span>DMarts open</span><b>${dmN}</b></div></div>
       <h3>What the map shows</h3><ul class="ins">${I.map(t=>`<li><span>${t}</span></li>`).join('')}</ul>`;
   }
-  $('mH1').textContent=h1;$('mSub').innerHTML=sub;$('mCard').innerHTML=card;
+  $('mH1').textContent=h1;$('mSub').innerHTML=sub;$('mCard').innerHTML=card;saveState();
 }
 function stopPlay(){if(playT){clearInterval(playT);playT=null}const p=$('play');if(p){p.setAttribute('aria-label','Play from April 2019');p.innerHTML='<svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>'}}
+const perFromT=()=>{const Q=Math.floor(mapT/3);per={a:Q*3,b:Math.min(M1,Q*3+2),lab:qLab(Q),k:'q'};mapPer=per.lab};
 let tRaf=0;const tick=()=>{if(tRaf)return;tRaf=requestAnimationFrame(()=>{tRaf=0;renderMap()})};
-$('tSl').addEventListener('input',e=>{stopPlay();mapT=+e.target.value;tick()});
+$('tSl').addEventListener('input',e=>{stopPlay();mapT=+e.target.value;perFromT();tick()});
 $('play').onclick=()=>{if(playT){stopPlay();return}if(mapT>=M1)mapT=M0;$('play').setAttribute('aria-label','Pause');$('play').innerHTML='<svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 3h3v10H4zM9 3h3v10H9z" fill="currentColor"/></svg>';
-  playT=setInterval(()=>{if(mapT>=M1){stopPlay();return}mapT++;renderMap()},450);renderMap()};
+  playT=setInterval(()=>{if(mapT>=M1){stopPlay();return}mapT++;perFromT();renderMap()},450);perFromT();renderMap()};
 $('mLeg').addEventListener('click',e=>{const b=e.target.closest('button[data-l]');if(!b||b.disabled)return;mapLay[b.dataset.l]=!mapLay[b.dataset.l];renderMap()});
 const mapLink=e=>{const a=e.target.closest('[data-c]');if(!a)return;e.preventDefault();$('fStore').value=a.dataset.c=='all'?'all':String(a.dataset.c);render()};
 $('mCard').addEventListener('click',mapLink);
@@ -844,12 +892,12 @@ $('mCard').addEventListener('click',mapLink);
 // ---- Cannibalisation ----
 // An event (a new DMart, a new hypermarket, a quick commerce app arriving) is judged over its first six months:
 // each affected sales line grows vs the same months last year; peers (catchments with no new DMart nearby) set the expected growth.
-let CE=null,cSel=null,LC=null,LCG=null,LCA=null,cArea=null,cDrawing=false,cR=3,cAM=null,cFitArea=false,cRaf=0;
+let CE=null,cPend=null,cSel=null,LC=null,LCG=null,LCA=null,cArea=null,cDrawing=false,cR=3,cAM=null,cFitArea=false,cRaf=0;
 const cLater=()=>{if(!cRaf)cRaf=requestAnimationFrame(()=>{cRaf=0;renderCan()})};
 const edgeOf=()=>[cArea.lat,cArea.lng+cR/(111.32*Math.cos(cArea.lat*Math.PI/180))];
 const serF=f=>{const v=new Float64Array(D.months.length);for(const r of R)if(f(r))for(let m=0;m<v.length;m++)v[m]+=r.v[m];return v};
 const sumV2=(v,a,b)=>{let t=0;for(let m=a;m<=b;m++)t+=v[m];return t};
-const opensNear=(i,x,y)=>D.cat.some((q,j)=>q.open>=x&&q.open<=y&&(j==i||kmTo(i,j)<=5));
+const opensNear=(i,x,y)=>D.cat.some((q,j)=>q.open>=x&&q.open<=y&&(j==i||ringsMeet(D.cat[i],q)));
 function cEvents(){
   const E=[];
   // DMart openings inside the window with at least six months after them; quick commerce and other chains arrive too thinly here to separate from noise
@@ -858,7 +906,7 @@ function cEvents(){
 }
 function cAnalyse(ev,fb){
   const e=ev.e,b=Math.min(e+11,M1),bOk=r=>fb=='all'||r.b==+fb,hit=new Set(ev.c);
-  if(ev.t=='dm')D.cat.forEach((q,i)=>{if(i!=ev.j&&q.open<=e-12&&kmTo(i,ev.j)<=5)hit.add(i)});
+  if(ev.t=='dm')D.cat.forEach((q,i)=>{if(i!=ev.j&&q.open<=e-12&&ringsMeet(q,D.cat[ev.j]))hit.add(i)});
   const darkBy=i=>MP.ds.some(x=>x[1]==i&&x[2]<=b);
   const peers=D.cat.map((_,i)=>i).filter(i=>!hit.has(i)&&[...hit].every(h=>kmTo(i,h)>8)&&!opensNear(i,e-12,b)&&(ev.t!='ec'||!darkBy(i))),pS=new Set(peers);
   const eff=(lab,ch,aff,pf)=>{const A=serF(r=>aff.has(r.c)&&pf(r)&&bOk(r)),P=serF(r=>pS.has(r.c)&&pf(r)&&bOk(r)),act=sumV2(A,e,b),ly=sumV2(A,e-12,b-12),pl=sumV2(P,e-12,b-12);
@@ -876,8 +924,8 @@ function cAnalyse(ev,fb){
   else{add=sumV2(serF(r=>hit.has(r.c)&&r.a==ev.a&&bOk(r)),e,b);addLab=`Our sales on ${D.acc[ev.a]}`;
     if(matureDM.size)L.push(eff(`DMarts in the ${matureDM.size} catchments it reached`,0,matureDM,r=>r.a==0));
     L.push(eff(`Kiranas we serve in those catchments`,1,hit,r=>r.ch==1))}
-  const lines=L.filter(Boolean),lost=lines.reduce((t,x)=>t+Math.min(0,x.d),0),net=add+lines.reduce((t,x)=>t+x.d,0);
-  return {ev,e,b,n:b-e+1,add,addLab,lines,lost,net,share:add>0?-lost/add:0,peers,hit:[...hit]};
+  const lines=L.filter(Boolean),lost=lines.reduce((t,x)=>t+Math.min(0,x.d),0),gain=lines.reduce((t,x)=>t+Math.max(0,x.d),0),net=add+lost+gain;
+  return {ev,e,b,n:b-e+1,add,addLab,lines,lost,gain,net,share:add>0?(add-net)/add:0,peers,hit:[...hit]};
 }
 function cInit(){
   LC=L.map('cmap',{center:[12.97,77.6],zoom:10,zoomControl:false,scrollWheelZoom:false,zoomSnap:.25});
@@ -910,6 +958,7 @@ function cArea2(fb){
     kv:inK.length?qs.reduce((t,q)=>t+g(inK,q),0)/qs.length/inK.length:0,kvp:inK.length?qs.reduce((t,q)=>t+g(inK,q-4),0)/qs.length/inK.length:0,kdn:inK.filter(k=>qs.every(q=>k.q[q]<k.q[q-4]*.95)).length};
 }
 // before vs after, store by store, for one opening: the same 12 months a year earlier against its first 12 months
+const fL=v=>v.toLocaleString('en-IN',{maximumFractionDigits:1,minimumFractionDigits:1});
 function cStores(x,fb){
   if(x.ev.t!='dm'||x.add<=0)return '';
   const bOk=r=>fb=='all'||r.b==+fb,gD=(x.lines.find(l=>l.ch==0)||{}).gp,gK=(x.lines.find(l=>l.ch==1)||{}).gp,rows=[];
@@ -919,24 +968,25 @@ function cStores(x,fb){
   x.hit.filter(i=>i!=x.ev.j).forEach(i=>one(`Kiranas, ${D.cat[i].a} ring`,r=>r.c==i&&r.ch==1,gK));
   if(!rows.length)return '';
   return `<p class="tbh">Which of our stores felt it</p><p class="note">Before = ${mLab2(x.e-12)} to ${mLab2(x.b-12)}. After = ${mLab2(x.e)} to ${mLab2(x.b)}, its first ${x.n} months. Over the same months peers grew ${gD!=null?pct(gD)+' at DMart':''}${gD!=null&&gK!=null?' and ':''}${gK!=null?pct(gK)+' at kiranas':''}.</p>
-    <div class="tscroll"><table class="tbl"><tr><th>Our sales at</th><th>Before</th><th>After</th><th>Change</th></tr>${rows.map(r=>`<tr><td>${esc(r.lab)}</td><td>${r.bf?fmt(r.bf):'None'}</td><td>${r.af?fmt(r.af):'None'}</td>${r.g==null?'<td>New</td>':`<td class="${r.gp!=null&&r.g<r.gp-.03?'d':cls(r.g)}">${pct(r.g)}${r.gp!=null&&r.g<r.gp-.03?' ▾':''}</td>`}</tr>`).join('')}</table></div>
+    <div class="tscroll"><table class="tbl"><tr><th>Our sales at</th><th>Before, ₹ L</th><th>After, ₹ L</th><th>Change</th></tr>${rows.map(r=>`<tr><td>${esc(r.lab)}</td><td>${r.bf?fL(r.bf):'None'}</td><td>${r.af?fL(r.af):'None'}</td>${r.g==null?'<td>New</td>':`<td class="${r.gp!=null&&r.g<r.gp-.03?'d':cls(r.g)}">${pct(r.g)}${r.gp!=null&&r.g<r.gp-.03?' ▾':''}</td>`}</tr>`).join('')}</table></div>
     <p class="note">▾ marks a store that grew at least 3 points slower than its peers.</p>`;
 }
 function renderCan(){
   if(!MP||!LC)return;
   const fb=$('fBrand').value;$('reset').hidden=fb=='all'&&cSel==null&&!cArea;
   if(!CE)CE=cEvents();
+  if(cPend!=null){const k=CE.findIndex(e=>e.t=='dm'&&e.j==cPend);if(k>=0){cSel=k;if(LCA&&LCA._c){LCA.clearLayers();LCA._c=null}}cPend=null}
   const A=CE.map(ev=>cAnalyse(ev,fb)),dm=A.filter(x=>x.ev.t=='dm'&&x.add>0);
   if(cSel==null){const top=dm.slice().sort((x,y)=>x.lost-y.lost)[0];cSel=top?CE.indexOf(top.ev):0}
   const C={acc:col('--acc'),gt:col('--gt'),dn:col('--down'),qc:col('--qc'),bg:col('--bg'),mute:col('--mute')};
   LCG.clearLayers();
   // event list
-  $('cList').innerHTML=A.map((x,i)=>{const s=x.add<=0?'No sales yet':x.share>=1?'Lost more than it added':x.share>=.1?`${Math.round(x.share*100)}% came from our own stores`:'Mostly new business';
+  $('cList').innerHTML=A.map((x,i)=>{const s=x.add<=0?'No sales yet':x.share>=1?'Lost more than it added':x.share>=.1?`${Math.round(x.share*100)}% came from our existing outlets`:'Mostly new business';
     return `<button class="row${cSel===i?' on':''}" data-i="${i}" data-pi="${i}"><span class="n">${esc(x.ev.lab)}<small>Opened ${mLab2(x.e)} · first ${x.n} months to ${mLab2(x.b)}</small></span><span class="cs ${x.share>=.1?'d':'u'}">${s}</span></button>`}).join('');
-  $('cListNote').innerHTML=`Each opening is judged on its first 12 months against the same months a year earlier. <b>“x% came from our own stores”</b>: of every ₹100 the new DMart sold of our brands, ₹x was lost at our older DMarts and kiranas nearby, beyond what peers grew. <b>“Lost more than it added”</b>: those losses were bigger than its sales. <b>“Mostly new business”</b>: under ₹10 in every ₹100. ${HOVER?'Hover a row for the numbers; click':'Tap'} a row to see it on the map.`;
+  $('cListNote').innerHTML=`Each opening is judged on its first 12 months against the same months a year earlier. <b>“x% came from our existing outlets”</b>: of every ₹100 the new DMart sold of our brands, ₹x was lost at our older DMarts and kiranas nearby, net of any that grew faster than peers. <b>“Lost more than it added”</b>: those losses were bigger than its sales. <b>“Mostly new business”</b>: under ₹10 in every ₹100. ${HOVER?'Hover a row for the numbers; click':'Tap'} a row to see it on the map.`;
   $('cList')._get=row=>{const x=A[+row.dataset.pi];if(x.add<=0)return [`<div class="h">${esc(x.ev.lab)}</div><div class="p">Opened ${mLab2(x.e)} · none of our sales there yet</div>`];return [`<div class="h">${esc(x.ev.lab)}</div><div class="p">First ${x.n} months, ${mLab2(x.e)} to ${mLab2(x.b)}</div><table class="tbl">
-    <tr><td>Our sales at the new DMart</td><td>${fmt(x.add)}</td></tr><tr><td>Lost at our older stores nearby</td><td class="${x.lost<0?'d':''}">${x.lost<0?'−'+fmt(-x.lost):'None'}</td></tr>
-    <tr><td>Share taken from our own stores</td><td>${Math.round(x.share*100)}%</td></tr><tr class="t"><td>Net gain for us</td><td class="${cls(x.net)}">${x.net<0?'−':'+'}${fmt(Math.abs(x.net))}</td></tr></table><div class="f">Losses are against what each store would have sold growing like peers, ${mLab2(x.e-12)} to ${mLab2(x.b-12)} as the base.</div>`]};
+    <tr><td>Our sales at the new DMart</td><td>${fmt(x.add)}</td></tr><tr><td>Lost at our older outlets nearby</td><td class="${x.lost<0?'d':''}">${x.lost<0?'−'+fmt(-x.lost):'None'}</td></tr>${x.gain>0?`<tr><td>Ahead of peers nearby</td><td class="u">+${fmt(x.gain)}</td></tr>`:''}
+    <tr><td>Net share taken from our existing outlets</td><td>${Math.round(x.share*100)}%</td></tr><tr class="t"><td>Net gain for us</td><td class="${cls(x.net)}">${x.net<0?'−':'+'}${fmt(Math.abs(x.net))}</td></tr></table><div class="f">Losses are against what each store would have sold growing like peers, ${mLab2(x.e-12)} to ${mLab2(x.b-12)} as the base.</div>`]};
   $('cDraw').setAttribute('aria-pressed',String(cSel==='area'||cDrawing));
   let h1,sub,body,fit;
   if(cSel==='area'&&cArea){
@@ -973,13 +1023,13 @@ function renderCan(){
     const x=A[cSel],ev=x.ev;$('cAreaCtl').hidden=true;$('cChartP').hidden=false;
     const evDesc=ev.t=='dm'?`opened in ${mLab2(x.e)}`:ev.t=='mt'?`opened in ${mLab2(x.e)}`:`first dark store in ${mLab2(x.e)}`;
     const mo=x.n==12?'year':x.n+' months';
-    h1=x.add<=0?`${ev.lab}: none of our sales there yet`:x.share>=1?`${ev.lab}: we lost more nearby than it added`:x.share>=.1?`${ev.lab}: ${Math.round(x.share*100)}% of its sales came out of our own stores`:`${ev.lab} brought mostly new business`;
-    sub=x.add>0?`In its first ${mo} it ${ev.t=='ec'?'sold':'added'} ${fmt(x.add)} for us${x.lost<0?`, while our other outlets nearby fell ${fmt(-x.lost)} short of what peers grew`:''}. Net gain: <b>${x.net>=0?fmt(x.net):'−'+fmt(-x.net)}</b>.`:`It ${evDesc}.`;
+    h1=x.add<=0?`${ev.lab}: none of our sales there yet`:x.share>=1?`${ev.lab}: we lost more nearby than it added`:x.share>=.1?`${ev.lab}: ${Math.round(x.share*100)}% of its sales came out of our existing outlets`:`${ev.lab} brought mostly new business`;
+    sub=x.add>0?`In its first ${mo} it ${ev.t=='ec'?'sold':'added'} ${fmt(x.add)} for us.${x.lost<0?` Our other outlets nearby fell ${fmt(-x.lost)} short of what peers grew`:''}${x.gain>0?`${x.lost<0?', and':' Our other outlets nearby'} ran ${fmt(x.gain)} ahead of peers`:''}${x.lost<0||x.gain>0?'.':''} Net gain: <b>${x.net>=0?fmt(x.net):'−'+fmt(-x.net)}</b>.`:`It ${evDesc}.`;
     const mx=Math.max(1e-6,x.add,...x.lines.map(l=>Math.abs(l.d)),Math.abs(x.net));
     const bar=(lab,sm,v,c,pi)=>`<div class="wf"${pi==null?'':` data-pi="${pi}"`}><span class="n">${lab}${sm?`<small>${sm}</small>`:''}</span><div class="wt"><i class="${v<0?'neg':''}" style="width:${Math.abs(v)/mx*50}%;background:var(${c})"></i></div><b class="${v<0?'d':''}">${v<0?'−':'+'}${fmt(Math.abs(v))}</b></div>`;
     body=`<div class="wfs">${bar(esc(x.addLab),'new sales, first '+mo,x.add,ev.t=='ec'?'--qc':'--acc')}${x.lines.map((l,li)=>bar(esc(l.lab),`${pct(l.ga)} vs a year earlier; peers ${pct(l.gp)}`,l.d,l.ch==1?'--gt':'--acc',li)).join('')}
       <div class="wf tt">${'<span class="n">Net for us</span>'}<div class="wt"><i class="${x.net<0?'neg':''}" style="width:${Math.abs(x.net)/mx*50}%;background:var(--ink)"></i></div><b class="${x.net<0?'d':''}">${x.net<0?'−':'+'}${fmt(Math.abs(x.net))}</b></div></div>
-      <p class="note">${mLab2(x.e)} to ${mLab2(x.b)} against the same months a year earlier. Peers: ${x.peers.length} catchments with no new DMart within 5 km${ev.t=='ec'?' and no dark store':''}, so the gap is the effect.</p>${cStores(x,fb)}`;
+      <p class="note">${mLab2(x.e)} to ${mLab2(x.b)} against the same months a year earlier. Peers: ${x.peers.length} catchments more than 8 km away whose rings no new DMart touched${ev.t=='ec'?' and no dark store':''}, so the gap is the effect.</p>${cStores(x,fb)}`;
     const per2=`${mLab2(x.e)} to ${mLab2(x.b)}`,ly2=`${mLab2(x.e-12)} to ${mLab2(x.b-12)}`;
     $('cBody')._get=row=>{const l=x.lines[+row.dataset.pi],exp=l.ly*(1+l.gp);return [`<div class="h">${esc(l.lab)}</div><div class="p">How the ${l.d<0?'loss':'gain'} is worked out</div><table class="tbl">
       <tr><td>Sales, ${per2}</td><td>${fmt(l.act)}</td></tr><tr><td>Same months a year earlier</td><td>${fmt(l.ly)}</td></tr>
@@ -990,8 +1040,8 @@ function renderCan(){
     const ba=f=>{const v=serF(r=>f(r)&&(fb=='all'||r.b==+fb)),bf=sumV2(v,x.e-12,x.b-12),af=sumV2(v,x.e,x.b);return bf>0?`${fmt(af)} after vs ${fmt(bf)} before, <span class="${cls(af/bf-1)}">${pct(af/bf-1)}</span>`:af>0?`${fmt(af)} in its first ${x.n} months`:'No sales'};
     const win=`<br><small>Before ${mLab2(x.e-12)}–${mLab2(x.b-12)} · after ${mLab2(x.e)}–${mLab2(x.b)}</small>`;
     // every other DMart, muted, so the opening sits in its place on the map
-    D.cat.forEach((k,i)=>{if(x.hit.includes(i)||k.open>x.b)return;L.circleMarker([k.lat,k.lng],{radius:4,color:C.bg,weight:1.5,fillColor:C.mute,fillOpacity:.7}).addTo(LCG).bindTooltip(`<b>DMart ${esc(k.a)}</b><br>Since ${mLab2(k.open)} · more than 5 km away, not counted`)});
-    x.hit.forEach(i=>{const k=D.cat[i],main=ev.c.includes(i);L.circle([k.lat,k.lng],{radius:k.r*1000,color:C.acc,weight:main?3:1.5,fillColor:C.acc,fillOpacity:main?.12:.05,dashArray:main?null:'5 4'}).addTo(LCG).bindTooltip(()=>`<b>${esc(k.n)} · ${k.r} km ring</b><br>Kiranas we serve: ${ba(r=>r.c==i&&r.ch==1)}${win}`,{sticky:true});
+    D.cat.forEach((k,i)=>{if(x.hit.includes(i)||k.open>x.b)return;L.circleMarker([k.lat,k.lng],{radius:4,color:C.bg,weight:1.5,fillColor:C.mute,fillOpacity:.7}).addTo(LCG).bindTooltip(`<b>DMart ${esc(k.a)}</b><br>Since ${mLab2(k.open)} · its ring does not touch, so not counted`)});
+    x.hit.forEach(i=>{const k=D.cat[i],main=ev.c.includes(i);L.circle([k.lat,k.lng],{radius:k.r*1000,color:C.acc,weight:main?3:1.5,fillColor:C.acc,fillOpacity:main?.12:.05,dashArray:main?null:'5 4'}).addTo(LCG).bindTooltip(()=>`<b>${esc(k.a)} (${esc(k.n)}) · ${k.r} km ring</b><br>Kiranas we serve: ${ba(r=>r.c==i&&r.ch==1)}${win}`,{sticky:true});
       L.circleMarker([k.lat,k.lng],{radius:main&&ev.t=='dm'?8:5.5,color:C.bg,weight:2,fillColor:C.acc,fillOpacity:1}).addTo(LCG).bindTooltip(()=>`<b>DMart ${esc(k.a)}${main?' · the new store':''}</b><br>Since ${mLab2(k.open)}<br>Our sales: ${ba(r=>r.c==i&&r.a==0)}${win}`)});
     MP.K.filter(k=>x.hit.includes(k.c)).forEach(k=>{const Q=Math.floor(x.b/3),v=k.q[Q],p=k.q[Q-4];L.circleMarker([k.lat,k.lng],{radius:2.8,stroke:false,fillColor:kDown(k,Q)?C.dn:C.gt,fillOpacity:.85}).addTo(LCG).bindTooltip(`<b>${esc(k.nm)}</b><br>${fk(v)} a month in ${qLab(Q)}${p>0?`, <span class="${cls(v/p-1)}">${pct(v/p-1)}</span> vs ${fk(p)} in ${qLab(Q-4)}`:''}`)});
     if(ev.t=='mt')L.circleMarker(ev.ll,{radius:7,color:C.acc,weight:3,fillColor:C.bg,fillOpacity:1}).addTo(LCG).bindTooltip(esc(ev.lab));
@@ -1000,7 +1050,7 @@ function renderCan(){
     cChart.x=x;drawCan();
   }
   $('cNote').textContent=cSel==='area'?'':`Rupee effect over the first year, against what each group would have sold growing like its peers. ${HOVER?'Hover':'Tap'} a line to see the working.`;$('cNote').hidden=cSel==='area';
-  $('cH1').innerHTML=esc(h1);$('cSub').innerHTML=sub;$('cBody').innerHTML=body;
+  $('cH1').innerHTML=esc(h1);saveState();$('cSub').innerHTML=sub;$('cBody').innerHTML=body;
   const fk2=JSON.stringify(fit);if(fit&&cChart.fit!=fk2&&LC.getContainer().clientWidth){cChart.fit=fk2;try{LC.fitBounds(fit,{padding:[18,18],maxZoom:14})}catch(x){LC.setView([12.97,77.6],10)}}
 }
 const cChart=$('cChart'),cFig=$('cFig');
@@ -1028,7 +1078,7 @@ function drawCan(){
     mk.innerHTML=pts.map(p=>`<circle cx="${X(m)}" cy="${Y(p.y)}" r="4" fill="var(${p.s.c})" stroke="var(--bg)" stroke-width="2"/>`).join('');
     tip.innerHTML=`<div class="h">${mLab(m)}</div><div class="s">Sales growth vs ${mLab(m-12)}${m<x.e?' · before it opened':m==x.e?' · the month it opened':' · after it opened'}</div>`+pts.map(p=>`<div><span><i class="dot" style="background:var(${p.s.c});${p.s.d?'opacity:.55':''}"></i>${esc(p.s.lab)}</span><b class="${cls(p.y)}">${pct(p.y)}</b></div>`).join('');
     const tw=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(W-tw,X(m)+(X(m)>W/2?-tw-14:14)))+'px';tip.style.top=mt+8+'px';tip.style.opacity=1};
-  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});hit.addEventListener('mouseleave',()=>{tip.style.opacity=0;xh.setAttribute('opacity',0);mk.innerHTML=''});
+  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});{const o=()=>{tip.style.opacity=0;xh.setAttribute('opacity',0);mk.innerHTML=''};hit.addEventListener('mouseleave',o);touchOut(hit,o)};
   $('cChNote').textContent=`Each point is one month's sales against the same month a year earlier. Solid lines are the stores the opening touched; dashed lines are their peers, which had no new DMart nearby. A solid line falling below its dashed line after the opening is the hit. ${HOVER?'Hover':'Tap'} the chart for each month.`;
   $('cLeg').innerHTML=lines.map(l=>`<span><i class="dot" style="background:var(${l.ch==1?'--gt':'--acc'})"></i>${esc(nm(l))}</span>`).join('')+'<span>Dashed: peers</span>';
 }
@@ -1084,18 +1134,18 @@ const FN=[
  kn:'ಸರ್, ಹೊಂಗಸಂದ್ರ DMart ಅಲ್ಲಿ ತುಳಸಿ ಪ್ಯೂರ್ hand wash ಗೆ end-cap ಸಿಕ್ತು. Billing counter ಹತ್ರನೇ ಇದೆ ಸರ್.',
  en:'Sir, Tulsi Pure hand wash got an end-cap at Hongasandra DMart, right by the billing counter.',
  s:{l:'Tulsi Pure at Hongasandra DMart',sh:'Hongasandra DMart',f:{c:6,a:0,b:6}},p:PD([6],6)},
-{m:44,d:15,c:16,who:'Puneeth',ssm:'Senthil',k:'shelf',dir:1,gist:'New Sparkle liquid detergent pack got eye-level shelf',
- kn:'ಸರ್, ದೊಡ್ಡಬಳ್ಳಾಪುರ DMart ಅಲ್ಲಿ ಸ್ಪಾರ್ಕಲ್ liquid detergent ಹೊಸ pack ಗೆ eye-level shelf ಸಿಕ್ತು. ಜನ ತಗೊಳ್ತಿದಾರೆ.',
- en:'Sir, at Doddaballapur DMart the new Sparkle liquid detergent pack got an eye-level shelf. People are picking it up.',
- s:{l:'Sparkle at Doddaballapur DMart',sh:'Doddaballapur DMart',f:{c:16,a:0,b:2}},p:PD([16],2)},
+{m:44,d:15,c:16,who:'Puneeth',ssm:'Senthil',k:'shelf',dir:1,gist:'Tulsi Pure soap got an eye-level shelf at Doddaballapur DMart',
+ kn:'ಸರ್, ದೊಡ್ಡಬಳ್ಳಾಪುರ DMart ಅಲ್ಲಿ ತುಳಸಿ ಪ್ಯೂರ್ soap ಗೆ eye-level shelf ಸಿಕ್ತು. ಜನ ತಗೊಳ್ತಿದಾರೆ.',
+ en:'Sir, at Doddaballapur DMart Tulsi Pure soap got an eye-level shelf. People are picking it up.',
+ s:{l:'Tulsi Pure at Doddaballapur DMart',sh:'Doddaballapur DMart',f:{c:16,a:0,b:6}},p:PD([16],6)},
 {m:45,d:10,c:23,who:'Basavaraj',ssm:'Suresh',k:'comp',dir:-1,gist:'DMart arrives in Tumakuru town; kiranas cutting orders',
  kn:'ಸರ್, ತುಮಕೂರು ಟೌನ್ ಗೆ DMart ಬಂತು. ಅಂಗಡಿಯವರು tension ಅಲ್ಲಿದಾರೆ, order ಕಮ್ಮಿ ಮಾಡ್ತಿದಾರೆ.',
  en:'Sir, DMart has come to Tumakuru town. The shopkeepers are worried and are cutting their orders.',
  s:{l:'kiranas in Tumakuru',sh:'Tumakuru kiranas',f:{c:23,ch:1}},p:PG([23])},
-{m:45,d:24,c:7,who:'Anand',ssm:'Suresh',k:'shelf',dir:-1,gist:'Aura deo out of stock at Kanakapura Road DMart',
- kn:'ಸರ್, ಕನಕಪುರ ರೋಡ್ DMart ಅಲ್ಲಿ ಔರಾ deo ಎರಡು ವಾರದಿಂದ stock ಇಲ್ಲ. Distributor ಹತ್ರ ಕೂಡ short ಇದೆ.',
- en:'Sir, Aura deo has been out of stock at Kanakapura Road DMart for two weeks. The distributor is short too.',
- s:{l:'Aura at Kanakapura Road DMart',sh:'Kanakapura Rd DMart',f:{c:7,a:0,b:1}},p:PD([7],1)},
+{m:45,d:24,c:7,who:'Anand',ssm:'Suresh',k:'shelf',dir:-1,gist:'Sparkle liquid detergent out of stock at Kanakapura Road DMart',
+ kn:'ಸರ್, ಕನಕಪುರ ರೋಡ್ DMart ಅಲ್ಲಿ ಸ್ಪಾರ್ಕಲ್ liquid detergent ಎರಡು ವಾರದಿಂದ stock ಇಲ್ಲ. Distributor ಹತ್ರ ಕೂಡ short ಇದೆ.',
+ en:'Sir, Sparkle liquid detergent has been out of stock at Kanakapura Road DMart for two weeks. The distributor is short too.',
+ s:{l:'Sparkle at Kanakapura Road DMart',sh:'Kanakapura Rd DMart',f:{c:7,a:0,b:2}},p:PD([7],2)},
 {m:48,d:7,c:0,who:'Girish',ssm:'Senthil',k:'comp',dir:-1,gist:'Carmelaram DMart opened; watch the Sarjapur Road DMart',
  kn:'ಸರ್, ಕಾರ್ಮೆಲರಾಮ್ ಅಲ್ಲಿ DMart open ಆಯ್ತು, ವೈಟ್‌ಫೀಲ್ಡ್ ಇಂದ ಆರು ಕಿಲೋಮೀಟರ್. ಸರ್ಜಾಪುರ ರೋಡ್ DMart ಮೇಲೆ ಒಂದು ಕಣ್ಣು ಇಡಿ, ಅಲ್ಲಿ ಜನ ಕಮ್ಮಿ ಆಗ್ಬಹುದು.',
  en:'Sir, a DMart has opened at Carmelaram, six km from Whitefield. Keep an eye on the Sarjapur Road DMart; footfall there may drop.',
@@ -1116,10 +1166,10 @@ const FN=[
  kn:'ಸರ್, ಸರ್ಜಾಪುರ ಅಲ್ಲಿ offtake slow ಆಗ್ತಿದೆ. Gated community ಜನ ಎಲ್ಲಾ quick commerce ಅಲ್ಲಿ order ಮಾಡ್ತಿದಾರೆ.',
  en:'Sir, offtake is slowing in Sarjapur. People in the gated communities are all ordering on quick commerce.',
  s:{l:'Sarjapur DMart',sh:'Sarjapur DMart',f:{c:15,a:0}},p:PD([15,0,24])},
-{m:54,d:20,c:4,who:'Madhu',ssm:'Suresh',k:'shelf',dir:1,gist:'Aura deo won the festive gondola end at Electronic City DMart',
- kn:'ಸರ್, ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿ DMart ಅಲ್ಲಿ ಹಬ್ಬಕ್ಕೆ ಔರಾ deo ಗೆ gondola end ಸಿಕ್ತು. Display ಚೆನ್ನಾಗಿ ಬಂದಿದೆ, photo ಕಳ್ಸಿದೀನಿ.',
- en:'Sir, we got the festive gondola end for Aura deo at Electronic City DMart. The display has come out well; I have sent a photo.',
- s:{l:'Aura at Electronic City DMart',sh:'Electronic City DMart',f:{c:4,a:0,b:1}},p:PD([4],1)},
+{m:54,d:20,c:4,who:'Madhu',ssm:'Suresh',k:'shelf',dir:1,gist:'Gleam dishwash won the festive gondola end at Electronic City DMart',
+ kn:'ಸರ್, ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಿಟಿ DMart ಅಲ್ಲಿ ಹಬ್ಬಕ್ಕೆ ಗ್ಲೀಮ್ dishwash ಗೆ gondola end ಸಿಕ್ತು. Display ಚೆನ್ನಾಗಿ ಬಂದಿದೆ, photo ಕಳ್ಸಿದೀನಿ.',
+ en:'Sir, we got the festive gondola end for Gleam dishwash at Electronic City DMart. The display has come out well; I have sent a photo.',
+ s:{l:'Gleam at Electronic City DMart',sh:'Electronic City DMart',f:{c:4,a:0,b:4}},p:PD([4],4)},
 {m:55,d:17,c:1,who:'Ravi Kumar',ssm:'Mahesh',k:'comp',dir:-1,gist:'Since Srigandha Nagar DMart opened, offtake slowed again',
  kn:'ಸರ್, ಶ್ರೀಗಂಧನಗರ DMart ಬಂದಾಗಿಂದ ವಿಜಯನಗರ offtake ಮತ್ತೆ slow ಆಗಿದೆ. ದೊಡ್ಡ family purchase ಎಲ್ಲಾ ಅಲ್ಲಿಗೆ ಹೋಗ್ತಿದೆ.',
  en:'Sir, since the Srigandha Nagar DMart came, Vijayanagar offtake has slowed again. The big family shopping is all going there.',
@@ -1159,8 +1209,8 @@ function fVerd(n){const r=n.r,B=rngLab(...r.B),nm=n.who.split(' ')[0];let t=`<b>
 // tap or hover details for a note
 const fPop=n=>`<div class="h">${esc(mLab(n.m))} · ${esc(D.cat[n.c].a)}</div><div class="p">${esc(n.who)}: ${esc(n.gist)}</div><div>${fDot(n.v)}<b>${VL[n.v]}.</b> ${esc(fLine(n))}</div>`;
 function renderFi(){fCalc();const N=FN.length,X=FN.filter(n=>n.r.borne).length,Y=FN.filter(n=>n.r.early).length,who=new Set(FN.map(n=>n.who)).size;
-  $('fH1').textContent=`The field called it in ${X} of ${N} notes`;
-  $('fSub').textContent=`In ${Y} of them our sales moved only after the salesman flagged it. ${N} voice notes from ${who} salesmen, ${mLab(FN[0].m)} to ${mLab(FN.at(-1).m)}.`;
+  $('fH1').textContent=`Borne out in ${X} of ${N} notes; ${Y} flagged before the numbers moved`;
+  $('fSub').textContent=`${N} voice notes from ${who} salesmen, ${mLab(FN[0].m)} to ${mLab(FN.at(-1).m)}. ${N-X} did not show up in the numbers, which keeps the rest honest.`;saveState();
   $('fLeg').innerHTML=`<span>${fDot('early')}Called early</span><span>${fDot('borne')}Borne out</span>${FN.some(n=>n.v=='no')?`<span>${fDot('no')}Not borne out</span>`:''}`;
   $('fListNote').textContent=`Newest first. Called early: sales moved his way only after the note. Borne out: the move had already started. ${HOVER?'Hover for the numbers, click to open.':'Tap to open.'}`;
   $('fList').innerHTML=FN.map((n,i)=>[n,i]).reverse().map(([n,i])=>`<button class="row${i==fSel?' on':''}" data-i="${i}" data-pi="${i}"><span class="n">${esc(mLab(n.m))} · ${esc(D.cat[n.c].a)}<small>${esc(n.who)}: ${esc(n.gist)}</small></span><span class="v">${fDot(n.v)}${VL[n.v]}</span></button>`).join('');
@@ -1217,7 +1267,7 @@ function drawFi(){const n=fSel==null?null:FN[fSel],W=$('fFig').clientWidth,H=$('
     mk.innerHTML=pts.map(s=>`<circle cx="${X(m)}" cy="${Y(s.y(m))}" r="4" fill="var(${s.c})" stroke="var(--bg)" stroke-width="2"/>`).join('');
     tip.innerHTML=`<div class="h">${mLab(m)}</div><div class="s">${n.share?'E-com share of our sales':'Sales growth vs '+mLab(m-12)}${m<n.m?' · before the note':m==n.m?' · the month of the note':m>=r.A[0]&&m<=r.A[1]?' · judged':' · after the note'}</div>`+pts.map(s=>`<div><span><i class="dot" style="background:var(${s.c});${s.d?'opacity:.5':''}"></i>${esc(s.lab)}</span><b>${s.tip(m)}</b></div>`).join('');
     const tw=tip.offsetWidth;tip.style.left=Math.max(0,Math.min(W-tw,X(m)+(X(m)>W/2?-tw-14:14)))+'px';tip.style.top=mt+8+'px';tip.style.opacity=1};
-  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});hit.addEventListener('mouseleave',()=>{tip.style.opacity=0;xh.setAttribute('opacity',0);mk.innerHTML=''})}
+  hit.addEventListener('mousemove',move);hit.addEventListener('touchstart',move,{passive:true});hit.addEventListener('touchmove',move,{passive:true});{const o=()=>{tip.style.opacity=0;xh.setAttribute('opacity',0);mk.innerHTML=''};hit.addEventListener('mouseleave',o);touchOut(hit,o)}}
 // play: the note is written out word by word, as it is transcribed
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const fIcon=p=>p?'<svg viewBox="0 0 16 16"><rect x="3" y="3" width="10" height="10" rx="1.5"/></svg>':'<svg viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z"/></svg>';
@@ -1243,23 +1293,36 @@ const FYM=n=>[(n-19)*12,(n-19)*12+11];
 const aTbl=(head,rows)=>`<div class="tscroll"><table class="tbl"><tr>${head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr>${rows.map(r=>`<tr${r.t?' class="t"':''}>${r.c.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
 const aG=(c,p)=>p>0?`<span class="${cls(c/p-1)}">${pct(c/p-1)}</span>`:'New';
 const aBy=(key,a,b,f)=>{const o={};for(const r of R)if(!f||f(r)){const k=key(r);let t=0,p=0;for(let m=a;m<=b;m++){t+=r.v[m];p+=r.v[m-12]}o[k]=o[k]||{c:0,p:0};o[k].c+=t;o[k].p+=p}return o};
-const aSrc=(t,tab)=>`<p class="src">Source: ${esc(t)}${tab?` · <a href="#" data-go="${esc(tab)}">Open ${esc(tab)}</a>`:''}</p>`;
+const aSrc=(t,tab,ev)=>`<p class="src">Source: ${esc(t)}${tab?` · <a href="#" data-go="${esc(tab)}"${ev!=null?` data-ev="${ev}"`:''}>Open ${esc(tab)}</a>`:''}</p>`;
 const ASK=[
  {q:'Which channel grew fastest in FY23?',a(){const [a,b]=FYM(23),o=aBy(r=>r.ch,a,b),T={c:0,p:0};Object.values(o).forEach(x=>{T.c+=x.c;T.p+=x.p});const top=[0,1,2].sort((x,y)=>o[y].c/o[y].p-o[x].c/o[x].p)[0];
    return `<p><b>${CH[top]} grew fastest in FY23: ${pct(o[top].c/o[top].p-1)} on FY22.</b></p>`+aTbl(['Channel','FY23','FY22','Growth on FY22'],[0,1,2].map(c=>({c:[esc(CH[c]),fmt(o[c].c),fmt(o[c].p),aG(o[c].c,o[c].p)]})).concat([{t:1,c:['All channels',fmt(T.c),fmt(T.p),aG(T.c,T.p)]}]))+aSrc('our sales, Apr 2022–Mar 2023 against Apr 2021–Mar 2022','Overview')}},
  {q:'Which catchments slowed most in FY23?',a(){const [a,b]=FYM(23),o=aBy(r=>r.c,a,b),T={c:0,p:0};Object.values(o).forEach(x=>{T.c+=x.c;T.p+=x.p});
    const l=Object.entries(o).filter(([c,x])=>x.p>0&&D.cat[c].open<a-12).map(([c,x])=>[+c,x,x.c/x.p-1]).sort((x,y)=>x[2]-y[2]).slice(0,5),k=D.cat[l[0][0]];
-   return `<p><b>${esc(k.a)} slowed most in FY23: ${pct(l[0][2])} on FY22, against ${pct(T.c/T.p-1)} for all catchments.</b></p>`+aTbl(['Catchment','FY23','FY22','Growth on FY22'],l.map(([c,x])=>({c:[`${esc(D.cat[c].a)} <small style="color:var(--mute)">${esc(D.cat[c].n)}</small>`,fmt(x.c),fmt(x.p),aG(x.c,x.p)]})).concat([{t:1,c:['All catchments',fmt(T.c),fmt(T.p),aG(T.c,T.p)]}]))+aSrc('our sales in all channels, FY23 against FY22; catchments whose DMart opened in FY22 or later are left out','Map & catchments')}},
- {q:'Why did Vijayanagar slow in FY23?',a(){const [a,b]=FYM(23),G=f=>{const c=S(a,b,f),p=S(a-12,b-12,f);return [c,p]},sg=D.cat[22],vj=D.cat[1],d=km(vj,sg).toFixed(1);
+   return `<p><b>${esc(k.a)} slowed most in FY23: ${pct(l[0][2])} on FY22, against ${pct(T.c/T.p-1)} for all catchments.</b></p>`+aTbl(['Catchment','FY23','FY22','Growth on FY22'],l.map(([c,x])=>({c:[`${esc(D.cat[c].a)} <small style="color:var(--mute)">(${esc(D.cat[c].n)})</small>`,fmt(x.c),fmt(x.p),aG(x.c,x.p)]})).concat([{t:1,c:['All catchments',fmt(T.c),fmt(T.p),aG(T.c,T.p)]}]))+aSrc('our sales in all channels, FY23 against FY22; catchments whose DMart opened in FY22 or later are left out','Map & catchments')}},
+ {q:'Why did Vijayanagar lag its peers in FY23?',a(){const [a,b]=FYM(23),G=f=>{const c=S(a,b,f),p=S(a-12,b-12,f);return [c,p]},sg=D.cat[22],vj=D.cat[1],d=km(vj,sg).toFixed(1);
    const L=[['Vijayanagar DMart',fF({c:1,a:0})],['Vijayanagar kiranas',fF({c:1,ch:1})],['Peer DMarts, no new store nearby',fF({a:0,peer:1,ex:[1,22,12,17]})]].map(([n,f])=>[n,...G(f)]),gv=L[0][1]/L[0][2]-1,gp=L[2][1]/L[2][2]-1;
    const note=FN.find(n=>n.c==1&&n.m>=a-12);
-   return `<p><b>Srigandha Nagar DMart opened in ${mLab(sg.open)}, ${d} km away, and took Vijayanagar shoppers: our sales at Vijayanagar DMart grew ${pct(gv)} in FY23, against ${pct(gp)} at peer DMarts.</b></p>`+aTbl(['Line','FY23','FY22','Growth on FY22'],L.map(([n,c,p])=>({c:[esc(n),fmt(c),fmt(p),aG(c,p)]})))+(note?`<p>Field note, ${esc(fDate(note))}, ${esc(note.who)}: “${esc(note.en)}”</p>`:'')+aSrc('our sales, Apr 2022–Mar 2023 against Apr 2021–Mar 2022','Cannibalisation')}},
+   return `<p><b>Vijayanagar DMart lagged its peers in FY23: our sales there grew ${pct(gv)} on FY22, against ${pct(gp)} at peer DMarts. Srigandha Nagar DMart opened in ${mLab(sg.open)}, ${d} km away, and the two rings touch.</b></p>`+aTbl(['Line','FY23','FY22','Growth on FY22'],L.map(([n,c,p])=>({c:[esc(n),fmt(c),fmt(p),aG(c,p)]})))+(note?`<p>Field note, ${esc(fDate(note))}, ${esc(note.who)}: “${esc(note.en)}”</p>`:'')+aSrc('our sales, Apr 2022–Mar 2023 against Apr 2021–Mar 2022','Cannibalisation',22)}},
  {q:'Which brands grew fastest at DMart in FY23?',a(){const [a,b]=FYM(23),o=aBy(r=>r.b,a,b,r=>r.a==0),l=Object.entries(o).filter(([,x])=>x.p>0).map(([k,x])=>[+k,x,x.c/x.p-1]).sort((x,y)=>y[2]-x[2]).slice(0,5);
    return `<p><b>${esc(D.brands[l[0][0]])} grew fastest at DMart in FY23: ${pct(l[0][2])} on FY22.</b></p>`+aTbl(['Brand','FY23','FY22','Growth on FY22'],l.map(([k,x])=>({c:[esc(D.brands[k]),fmt(x.c),fmt(x.p),aG(x.c,x.p)]})))+aSrc('our sales at all DMarts, FY23 against FY22; top 5 of 9 brands','Sales')}},
  {q:'How big is e-com now, and where is it biggest?',a(){const [a,b]=FYM(23),e=r=>r.ch==2,E=S(a,b,e),T=S(a,b,()=>1),Ep=S(a-12,b-12,e),Tp=S(a-12,b-12,()=>1);
    const o=aBy(r=>r.c,a,b),oe=aBy(r=>r.c,a,b,e),l=Object.keys(o).map(c=>[+c,(oe[c]?.c||0)/o[c].c,(oe[c]?.p||0)/o[c].p]).sort((x,y)=>y[1]-x[1]).slice(0,3);
    const sh=v=>(v*100).toFixed(1)+'%';
-   return `<p><b>E-com is ${sh(E/T)} of our sales in FY23, up from ${sh(Ep/Tp)} in FY22. It is biggest in ${esc(D.cat[l[0][0]].a)}, at ${sh(l[0][1])}.</b></p>`+aTbl(['Catchment','E-com share FY23','FY22'],l.map(([c,s,p])=>({c:[esc(D.cat[c].a),sh(s),sh(p)]})).concat([{t:1,c:['All catchments',sh(E/T),sh(Ep/Tp)]}]))+aSrc('e-com sales over all our sales, FY23 against FY22','Overview')}}
+   return `<p><b>E-com is ${sh(E/T)} of our sales in FY23, up from ${sh(Ep/Tp)} in FY22. It is biggest in ${esc(D.cat[l[0][0]].a)}, at ${sh(l[0][1])}.</b></p>`+aTbl(['Catchment','E-com share FY23','FY22'],l.map(([c,s,p])=>({c:[esc(D.cat[c].a),sh(s),sh(p)]})).concat([{t:1,c:['All catchments',sh(E/T),sh(Ep/Tp)]}]))+aSrc('e-com sales over all our sales, FY23 against FY22','Overview')}},
+ {q:'How much of Banashankari DMart’s sales came from our existing outlets?',a(){if(!CE)CE=cEvents();const ev=CE.find(e=>e.t=='dm'&&e.j==20),x=cAnalyse(ev,'all'),sg=v=>(v<0?'−':'+')+fmt(Math.abs(v));
+   return `<p><b>${Math.round(x.share*100)}% of what DMart Banashankari sold of our brands in its first ${x.n} months came out of our existing outlets nearby; the net gain for us was ${fmt(x.net)}.</b></p>`+aTbl(['Line',rngLab(x.e,x.b)],[{c:['Sales at the new DMart',sg(x.add)]}].concat(x.lines.map(l=>({c:[esc(l.lab),sg(l.d)]}))).concat([{t:1,c:['Net for us',sg(x.net)]}]))+aSrc('its first 12 months against the same months a year earlier, with peer catchments as the yardstick','Cannibalisation',20)}},
+ {q:'How did kirana offtake move after DMart opened nearby?',a(){const b=M1,all=()=>true,l=D.cat.map((k,i)=>[i,k]).filter(([i,k])=>k.open>=3&&k.open<=b-12).map(([i])=>[i,kirBA(i,all,b)]).sort((x,y)=>x[1].af/x[1].bf-y[1].af/y[1].bf);
+   const o=l.reduce((t,[i])=>t+D.cat[i].out,0),bb=l.reduce((t,[i,x])=>t+x.bf*D.cat[i].out,0)/o,aa=l.reduce((t,[i,x])=>t+x.af*D.cat[i].out,0)/o;
+   return `<p><b>Across ${l.length} catchments where DMart opened, our offtake per kirana went from ${fk(bb)} a month in the year before opening to ${fk(aa)} in the 12 months to ${mLab(b)} (${pct(aa/bb-1)}).</b></p>`+aTbl(['Catchment','Year before DMart','12 months to '+mLab(b),'Change'],l.slice(0,5).map(([i,x])=>({c:[esc(D.cat[i].a),fk(x.bf),fk(x.af),aG(x.af,x.bf)]})).concat([{t:1,c:['All these catchments',fk(bb),fk(aa),aG(aa,bb)]}]))+aSrc('our GT sales of all brands per kirana we serve, a month','Overview')}},
+ {q:'How often did the field notes call it right?',a(){fCalc();const N=FN.length,X=FN.filter(n=>n.r.borne).length,Y=FN.filter(n=>n.r.early).length;
+   return `<p><b>${X} of ${N} voice notes were borne out by our sales; in ${Y} the salesman flagged it before the numbers moved.</b></p>`+aTbl(['Kind of note','Notes','Borne out','Called early'],FKO.map(k=>{const f=FN.filter(n=>n.k==k);return {c:[esc(FK[k]),f.length,f.filter(n=>n.r.borne).length,f.filter(n=>n.r.early).length]}}).concat([{t:1,c:['All notes',N,X,Y]}]))+aSrc('3 months after each note against the same months a year earlier and against peers','Field intel')}},
+ {q:'Which modern trade accounts grew in FY23?',a(){const [a,b]=FYM(23),o=aBy(r=>r.a,a,b,r=>r.ch==0),l=MTA.filter(x=>o[x]&&o[x].c>0).map(x=>[x,o[x]]).sort((x,y)=>y[1].c-x[1].c),g=l.filter(([,x])=>x.p>0).sort((x,y)=>y[1].c/y[1].p-x[1].c/x[1].p)[0];
+   return `<p><b>${esc(D.acc[g[0]])} grew fastest of the modern trade accounts in FY23: ${pct(g[1].c/g[1].p-1)} on FY22.</b></p>`+aTbl(['Account','FY23','FY22','Growth on FY22'],l.map(([x,v])=>({c:[esc(D.acc[x]),fmt(v.c),v.p?fmt(v.p):'None',aG(v.c,v.p)]})))+aSrc('our sales by account, all stores, FY23 against FY22; an account with no FY22 sales shows New','Overview')}},
+ {q:'How is GT doing in Hosur in FY23?',a(){const [a,b]=FYM(23),i=D.cat.findIndex(k=>k.a=='Hosur'),k=D.cat[i],f=r=>r.c==i&&r.ch==1,c=S(a,b,f),p=S(a-12,b-12,f),pc=S(a,b,r=>r.ch==1),pp=S(a-12,b-12,r=>r.ch==1);
+   return `<p><b>GT in Hosur did ${fmt(c)} in FY23, ${pct(c/p-1)} on FY22, against ${pct(pc/pp-1)} for GT across all catchments.</b></p>`+aTbl(['Line','FY23','FY22','Growth on FY22'],[{c:['Hosur GT',fmt(c),fmt(p),aG(c,p)]},{c:['Per kirana a month',fk(c*1e5/k.out/12),fk(p*1e5/k.out/12),aG(c,p)]},{t:1,c:['GT, all catchments',fmt(pc),fmt(pp),aG(pc,pp)]}])+aSrc('our GT sales, FY23 against FY22','Map & catchments')}},
+ {q:'Where do DMart rings overlap most?',a(){const l=D.cat.map((k,i)=>[i,D.cat.map((_,j)=>j).filter(j=>j!=i&&ringsMeet(k,D.cat[j]))]).filter(x=>x[1].length).sort((x,y)=>y[1].length-x[1].length).slice(0,5);
+   return `<p><b>${esc(D.cat[l[0][0]].a)} has the most overlap: ${word(l[0][1].length)} other DMart rings touch its ring.</b></p>`+aTbl(['Catchment','Rings touching','Which'],l.map(([i,n])=>({c:[esc(D.cat[i].a),n.length,esc(list(n.map(j=>D.cat[j].a)))]})))+aSrc('DMart rings as of Mar 2023; two rings touch when the stores are closer than their two radii added','Map & catchments')}}
 ];
 // a small markdown reader for the model's answers: paragraphs, bold, lists and tables
 function aMd(s){const L=esc(s).split('\n'),inl=t=>t.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|\W)_(.+?)_(?=\W|$)/g,'$1<i>$2</i>');let h='',i=0;
@@ -1311,7 +1374,7 @@ function aLocal(i){const s=ASK[i];const d=aAdd(s.q,s.a());if(TAB=='Ask'&&$('aLog
 let aInit=false;
 function renderAsk(){if(aInit)return;aInit=true;$('aSug').innerHTML=ASK.map((s,i)=>`<button class="row" data-i="${i}">${esc(s.q)}</button>`).join('');aLocal(0)}
 $('aSug').addEventListener('click',e=>{const b=e.target.closest('button[data-i]');if(b)aLocal(+b.dataset.i)});
-$('aLog').addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();go(a.dataset.go)}});
+$('aLog').addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();follow(a)}});
 $('aKey').addEventListener('input',e=>{aKeyV=e.target.value.trim();$('aKeyMsg').textContent=aKeyV?'Key ready for this visit.':''});
 $('aForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('aQ').value.trim();if(!q||aBusy)return;
   const k=ASK.findIndex(s=>s.q.toLowerCase().replace(/\W/g,'')==q.toLowerCase().replace(/\W/g,''));if(k>=0){$('aQ').value='';aLocal(k);return}
@@ -1322,19 +1385,45 @@ $('aForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('aQ'
   finally{aBusy=false;$('aGo').disabled=false}});
 const SOON={'Map & catchments':'Every DMart, other modern trade store, kirana and dark store on one map. Slide through time from 2019 and draw your own catchment.','Cannibalisation':'Pick a catchment, or draw a circle, and see what we sold inside before and after a new DMart or dark store arrived.','Field intel':'Salesman voice notes in Kannada, transcribed live, tagged to store and date, and lined up against the sales dip.','Ask':'Ask in plain English, for example “Why did Vijayanagar slow in FY23?”, and get the answer with the numbers behind it.'};
 const go=t=>{closeSheet();TAB=t;$('load').hidden=!!D;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.t==t?'page':'false'));
-  $('overview').hidden=t!='Overview'||!D;$('sales').hidden=true;$('map').hidden=true;$('can').hidden=true;$('fi').hidden=true;$('ask').hidden=true;fStop();stopPlay();const live=t=='Overview'||t=='Sales'||t=='Map & catchments'||t=='Cannibalisation';['pPer','pCh'].forEach(id=>$(id).hidden=t=='Cannibalisation');$('fStore').parentElement.hidden=t=='Cannibalisation';$('soon').hidden=live||t=='Field intel'||t=='Ask';$('filters').hidden=!live;
+  $('overview').hidden=t!='Overview'||!D;$('sales').hidden=true;$('map').hidden=true;$('can').hidden=true;$('fi').hidden=true;$('ask').hidden=true;fStop();stopPlay();const live=t=='Overview'||t=='Sales'||t=='Map & catchments'||t=='Cannibalisation';['pPer','pCh'].forEach(id=>$(id).hidden=t=='Cannibalisation');$('fStore').parentElement.hidden=t=='Cannibalisation';$('fNote').hidden=t!='Cannibalisation';$('soon').hidden=live||t=='Field intel'||t=='Ask';$('filters').hidden=!live;
   if(t=='Overview'){draw();if(D)render()}
   else if(t=='Sales'){if(!D){$('load').hidden=false}else if(K){$('sales').hidden=false;render()}else{$('load').hidden=false;$('load').textContent='Loading SKU sales…';loadSku().then(()=>{$('load').hidden=true;if(TAB=='Sales'){$('sales').hidden=false;render()}}).catch(()=>{$('load').textContent='SKU sales could not load. Refresh the page to try again.'})}}
   else if(t=='Map & catchments'){if(!D){$('load').hidden=false}else{const show=()=>{$('load').hidden=true;$('map').hidden=false;try{if(!LM)mapInit();LM.invalidateSize();render()}catch(e){mapErr($('lmap'),e)}};if(MP)show();else{$('load').hidden=false;$('load').textContent='Loading the map…';loadMap().then(()=>{if(TAB=='Map & catchments')show()}).catch(()=>{$('load').textContent='The map could not load. Refresh the page to try again.'})}}}
   else if(t=='Cannibalisation'){if(!D){$('load').hidden=false}else{const show=()=>{$('load').hidden=true;$('can').hidden=false;try{if(!LC)cInit();LC.invalidateSize();render()}catch(e){mapErr($('cmap'),e)}};if(MP)show();else{$('load').hidden=false;$('load').textContent='Loading the map…';loadMap().then(()=>{if(TAB=='Cannibalisation')show()}).catch(()=>{$('load').textContent='The map could not load. Refresh the page to try again.'})}}}
   else if(t=='Field intel'){if(!D){$('load').hidden=false}else{$('fi').hidden=false;renderFi()}}
   else if(t=='Ask'){if(!D){$('load').hidden=false}else{$('ask').hidden=false;renderAsk()}}
-  else{$('soonT').textContent=t;$('soonP').textContent=SOON[t]}window.scrollTo(0,0)};
+  else{$('soonT').textContent=t;$('soonP').textContent=SOON[t]}window.scrollTo(0,0);saveState()};
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.t));
 $('back').onclick=()=>go('Overview');
-$('ins').addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();go(a.dataset.go)}});
+// the view lives in the address, so a link opens the same tab, period, filters, opening and note
+const labOf=(a,b,k)=>k=='q'?qLab(a/3):k=='m'?mLab(a):k=='y'?'FY'+fyOf(a):rngLab(a,b);
+const stateStr=()=>{const q=new URLSearchParams();q.set('t',TAB);if(per.lab!=DEF.lab)q.set('p',per.a+'-'+per.b+'-'+per.k);const fb=$('fBrand').value,fs=$('fStore').value;if(fb!='all')q.set('b',fb);if(fs!='all')q.set('c',fs);
+  if(!(CS.mt.size==MTA.length&&CS.gt&&CS.ec.size==ECA.length))q.set('ch',[...CS.mt].join('.')+'_'+(CS.gt?1:0)+'_'+[...CS.ec].join('.'));
+  if(TAB=='Cannibalisation'&&CE&&CE[cSel]&&CE[cSel].t=='dm')q.set('o',CE[cSel].j);if(TAB=='Field intel'&&fSel!=null)q.set('n',fSel);return q.toString()};
+function saveState(){if(!D)return;try{history.replaceState(null,'','#'+stateStr())}catch(e){}}
+function readState(){let q;try{q=new URLSearchParams(location.hash.slice(1))}catch(e){return 'Overview'}
+  const T=['Overview','Sales','Map & catchments','Cannibalisation','Field intel','Ask'],t=T.includes(q.get('t'))?q.get('t'):'Overview';
+  const p=(q.get('p')||'').split('-');if(p.length==3&&['q','m','y'].includes(p[2])){const a=+p[0],b=+p[1];if(a>=M0&&b<=M1&&a<=b){per={a,b,k:p[2],lab:labOf(a,b,p[2])};$('perLab').textContent=per.lab}}
+  const fb=q.get('b');if(fb&&[...$('fBrand').options].some(o=>o.value==fb))$('fBrand').value=fb;
+  const fs=q.get('c');if(fs&&[...$('fStore').options].some(o=>o.value==fs))$('fStore').value=fs;
+  const ch=q.get('ch');if(ch){const [m,g,e]=ch.split('_'),nums=(s,A)=>new Set((s||'').split('.').filter(Boolean).map(Number).filter(x=>A.includes(x)));CS={mt:nums(m,MTA),gt:g=='1',ec:nums(e,ECA)};if(!CS.mt.size&&!CS.gt&&!CS.ec.size)CS=allCS()}
+  if(q.has('o'))cPend=+q.get('o');if(q.has('n')){fCalc();const n=+q.get('n');if(FN[n])fSel=n}
+  if(q.has('demo'))setTimeout(()=>demoGo(0),0);
+  return t}
+// a guided walk through the demo, five beats
+const DEMO=[
+ {t:'Overview',s:'Start here: the headline, four numbers and what changed against last year.',f(){per={...DEF};$('fBrand').value='all';$('fStore').value='all';CS=allCS()}},
+ {t:'Cannibalisation',s:'A new DMart: how much of its sales came out of our existing outlets.',f(){cPend=20;cArea=null}},
+ {t:'Map & catchments',s:'Where DMart rings overlap, and how the kiranas we serve are holding up.',f(){$('fStore').value='all';mapPer=null}},
+ {t:'Field intel',s:'A salesman’s voice note, and whether sales moved the way he said.',f(){fCalc();fSel=FN.findIndex(n=>n.c==2&&n.k=='comp')}},
+ {t:'Ask',s:'Ask in plain English; every answer comes with its numbers.',f(){}}];
+let dI=-1;
+function demoGo(i){dI=i;if(i<0||i>=DEMO.length){dI=-1;$('demo').hidden=true;return}const d=DEMO[i];d.f();go(d.t);$('demo').hidden=false;$('demoT').textContent=`${i+1} of ${DEMO.length} · ${d.s}`;$('demoN').textContent=i==DEMO.length-1?'Finish':'Next'}
+$('demoB').onclick=()=>demoGo(0);$('demoN').onclick=()=>demoGo(dI+1);$('demoX').onclick=()=>demoGo(-1);
+$('shareB').onclick=async()=>{saveState();const b=$('shareB');try{await navigator.clipboard.writeText(location.href);b.textContent='Link copied'}catch(e){b.textContent='Copy the address bar'}setTimeout(()=>{b.textContent='Share'},2200)};
+$('printB').onclick=()=>window.print();
+// a link that opens a tab at the item it names: an opening, a field note or a catchment
+const follow=a=>{const d=a.dataset;if(d.ev!=null&&d.ev!==''){cPend=+d.ev;cArea=null}if(d.fn!=null&&d.fn!==''){fCalc();fSel=+d.fn}if(d.c!=null&&d.c!==''&&d.go!='Cannibalisation')$('fStore').value=String(d.c);go(d.go)};
+['ins','nx'].forEach(id=>$(id).addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();follow(a)}}));
 }
 </script>
-
-</body>
-</html>
