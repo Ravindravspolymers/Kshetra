@@ -1,39 +1,23 @@
-# Kshetra · Integrated sales
+# Kshetra data pack (built Dec 1, 2026)
 
-A self-contained web page. No build step, no server code.
+Rebuild: `sh build/run_all.sh` (01_real.py, 01b_names.py, 02_synthetic.py; seed 42, reproducible).
+Window shown in the dashboard: Apr 2019 to Mar 2023. Apr 2018 to Mar 2019 is kept only as the base for same-period-last-year.
+Values in ₹ lakh unless the column says `_rs`. Months are `YYYY-MM`.
 
-## Put it on GitHub Pages
+| File | What | Real or synthetic |
+| --- | --- | --- |
+| stores.csv | 25 DMart stores = 25 catchments: lat/lng, tier, ring radius, population, households, GT outlets on Google, affluence, SO/SSM/BAE (fictional names), DMart opening month, area, catchment label | Real (Hosur and Shoolagiri population/GT outlets estimated) |
+| skus.csv | Fictional SKU code, name, brand, category, pack, channels | Real SKUs renamed + 12 GT-only small packs |
+| mt_dmart.csv | DMart store x SKU x month value and units | Real, values untouched |
+| cat_share.csv | Our sales vs category sales by store x category x month | Real |
+| mt_other.csv | More, Star Bazaar, Reliance Smart, Vishal Mega Mart, Metro in selected catchments | Synthetic, follows real DMart like-for-like shape |
+| accounts.csv | Other MT store list with location and opening month | Synthetic |
+| gt_outlets.csv | 3,855 GT outlets we serve: name, location, class, beat, day, DSR | Synthetic |
+| gt_outlet_month.csv | GT outlet x month value in ₹ | Synthetic |
+| gt_sku_month.csv | GT catchment x SKU x month value and units | Synthetic |
+| field_team_gt.csv | 29 distributor salesmen and their SSM/SO | Synthetic |
+| ecom.csv | Swiggy Instamart (Aug 2020), Zepto (Nov 2021), Blinkit (Jan 2022) by catchment x SKU x month | Synthetic |
+| dark_stores.csv | Quick commerce store points per app per catchment | Synthetic |
 
-1. Sign in to GitHub and create a new repository, for example `kshetra`.
-2. On the repository page choose **Add file → Upload files**.
-3. Drag in everything from this folder: `index.html`, `README.md`, and the `data` and `vendor` folders. Keep the folders as they are.
-4. Press **Commit changes**.
-5. Open **Settings → Pages**. Under **Build and deployment**, set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and press **Save**.
-6. Wait a minute or two, then refresh that page. It shows the address, like `https://<your-user>.github.io/kshetra/`.
-
-Note: on a free GitHub plan a Pages site is public, even if the repository is private. Anyone with the link can open it.
-
-## Try it on your laptop first (optional)
-
-The page loads its data files, so double-clicking `index.html` will not work. From this folder run:
-
-    python3 -m http.server 8000
-
-then open http://localhost:8000.
-
-## Ask tab
-
-Typed questions go to OpenAI. Paste your OpenAI key in the **Your OpenAI key** box on the Ask tab each time you use it. The key stays in that browser tab only; it is never saved or sent anywhere except OpenAI. The eleven suggested questions work without a key.
-
-## Demo, links and print
-
-- **Demo** in the header walks through five screens: Overview, a DMart opening, the map, a voice note and Ask. Adding `#demo` to the address starts it on open.
-- **Share** copies a link to the exact view: tab, period, filters and the opening or note on screen.
-- **Print** gives a clean page; choose Save as PDF to send it.
-
-## What is inside
-
-- `index.html` – the whole app
-- `data/` – sales cube, SKU detail and map shapes
-- `vendor/leaflet.js` – the map library, so maps load without a CDN
-- Map tiles come from CARTO / OpenStreetMap over the internet.
+Not shipped: ../private/sku_map_real.csv (real article to fictional code). Lighting categories dropped.
+Dashboard rule: YoY for a store, account or platform in its first 12 months shows "New", not a %.
