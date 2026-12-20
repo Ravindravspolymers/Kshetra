@@ -440,6 +440,137 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
 .pvout{margin-top:12px}.pvout ol{margin:0;padding-left:20px}.pvout li{margin:0 0 8px;line-height:1.5}
 .pvout .src{font-size:var(--s);color:var(--mute);margin-top:6px}
 .pvtip b{display:block}.pvtip span{color:#5c6760}
+/* ===== Round 3: interactive levels, sub-tabs, toggles and FMCG touches ===== */
+.ic{display:inline-flex;width:18px;height:18px;flex:none;color:var(--acc);vertical-align:-4px;margin-right:6px}
+.ic svg,.dig svg,.ffield svg,.useg svg,.fxtrol svg,.oil svg,.tg svg,.sdt h3 .ic svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ic.gt{color:var(--gt)}.ic.mt{color:var(--mt)}.ic.qc{color:var(--qc)}
+.legend .ic{width:15px;height:15px;margin-right:4px}
+/* cannibalization: picker, map beside the levels */
+#can .hero.chero{padding-block:18px 16px}#can .hero.chero h1{font-size:clamp(24px,2.4vw,30px)}
+.cpick{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 12px}
+.cpick .pill select{max-width:min(62vw,300px);text-overflow:ellipsis}
+.cpick .bigbtn{margin-left:0;padding:11px 22px}
+.cpick .bigbtn:disabled{opacity:.45;cursor:default;box-shadow:none}
+.cpx{display:flex;gap:4px;margin-left:auto}
+.lnk{all:unset;cursor:pointer;font-size:var(--s);color:var(--acc);padding:6px 8px;border-radius:8px;font-weight:500}
+.lnk:hover{background:var(--soft)}.lnk[aria-pressed=true]{background:var(--acc);color:#fff}
+.cstage{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px;align-items:start}
+.cstage .cmapp{position:sticky;top:66px;margin-top:0}
+.cstage .cmap{height:clamp(340px,58vh,620px)}
+.clv{display:flex;flex-direction:column;gap:12px;min-height:200px}
+.lvhint{background:var(--soft);border-radius:18px;padding:18px 20px;color:var(--mute);font-size:var(--m);line-height:1.55}
+.lvhint ol{margin:0;padding-left:20px}.lvhint li{margin:4px 0}.lvhint b{color:var(--ink)}
+.lv{background:var(--soft);border-radius:18px;padding:16px 18px 14px;opacity:0;transform:translateY(8px)}
+.lv.in{opacity:1;transform:none;transition:opacity .45s ease,transform .45s ease}
+.lvh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.lvk{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:var(--s);font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.lvk span{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--acc);color:#fff;font-size:11px;letter-spacing:0}
+.core{display:flex;gap:10px;align-items:flex-start;font-size:clamp(17px,1.5vw,20px);line-height:1.45;margin:2px 0 0}
+.core .v{font-weight:600;border-bottom:1px dotted var(--mute);cursor:default}
+.alm{flex:none;width:26px;height:26px;color:var(--acc);margin-top:2px;opacity:.9}
+.alm svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+.alm .alm{fill:light-dark(#c9a27a,#b88d63);stroke:light-dark(#8a5a2b,#d7b48c);transform-box:fill-box;transform-origin:center;opacity:0}
+.alm.go .alm{animation:almond 1s cubic-bezier(.3,1.4,.5,1) forwards}
+@keyframes almond{0%{opacity:0;transform:translateX(-6px) rotate(-30deg) scale(.6)}60%{opacity:1;transform:translateX(1px) rotate(12deg) scale(1.1)}100%{opacity:1;transform:none}}
+.dig{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:9px 16px 9px 12px;border-radius:999px;background:var(--bg);color:var(--acc);font-weight:600;font-size:var(--s);box-shadow:0 0 0 1px var(--line)}
+.dig svg{width:16px;height:16px}.dig:hover{box-shadow:0 0 0 1.5px var(--acc)}.dig:disabled{opacity:.6}
+.dig:focus-visible,.ffield:focus-visible,.tks button:focus-visible,.subtabs button:focus-visible,.mtog button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.useg{margin-top:0}.useg button{display:inline-flex;align-items:center;gap:6px;background:var(--bg)}.useg button svg{width:15px;height:15px}.useg button:disabled{opacity:.45;cursor:default}
+.ctab td:first-child,.ctab th:first-child{text-align:left}
+.ctab .chn{display:inline-flex;align-items:center;font-weight:500}
+.ctab small{display:block;color:var(--mute);font-size:11px;margin-left:24px}
+.ctab td.ex{font-weight:600;color:var(--acc)}.ctab td.na{color:var(--mute);font-size:11px}
+.ctab tr[data-pi]:hover td{background:color-mix(in srgb,var(--acc) 6%,transparent)}
+.l2g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px;align-items:start;margin-top:12px}
+.eins{position:relative;overflow:hidden;background:var(--bg);border-radius:12px;padding:12px 14px;margin:0;font-weight:600;font-size:var(--m);line-height:1.45;box-shadow:inset 3px 0 0 var(--acc)}
+.eins.shine::after{content:"";position:absolute;inset:-20% auto -20% -40%;width:35%;background:linear-gradient(100deg,transparent,rgb(255 255 255/.9),light-dark(rgb(214 244 228/.9),rgb(255 255 255/.25)),transparent);transform:skewX(-18deg);animation:shine 1s ease-out forwards}
+@keyframes shine{to{left:120%}}
+.ffield{all:unset;cursor:default;display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:var(--s);color:var(--ink);background:var(--bg);border-radius:999px;padding:6px 12px 6px 10px;box-shadow:0 0 0 1px var(--line)}
+.ffield svg{width:15px;height:15px;color:var(--acc)}
+.mnote{font-size:12px}
+.cfig{background:var(--bg);border-radius:12px;padding:8px 8px 6px}
+.ecurve{width:100%;height:auto;display:block;overflow:visible}
+.ecurve .ex{fill:none;stroke:var(--acc);stroke-width:2.2;stroke-dasharray:6 5}
+.ecurve .ac{fill:none;stroke:var(--gt);stroke-width:2.4}
+.ecurve .acd{fill:var(--bg);stroke:var(--gt);stroke-width:2;cursor:default}
+.ecurve .acd:hover{r:6}
+.ecurve .ax{font-size:11px;fill:var(--mute)}.ecurve .lb{font-size:12px;font-weight:600}.ecurve .lb.ex{fill:var(--acc);stroke:none}.ecurve .lb.ac{fill:var(--gt);stroke:none}
+.cfig .legend{margin-top:4px}.dsh{display:inline-block;width:16px;border-top:2px dashed var(--acc);margin-right:6px;vertical-align:middle}
+.rsl{background:var(--bg);border-radius:12px;padding:10px 14px 8px}
+.rsl input{width:100%;accent-color:var(--acc)}
+.tks{display:flex;justify-content:space-between;gap:4px}
+.tks button{all:unset;cursor:pointer;font-size:12px;color:var(--mute);padding:3px 8px;border-radius:999px}
+.tks button[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:600}
+.e3{margin-top:12px}
+.dbar{display:flex;height:16px;border-radius:999px;overflow:hidden;background:var(--bg);margin:12px 0 6px;box-shadow:inset 0 0 0 1px var(--line)}
+.dbar i{display:block;height:100%;transition:width .6s cubic-bezier(.4,0,.2,1)}
+.rl{background:var(--acc)}.mc{background:var(--gt)}.mn{background:light-dark(#e9b860,#a9772c)}
+.legend .dot.rl,.legend .dot.mc,.legend .dot.mn{display:inline-block}
+.dtab tr.on td{background:color-mix(in srgb,var(--acc) 10%,transparent);font-weight:600}
+.dtab tr[data-ri]{cursor:pointer}
+.fq{margin:8px 0 0;padding:0 0 0 10px;border-left:2px solid var(--acc)}.fq p{margin:0;font-style:italic}.fq cite{font-size:11px;color:var(--mute);font-style:normal}
+@media(max-width:1000px){.cstage{grid-template-columns:1fr}.cstage .cmapp{position:static}.l2g{grid-template-columns:1fr}.cpx{margin-left:0}}
+/* Sales: sub-tabs inside the page */
+.subtabs{position:sticky;top:62px;z-index:5;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:16px 0 0;padding:6px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-radius:999px;box-shadow:0 0 0 1px var(--line);width:max-content;max-width:100%}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:var(--s);color:var(--mute);padding:7px 14px;border-radius:999px;white-space:nowrap}
+.subtabs button svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.subtabs button[aria-selected=true]{background:var(--acc);color:#fff;font-weight:600}
+#sales.subon .sgrid{grid-template-columns:1fr}
+#sales.subon [data-sub]:not([hidden]){animation:subin .35s ease}
+@keyframes subin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+#sales .hero.sdh{padding-block:20px 18px}
+.sdt h3 .ic{width:17px;height:17px;color:var(--c,var(--acc))}
+.n .ic{width:16px;height:16px;margin-right:6px;color:var(--mute);vertical-align:-3px}
+/* barcode-scan beam over the KPI tiles */
+#sdTiles{position:relative}
+#sdTiles.scan::after{content:"";position:absolute;top:-4px;bottom:-4px;left:0;width:3px;border-radius:2px;background:var(--acc);box-shadow:0 0 14px 3px color-mix(in srgb,var(--acc) 55%,transparent);animation:beam .55s ease-in-out forwards;pointer-events:none}
+@keyframes beam{0%{left:0;opacity:0}10%{opacity:1}90%{opacity:1}100%{left:calc(100% - 3px);opacity:0}}
+/* Maps: one view at a time */
+.mtog{display:flex;gap:4px;margin:14px 0 0;padding:5px;border-radius:999px;box-shadow:0 0 0 1px var(--line);width:max-content;max-width:100%;overflow-x:auto}
+.mtog button{all:unset;cursor:pointer;font-size:var(--s);color:var(--mute);padding:8px 16px;border-radius:999px;white-space:nowrap;display:inline-flex;gap:6px;align-items:center}
+.mtog button[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:600}
+#map .hero{padding-block:20px 16px}#map .hero h1{font-size:clamp(24px,2.4vw,30px)}
+#map [data-mv][hidden]{display:none!important}
+#map [data-mv]:not([hidden]){animation:subin .35s ease}
+/* loading: a delivery truck drives across */
+#load{position:relative}
+#load::before{content:"";display:block;width:180px;height:30px;margin:0 auto 14px;background:linear-gradient(var(--line),var(--line)) center 28px/100% 2px no-repeat,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230c7a43' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 6h12v9.5h-12z'/%3E%3Cpath d='M13.5 9h4.2l3 3.3v3.2h-7.2'/%3E%3Ccircle cx='5.5' cy='17' r='1.8'/%3E%3Ccircle cx='17' cy='17' r='1.8'/%3E%3C/svg%3E") 0 0/30px 30px no-repeat;animation:truck 1.1s ease-in-out infinite}
+@keyframes truck{0%{background-position:center 28px,-30px 0}100%{background-position:center 28px,180px 0}}
+/* effects: floating, short, above everything */
+.fxf{position:fixed;z-index:60;pointer-events:none;transform:translate(-50%,-100%)}
+.fxf.fill{margin-top:-8px}
+.fxbot{width:34px;height:42px;display:block;filter:drop-shadow(0 4px 10px rgb(12 122 67/.25))}
+.fxbot .ol{fill:none;stroke:var(--acc);stroke-width:2;stroke-linejoin:round}
+.fxbot .liq{fill:color-mix(in srgb,var(--acc) 70%,#7fd3a6);transform:translateY(48px);animation:fillup .85s cubic-bezier(.4,0,.2,1) forwards}
+.fxbot.loop .liq{animation:fillup 1.3s ease-in-out infinite}
+@keyframes fillup{to{transform:translateY(10px)}}
+.wait{display:flex;align-items:center;gap:10px}.wbot .fxbot{width:22px;height:28px;filter:none}
+.oildrop{width:24px;height:60px}
+.oildrop .oil{position:absolute;left:4px;top:0;width:16px;height:16px;color:light-dark(#c98a12,#e0a640);animation:oilfall .62s cubic-bezier(.55,0,.9,.4) forwards}
+.oildrop .oil svg{fill:color-mix(in srgb,currentColor 65%,transparent)}
+.oildrop .rip{position:absolute;left:-4px;top:52px;width:32px;height:8px;border-radius:50%;border:1.5px solid light-dark(#c98a12,#e0a640);opacity:0;animation:ripple .4s .55s ease-out forwards}
+@keyframes oilfall{0%{transform:translateY(0) scale(.7);opacity:0}15%{opacity:1}100%{transform:translateY(42px) scale(1,1.15);opacity:1}}
+@keyframes ripple{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(1.4)}}
+.fxtrol{position:absolute;left:0;bottom:-1px;width:18px;height:18px;color:var(--acc);pointer-events:none}
+nav{position:relative}
+.tagflip{perspective:300px;margin-top:-6px}
+.tg{display:block;position:relative;width:104px;height:34px;transform-style:preserve-3d;animation:flip .85s ease-in-out forwards}
+.tg b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:9px;background:var(--bg);color:var(--acc);font-size:13px;box-shadow:0 6px 18px rgb(0 0 0/.14),0 0 0 1px var(--line);backface-visibility:hidden}
+.tg b svg{width:16px;height:16px}.tg .k{transform:rotateY(180deg);background:var(--acc);color:#fff}
+@keyframes flip{0%{transform:rotateY(0)}35%{transform:rotateY(0)}100%{transform:rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.lv,.lv.in{transition:none;opacity:1;transform:none}#load::before{animation:none;background-position:center 28px,center 0}.fxbot .liq{animation:none;transform:translateY(10px)}#sales.subon [data-sub],#map [data-mv]{animation:none}}
+@media print{.subtabs,.mtog,.dig{display:none}#sales [data-sub][hidden],#map [data-mv][hidden]{display:block!important}}
+.ecurve .band{fill:color-mix(in srgb,var(--acc) 14%,transparent);stroke:none}
+
+.lv.why{background:var(--ink);color:var(--bg)}
+.lv.why .lvk{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.wy{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-top:1px solid color-mix(in srgb,var(--bg) 18%,transparent)}
+.wy:first-of-type{border-top:0}
+.wy>b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-size:14px}
+.wy h3{margin:2px 0 4px;font-size:clamp(16px,1.4vw,19px);line-height:1.35;font-weight:600}
+.wy p{margin:0;font-size:var(--m);line-height:1.5;color:color-mix(in srgb,var(--bg) 78%,transparent)}
+@media(pointer:coarse){.dig,.lnk,.subtabs button,.mtog button,.tks button,.useg button,.ffield{min-height:44px;box-sizing:border-box}.tks button{min-width:44px;display:inline-flex;align-items:center;justify-content:center}}
 </style>
 
 <header>
@@ -495,7 +626,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
     <div class="sttabs">
       <button data-go="Sales"><b>Sales</b><span>How much we sold, in which channel, and how it grew</span></button>
       <button data-go="Map & catchments"><b>Maps &amp; Catchments</b><span>Who lives in each catchment, which stores we serve there, and how premium each area is</span></button>
-      <button data-go="Cannibalisation"><b>Cannibalization</b><span>Draw any area and see what new stores did to GT sales</span></button>
+      <button data-go="Cannibalisation"><b>Cannibalization</b><span>Pick a catchment and dig in level by level: real growth, or sales moving between channels</span></button>
       <button data-go="Field intel"><b>Field Intel</b><span>What our salesmen hear in the market</span></button>
       <button data-go="Ask"><b>Ask Kshetra</b><span>Ask in plain words and get the numbers back</span></button>
     </div>
@@ -544,36 +675,37 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
     <ul class="sdins" id="sdIns"></ul>
   </section>
   <section id="sdTiles" class="sdtiles"></section>
+  <div class="subtabs" id="sTabs" role="tablist" aria-label="Sales views"></div>
   <section class="sgrid">
-    <div class="panel">
+    <div class="panel" data-sub="mix">
       <div class="phd"><h2>Sales by channel</h2><div id="mixBar"></div></div>
       <p class="note" id="mixNote"></p>
       <div id="mixT"></div>
     </div>
-    <div class="panel">
+    <div class="panel" data-sub="qtr">
       <div class="phd"><h2>Sales by quarter</h2><div id="qtrBar"></div></div>
       <p class="note" id="qtrNote"></p>
       <div class="legend" id="qtrLeg"></div>
       <div class="qfig" id="qtrFig"><svg id="qtrSvg" width="100%" role="img" aria-label="Sales a quarter by channel"></svg></div>
     </div>
   </section>
-  <section class="panel">
+  <section class="panel" data-sub="ba">
     <div class="phd"><h2>GT secondary sales per outlet, before and after</h2><div id="baBar"></div></div>
     <p class="note" id="baNote"></p>
     <div class="legend"><span><i class="ring"></i>Before quarter</span><span><i class="dot" style="background:var(--gt)"></i>After quarter</span><span>Hover or tap a row for the figures</span></div>
     <div class="barows" id="baRows"></div>
   </section>
-  <div class="divider"><span>Optional views, for illustration</span></div>
-  <div id="optF"></div>
+  <div class="divider" data-sub="brand share"><span>Optional views, for illustration</span></div>
+  <div id="optF" data-sub="brand share"></div>
   <section class="sgrid">
-    <div class="panel">
+    <div class="panel" data-sub="brand">
       <div class="shead"><h2 id="tTitle">Sales by brand</h2><div class="crumbs" id="crumbs"></div></div>
       <div class="seg" id="seg" role="group" aria-label="View by"></div>
       <div class="legend" id="tLegend"></div>
       <div class="rhead" id="tHead"></div>
       <div class="rows" id="tRows"></div>
     </div>
-    <div class="panel">
+    <div class="panel" data-sub="share">
       <h2>Our share of the category at DMart</h2>
       <p class="note" id="shNote"></p>
       <div class="legend"><span><i class="ring"></i><span id="shLy"></span></span><span><i class="dot" style="background:var(--acc)"></i><span id="shNow"></span></span></div>
@@ -585,17 +717,9 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
 </main>
 
 <main id="map" class="wrap" hidden>
-  <section class="hero"><h1>Our 25 catchment areas, every channel</h1><p class="sub">Each ring is one catchment area, drawn around an anchor store we supply: 3 km in the city, 5 km on the city's edge and 10 km in the towns. The radius is a leadership call and stays fixed for every number in Kshetra.</p></section>
-  <section class="mgrid">
-    <div class="panel">
-      <div class="mleg" id="mLeg"></div>
-      <div class="lmap" id="lmap" role="region" aria-label="Map of catchments"></div>
-      <div class="tbar"><button class="play" id="play" aria-label="Play quarter by quarter from Q1 FY20"></button><input type="range" id="tSl" min="4" max="19" step="1" aria-label="Map as of quarter"><span class="tl">Map as of<b id="tLab"></b></span></div>
-      <div class="legend" id="kNote"></div>
-    </div>
-    <div class="panel mcard" id="mCard"></div>
-  </section>
-  <section class="panel pvp" id="pvP">
+  <section class="hero"><h1>Our catchment areas, every channel</h1><p class="sub">Each ring is one catchment area, drawn around an anchor store we supply: 3 km in the city, 5 km on the city's edge and 10 km in the towns. The radius is a leadership call and stays fixed for every number in Kshetra.</p></section>
+  <div class="mtog" id="mTog" role="group" aria-label="View"><button type="button" data-m="pv" aria-pressed="true">Brand against area premiumness</button><button type="button" data-m="cat" aria-pressed="false">Catchment map, stores and outlets</button></div>
+  <section class="panel pvp" id="pvP" data-mv="pv">
     <div class="phd"><h2>Brand against area premiumness</h2><div id="pvBar"></div></div>
     <p class="note" id="pvNote"></p>
     <div class="pvleg" id="pvLeg"></div>
@@ -604,36 +728,32 @@ table.tbl{width:100%;border-collapse:collapse;font-size:var(--s);font-variant-nu
     <div class="pvact"><button class="pvgo" id="pvGo">Analyze</button><span class="note">Agent analysis: reads how premium the brand is against how premium each area is, catchment by catchment.</span></div>
     <div class="pvout" id="pvOut" hidden></div>
   </section>
-  <footer>The box on the map shows the quarter on the slider: stores at its end and our sales in it, against the same quarter a year earlier. The panel always shows the latest quarter. GT values are our secondary sales.</footer>
+  <section class="mgrid" data-mv="cat">
+    <div class="panel">
+      <div class="mleg" id="mLeg"></div>
+      <div class="lmap" id="lmap" role="region" aria-label="Map of catchments"></div>
+      <div class="tbar"><button class="play" id="play" aria-label="Play quarter by quarter from Q1 FY20"></button><input type="range" id="tSl" min="4" max="19" step="1" aria-label="Map as of quarter"><span class="tl">Map as of<b id="tLab"></b></span></div>
+      <div class="legend" id="kNote"></div>
+    </div>
+    <div class="panel mcard" id="mCard"></div>
+  </section>
+  <footer data-mv="cat">The box on the map shows the quarter on the slider: stores at its end and our sales in it, against the same quarter a year earlier. The panel always shows the latest quarter. GT values are our secondary sales.</footer>
 </main>
 
 <main id="can" class="wrap" hidden>
-  <section class="hero"><h1 id="cH1">Check any area for cannibalization</h1><p class="sub" id="cSub">Draw an area on the map, pick two quarters, and see how general trade, modern trade and quick commerce changed inside it.</p></section>
-  <section class="cbar">
-    <button class="btn2" id="cReset" type="button">↺ Reset map</button>
-    <button class="bigbtn" id="cDraw" type="button" aria-pressed="false">Draw your own area</button>
-    <ol class="steps" id="cSteps"><li>Draw an area</li><li>Pick two quarters</li><li>Check for cannibalization</li></ol>
+  <section class="hero chero"><h1 id="cH1">Check a catchment for cannibalization</h1><p class="sub" id="cSub">Pick a catchment and a quarter, read against the same quarter a year earlier. Each click opens the next level below, on this screen.</p></section>
+  <section class="cpick">
+    <label class="pill"><span>Catchment</span><select id="cCatSel" aria-label="Catchment"><option value="">Choose a catchment</option></select></label>
+    <label class="pill"><span>Quarter</span><select id="cP2" aria-label="Quarter"></select></label>
+    <label class="pill"><span>Against</span><select id="cP1" aria-label="The same quarter in an earlier year"></select></label>
+    <button class="bigbtn" id="cRun" type="button" disabled>Check for cannibalization</button>
+    <span class="cpx"><button class="lnk" id="cDraw" type="button" aria-pressed="false">Draw your own area</button><button class="lnk" id="cReset" type="button">Reset</button></span>
   </section>
-  <section class="panel">
-    <div class="lmap cmap" id="cmap" role="region" aria-label="Map for drawing an area"></div>
-    <p class="lcap" id="lcap" hidden>Tap the map where the centre of your area should go.</p>
-    <div class="cctl" id="cAreaCtl" hidden>
-      <label>Radius<input type="range" id="cR" min="1" max="15" step="0.5" value="3"><b id="cRL"></b></label>
-      <label>From<select id="cP1" aria-label="Earlier quarter"></select></label>
-      <label>To<select id="cP2" aria-label="Later quarter"></select></label>
-      <button class="bigbtn" id="cRun" type="button">Check for cannibalization</button>
-    </div>
-    <div class="legend" id="cLeg"></div>
+  <section class="cstage">
+    <div class="panel cmapp"><div class="lmap cmap" id="cmap" role="region" aria-label="Map of catchments"></div><p class="lcap" id="lcap" hidden>Tap the map where the centre of your area should go.</p><div class="legend" id="cLeg"></div></div>
+    <div class="clv" id="cLv" aria-live="polite"></div>
   </section>
-  <section class="panel cres" id="cRes" hidden>
-    <h2 id="cResH"></h2><p class="note" id="cResSub"></p>
-    <div class="rpair big" id="cPair"></div><div class="legend" id="cPairLeg"></div>
-    <div id="cTbl"></div>
-    <p class="cins" id="cIns"></p>
-    <div class="cfn" id="cFn" hidden></div>
-    <p class="note cmodel" id="cModel"></p>
-  </section>
-  <footer>Drag the filled dot to move the area and the ring dot to resize it. Stores are counted by where they stand; GT outlets are the ones our salesmen serve. Sales are our sales of all brands in each quarter.</footer>
+  <footer>Stores are counted by where they stand; GT outlets are the ones our salesmen serve. Sales are our sales of all brands in each quarter, 3 months, against the same quarter in an earlier year.</footer>
 </main>
 
 <main id="fiSoon" class="wrap" hidden><section class="hero"><h1>Field Intel</h1><p class="sub">Coming soon.</p></section></main>
@@ -920,7 +1040,7 @@ function renderSales(){
   $('tHead').innerHTML=`<span>${Cap(VL)} · share of sales</span><span>${esc(per.lab)} sales · growth vs ${esc(ly)}</span>`;
   const shown=showAll?L:L.slice(0,12),mx=L[0]?L[0].c:1,tap=view!='sku'||true;
   $('tRows').innerHTML=L.length?shown.map(g=>{const [nm,sub]=nmOf(g.k),yy=yoy(g.c,g.p),sb=view=='cat'||view=='pack'?`${g.sk.size} SKU${g.sk.size>1?'s':''} · ${(g.c/tot*100).toFixed(1)}% of sales`:sub+(sub?' · ':'')+(g.c/tot*100).toFixed(1)+'%';
-    return `<button class="row${view=='sku'&&drill.s==g.k?' on':''}" data-k="${g.k}" data-pi="${g.k}"><span class="n">${esc(nm)}<small>${esc(sb)}</small></span><div class="track"><span class="bar" style="width:${g.c/mx*100}%">${chs.map(c=>`<i style="flex:${g.ch[c]};background:var(${CV[c]})"></i>`).join('')}</span></div><span class="v">${fmt(g.c)}<small class="${cls(yy)}">${vsLY(yy)}</small></span></button>`}).join('')+(L.length>12?`<button class="more-btn" id="tMore">${showAll?'Show top 12':'Show all '+L.length}</button>`:''):'<p class="empty">No sales for this selection.</p>';
+    return `<button class="row${view=='sku'&&drill.s==g.k?' on':''}" data-k="${g.k}" data-pi="${g.k}"><span class="n">${view=='brand'?`<i class="ic">${/soap/.test((BD[nm]||[''])[0])?IC.soap:IC.bottle}</i>`:view=='cat'?`<i class="ic">${/soap/i.test(nm)?IC.soap:IC.bottle}</i>`:''}${esc(nm)}<small>${esc(sb)}</small></span><div class="track"><span class="bar" style="width:${g.c/mx*100}%">${chs.map(c=>`<i style="flex:${g.ch[c]};background:var(${CV[c]})"></i>`).join('')}</span></div><span class="v">${fmt(g.c)}<small class="${cls(yy)}">${vsLY(yy)}</small></span></button>`}).join('')+(L.length>12?`<button class="more-btn" id="tMore">${showAll?'Show top 12':'Show all '+L.length}</button>`:''):'<p class="empty">No sales for this selection.</p>';
   $('tRows')._get=row=>{const k=+row.dataset.pi,g=G.get(k);if(!g)return [''];const [nm,sub]=nmOf(k),sku=g.sk.size;
     const go={brand:`Open ${nm}: categories and SKUs`,cat:`Open ${nm}: its SKUs`,pack:`Open ${nm} packs: their SKUs`,sku:drill.s==k?'Show all SKUs on the chart':'Show only this SKU on the chart',acc:`Show ${nm} only`,catch:`Show ${nm} only`}[view];
     return [`<div class="h">${esc(nm)}</div><div class="p">${sub?esc(sub)+' · ':''}${(g.c/tot*100).toFixed(1)}% of these sales · ${sku} SKU${sku>1?'s':''}</div>`+chTable(chs,g.ch,g.chP,chName)+(HOVER?'':`<button class="go">${esc(go)}</button>`),()=>drillS(k)]};
@@ -962,6 +1082,7 @@ const loadScript=src=>new Promise((ok,no)=>{const s=document.createElement('scri
 const gtType=t=>{let x=7;for(const c of String(t))x=(x*31+c.charCodeAt(0))>>>0;const u=(x%1000)/1000,W=[.52,.16,.10,.09,.07,.06];let a=0;for(let i=0;i<W.length;i++){a+=W[i];if(u<a)return i}return 0};
 const loadMap=()=>MP?Promise.resolve():Promise.all([
   fetch('data/map.json').then(r=>{if(!r.ok)throw 0;return r.json()}),
+  fetch('data/expected.json').then(r=>r.ok?r.json():null).then(e=>{EXP=e}).catch(()=>{}),
   window.L?0:loadScript('vendor/leaflet.js').then(()=>window.L||Promise.reject()).catch(()=>loadScript('https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js')).then(()=>{if(!window.L)throw 0})
 ]).then(([m])=>{MP=m;MP.K=m.k.map(r=>({c:r[0],lat:r[1],lng:r[2],cl:r[3],nm:r[4],beat:r[5],dsr:r[6],q:r.slice(7).map(x=>x*10),ty:gtType(r[4]+r[1])}))});
 const probe=document.createElement('i');probe.style.cssText='position:absolute;width:0;height:0;overflow:hidden';document.body.appendChild(probe);
@@ -1111,7 +1232,7 @@ const cQ0=4,cQ1=19,cIn=p=>km(cArea,p)<=cR+1e-9;
 function cInit(){
   LC=L.map('cmap',{center:[12.97,77.6],zoom:10,zoomControl:false,scrollWheelZoom:false,zoomSnap:.25});
   resetCtl(LC,cClear);L.control.zoom({position:'topright'}).addTo(LC);
-  LC.on('click',e=>{LC.scrollWheelZoom.enable();if(!cDrawing)return;cArea={lat:e.latlng.lat,lng:e.latlng.lng};cDrawing=false;cP=null;cDone=false;cFit();renderCan()});
+  cInitUI();LC.on('click',e=>{LC.scrollWheelZoom.enable();if(!cDrawing)return;cCat=null;cArea={lat:e.latlng.lat,lng:e.latlng.lng};cDrawing=false;cP=cDefault();cDone=false;cFit();renderCan();cResetLv()});
   LC.getContainer().addEventListener('mouseleave',()=>LC.scrollWheelZoom.disable());
   osmTiles(LC);
   LCG=L.layerGroup().addTo(LC);LCA=L.layerGroup().addTo(LC);
@@ -1119,7 +1240,6 @@ function cInit(){
 }
 const cFitAll=()=>{let s=90,n=-90,w=180,e=-180;D.cat.forEach(k=>{const dy=k.r/111,dx=k.r/(111*Math.cos(k.lat*Math.PI/180));s=Math.min(s,k.lat-dy);n=Math.max(n,k.lat+dy);w=Math.min(w,k.lng-dx);e=Math.max(e,k.lng+dx)});try{LC.fitBounds([[s,w],[n,e]],{padding:[12,12]})}catch(x){LC.setView([12.97,77.6],10)}};
 const cFit=()=>{const dy=cR/111*1.25,dx=cR/(111*Math.cos(cArea.lat*Math.PI/180))*1.25;try{LC.fitBounds([[cArea.lat-dy,cArea.lng-dx],[cArea.lat+dy,cArea.lng+dx]],{maxZoom:15})}catch(x){}};
-function cClear(){cRunId++;cArea=null;cDrawing=false;cP=null;cDone=false;cR=3;if(LCA){LCA.clearLayers();LCA._c=null}$('lcap').hidden=true;if(LC){LC.closePopup();cFitAll()}renderCan()}
 // default quarters: around the newest DMart inside the area, the quarter before it opened against the same quarter a year later
 function cDefault(){const o=D.cat.filter(k=>cIn(k)&&Math.floor(k.open/3)-1>=cQ0&&Math.floor(k.open/3)+3<=cQ1).sort((x,y)=>y.open-x.open)[0];if(o){const q=Math.floor(o.open/3);return [q-1,q+3]}return [cQ1-4,cQ1]}
 // what sat inside the area at the end of quarter Q, and our sales of all brands there in that quarter (3 months, ₹ lakh)
@@ -1129,50 +1249,6 @@ function cAt(Q){
   let mS=0,qS=0;for(const r of R){const v=r.v[a]+r.v[a+1]+r.v[a+2];if(r.ch==0){if((r.a==0&&dmO.includes(r.c))||mtO.some(x=>x[1]==r.c&&x[0]==r.a))mS+=v}else if(r.ch==2&&dsO.some(x=>x[1]==r.c&&x[0]==r.a))qS+=v}
   return {Q,gk,g:{n:gk.length,v:gk.reduce((t,k)=>t+k.q[Q],0)*3/1e5},m:{n:dmO.length+mtO.length,v:mS},q:{n:dsO.length,v:qS},dmO,mtO,dsO};
 }
-// what-if: across all catchments, GT growth between the two quarters regressed on the new modern trade and quick commerce stores in each ring
-function cModel(Q1,Q2){
-  const pts=D.cat.map((k,i)=>{const gk=MP.K.filter(x=>x.c==i),v1=gk.reduce((t,x)=>t+x.q[Q1],0),v2=gk.reduce((t,x)=>t+x.q[Q2],0),t1=Q1*3+2,t2=Q2*3+2,inR=p=>km(k,p)<=k.r;
-    const nw=D.cat.filter(q=>inR(q)&&q.open>t1&&q.open<=t2).length+MP.mt.filter(x=>x[4]>t1&&x[4]<=t2&&inR({lat:x[5],lng:x[6]})).length+MP.ds.filter(x=>x[2]>t1&&x[2]<=t2&&inR({lat:x[3],lng:x[4]})).length;
-    return v1>0?[nw,v2/v1-1]:null}).filter(Boolean);
-  const n=pts.length,mx=pts.reduce((t,p)=>t+p[0],0)/n,my=pts.reduce((t,p)=>t+p[1],0)/n,sxx=pts.reduce((t,p)=>t+(p[0]-mx)**2,0),b=sxx?pts.reduce((t,p)=>t+(p[0]-mx)*(p[1]-my),0)/sxx:0;
-  return {a:my-b*mx,b,n};
-}
-function renderCan(){
-  if(!MP||!LC)return;
-  const C={acc:col('--acc'),gt:col('--gt'),dn:col('--down'),qc:col('--qc'),bg:col('--bg'),mute:col('--mute')};
-  LCG.clearLayers();
-  $('cDraw').setAttribute('aria-pressed',String(cDrawing));$('cDraw').textContent=cDrawing?'Now tap the map':cArea?'Draw a new area':'Draw your own area';
-  [...$('cSteps').children].forEach((li,i)=>{li.className=!cArea?(i==0?'on':''):cDone?'done':(i==0?'done':'on')});
-  $('lcap').hidden=!cDrawing;$('cAreaCtl').hidden=!cArea;
-  if(!cArea){
-    if(LCA._c){LCA.clearLayers();LCA._c=null}
-    D.cat.forEach(k=>{L.circle([k.lat,k.lng],{radius:k.r*1000,color:C.acc,weight:1,opacity:.5,fillColor:C.acc,fillOpacity:.04,interactive:false}).addTo(LCG);
-      L.circleMarker([k.lat,k.lng],{radius:5,color:C.bg,weight:1.5,fillColor:C.acc,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>DMart ${esc(k.a)}</b><br>Since ${mLab2(k.open)} · ${k.r} km catchment ring`)});
-    $('cLeg').innerHTML=`<span><i class="dot" style="background:var(--acc)"></i>Catchment ring, with its anchor store</span><span>Draw anywhere, inside a ring or across several.</span>`;
-    $('cRes').hidden=true;saveState();return}
-  if(!cP)cP=cDefault();
-  const [Q1,Q2]=cP;
-  const o1=[];for(let q=cQ0;q<cQ1;q++)o1.push(`<option value="${q}"${q==Q1?' selected':''}>${qLab(q)}</option>`);$('cP1').innerHTML=o1.join('');
-  const o2=[];for(let q=Q1+1;q<=cQ1;q++)o2.push(`<option value="${q}"${q==Q2?' selected':''}>${qLab(q)}</option>`);$('cP2').innerHTML=o2.join('');
-  $('cR').value=cR;$('cRL').textContent=cR+' km';
-  if(!LCA._c){const ic=c=>L.divIcon({className:'',html:`<div class="hdl${c}"></div>`,iconSize:[26,26],iconAnchor:[13,13]});
-    LCA._c=L.circle([cArea.lat,cArea.lng],{radius:cR*1000,color:C.acc,weight:2.5,fillColor:C.acc,fillOpacity:.08,dashArray:'6 5',interactive:false}).addTo(LCA);
-    LCA._m=L.marker([cArea.lat,cArea.lng],{draggable:true,icon:ic(' c'),title:'Drag to move the area',autoPan:true}).addTo(LCA).on('drag',e=>{const p=e.target.getLatLng();cArea={lat:p.lat,lng:p.lng};cStale();cLater()});
-    LCA._e=L.marker(edgeOf(),{draggable:true,icon:ic(''),title:'Drag to resize the area',autoPan:true}).addTo(LCA).on('drag',e=>{cR=Math.max(1,Math.min(15,Math.round(km(cArea,e.target.getLatLng())*2)/2));cStale();cLater()}).on('dragend',()=>LCA._e.setLatLng(edgeOf()))}
-  LCA._c.setLatLng([cArea.lat,cArea.lng]).setRadius(cR*1000);
-  if(!LCA._m.dragging._draggable||!LCA._m.dragging._draggable._moving)LCA._m.setLatLng([cArea.lat,cArea.lng]);
-  if(!LCA._e.dragging._draggable||!LCA._e.dragging._draggable._moving)LCA._e.setLatLng(edgeOf());
-  LCA._e.unbindTooltip().bindTooltip(`${cR} km`,{permanent:true,direction:'right',offset:[14,0]});
-  // stores inside as of the later quarter
-  const T2=Q2*3+2,T1=Q1*3+2;
-  MP.K.filter(cIn).forEach(k=>L.circleMarker([k.lat,k.lng],{radius:2.6,stroke:false,fillColor:k.q[Q2]<k.q[Q1]*.95?C.dn:C.gt,fillOpacity:.85}).addTo(LCG).bindTooltip(`<b>${esc(k.nm)}</b><br>GT outlet · ${fk(k.q[Q1])} a month in ${qLab(Q1)} → ${fk(k.q[Q2])} in ${qLab(Q2)}`));
-  MP.mt.filter(x=>x[4]<=T2&&cIn({lat:x[5],lng:x[6]})).forEach(x=>L.circleMarker([x[5],x[6]],{radius:5,color:C.acc,weight:2.5,fillColor:C.bg,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>${esc(x[2])}</b><br>Modern trade${x[4]>T1?` · new since ${qLab(Q1)}`:''}`));
-  MP.ds.filter(x=>x[2]<=T2&&cIn({lat:x[3],lng:x[4]})).forEach(x=>L.circleMarker([x[3],x[4]],{radius:5,color:C.bg,weight:1.5,fillColor:C.qc,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>${esc(D.acc[x[0]])} quick commerce store</b><br>Since ${mLab2(x[2])}${x[2]>T1?` · new since ${qLab(Q1)}`:''}`));
-  D.cat.forEach(k=>{if(!cIn(k)||k.open>T2)return;L.circleMarker([k.lat,k.lng],{radius:7,color:C.bg,weight:2,fillColor:C.acc,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>DMart ${esc(k.a)}</b><br>Since ${mLab2(k.open)}${k.open>T1?` · new since ${qLab(Q1)}`:''}`)});
-  $('cLeg').innerHTML=`<span><i class="dot" style="background:var(--acc)"></i>DMart</span><span><i class="dot hol"></i>Other modern trade</span><span><i class="dot" style="background:var(--qc)"></i>Quick commerce</span><span><i class="dot" style="background:var(--gt)"></i>GT outlet we serve</span><span><i class="dot" style="background:var(--down)"></i>GT outlet down 5%+ in ${qLab(Q2)} vs ${qLab(Q1)}</span><span>Stores shown as of ${qLab(Q2)}</span>`;
-  $('cRun').disabled=false;saveState();
-}
-const cStale=()=>{if(cDone){cDone=false;cRunId++;$('cRes').hidden=true}};
 // ----- the result: one circle splits into two, then the numbers, then one insight -----
 function cRefs(A,B,Q1,Q2,gG,exp,mG,qG){
   const h=t=>{let x=7;for(const c of t)x=(x*31+c.charCodeAt(0))>>>0;return x},pick=(a,k)=>a[h(k)%a.length],m1=Q1*3,m2=Q2*3+2,T1=m1+2,cl=m=>Math.max(m1,Math.min(m2,m));
@@ -1209,49 +1285,6 @@ const rCap=S=>`${S.m.n} modern trade · ${S.q.n} quick commerce · ${S.g.n.toLoc
 const rPair=(cen,r,A,B,big)=>`<div class="rpair${big?' big':''}">${[[A,null,'before'],[B,A,'after']].map(([S,P,w])=>`<figure><figcaption><b>${qLab(S.Q)}</b> · ${w}</figcaption>${ringSVG(cen,r,S,P,[{r}],`${r} km circle at the end of ${qLab(S.Q)}`)}<p class="rcap">${rCap(S)}</p></figure>`).join('')}</div>`;
 const rLeg=()=>`<span><i class="dot" style="background:var(--acc)"></i>DMart</span><span><i class="dot hol"></i>Other modern trade</span><span><i class="dot" style="background:var(--qc)"></i>Quick commerce</span><span><i class="dot" style="background:var(--gt)"></i>GT outlet we serve</span><span><i class="dot" style="background:var(--down)"></i>GT outlet down 5%+ on the earlier quarter</span><span>A ring around a store: new since the earlier quarter</span>`;
 const cnt=(el,to,f,ms,id)=>{if(RM){el.textContent=f(to);return}const t0=performance.now(),st=t=>{if(id!=cRunId)return;const p=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-p,3);el.textContent=f(to*e);if(p<1)requestAnimationFrame(st)};el.textContent=f(0);requestAnimationFrame(st)};
-function cRun(){
-  if(!cArea)return;const id=++cRunId,[Q1,Q2]=cP,A=cAt(Q1),B=cAt(Q2),M=cModel(Q1,Q2);cDone=true;renderCan();
-  const res=$('cRes');res.hidden=false;
-  $('cResH').textContent=`${cR} km around your point: ${qLab(Q1)} against ${qLab(Q2)}`;
-  $('cResSub').textContent=`Left, your area at the end of ${qLab(Q1)}; right, the same area at the end of ${qLab(Q2)}. Sales are our sales of all brands in the quarter, 3 months.`;
-  $('cPair').innerHTML=rPair(cArea,cR,A,B,1);$('cPairLeg').innerHTML=rLeg();
-  // the numbers
-  const g=(b,a)=>a>0?b/a-1:null,row=(lab,sub,k,c)=>{const a=A[k],b=B[k],gr=g(b.v,a.v);return `<tr data-k="${k}"><td><span><i class="dot" style="background:var(${c})"></i>${lab}</span><small>${sub}</small></td><td data-n="${a.n}">${a.n}</td><td data-n="${b.n}">${b.n}</td><td class="${b.n>a.n?'u':b.n<a.n?'d':''}">${b.n==a.n?'No change':(b.n>a.n?'+':'−')+Math.abs(b.n-a.n)}</td><td data-v="${a.v}">${a.v?fmt(a.v):'None'}</td><td data-v="${b.v}">${b.v?fmt(b.v):'None'}</td><td class="${gr==null?'':cls(gr)}">${gr==null?(b.v>0?'New':'None'):pct(gr)}</td></tr>`};
-  const tA=A.g.v+A.m.v+A.q.v,tB=B.g.v+B.m.v+B.q.v,tg=g(tB,tA),gdn=A.gk.filter(k=>k.q[Q2]<k.q[Q1]*.95).length;
-  $('cTbl').innerHTML=`<div class="tscroll"><table class="tbl ctab"><tr><th>Channel</th><th>Stores, ${qLab(Q1)}</th><th>Stores, ${qLab(Q2)}</th><th>Change</th><th>Sales, ${qLab(Q1)}</th><th>Sales, ${qLab(Q2)}</th><th>Growth</th></tr>
-    ${row('General trade','outlets we serve','g','--gt')}${row('Modern trade','DMart and other chains','m','--mt')}${row('Quick commerce','quick commerce stores of the apps','q','--qc')}
-    <tr class="t"><td>Total</td><td>${A.g.n+A.m.n+A.q.n}</td><td>${B.g.n+B.m.n+B.q.n}</td><td></td><td data-v="${tA}">${fmt(tA)}</td><td data-v="${tB}">${fmt(tB)}</td><td class="${tg==null?'':cls(tg)}">${tg==null?'':pct(tg)}</td></tr></table></div>
-    <p class="note">${gdn} of the ${A.g.n} GT outlets we serve here sold at least 5% less in ${qLab(Q2)} than in ${qLab(Q1)}. GT counts the outlets our salesmen serve; modern trade and quick commerce count the stores open by the end of each quarter.</p>`;
-  $('cTbl').querySelectorAll('td[data-v]').forEach(td=>{const v=+td.dataset.v;if(v>0)cnt(td,v,x=>fmt(Math.max(x,.001)),900,id)});
-  $('cTbl').querySelectorAll('td[data-n]').forEach(td=>cnt(td,+td.dataset.n,x=>Math.round(x).toLocaleString('en-IN'),900,id));
-  // one insight
-  const gG=g(B.g.v,A.g.v),mG=g(B.m.v,A.m.v),qG=g(B.q.v,A.q.v),nDm=B.dmO.filter(i=>!A.dmO.includes(i)).length,nMt=B.mtO.length-A.mtO.length,nQ=B.q.n-A.q.n;
-  const parts=[nDm?`${word(nDm)} new DMart${nDm>1?'s':''}`:'',nMt>0?`${word(nMt)} other modern trade store${nMt>1?'s':''}`:'',nQ>0?`${word(nQ)} quick commerce store${nQ>1?'s':''}`:''].filter(Boolean);
-  const exp=M.a,lost=A.g.v*(1+exp)-B.g.v,pts=Math.round((exp-gG)*100);
-  const mv=(n,a,b,g)=>g>1?`${n} went from ${fmt(a)} to ${fmt(b)}`:`${n} ${g>=0?'grew':'fell'} ${pct(Math.abs(g)).replace(/^[+−-]/,'')}`;
-  const mtLine=A.m.v>0?mv('Modern trade',A.m.v,B.m.v,mG):B.m.v>0?`Modern trade added ${fmt(B.m.v)} from nothing`:'';
-  const qcLine=A.q.v>0?mv('quick commerce',A.q.v,B.q.v,qG):B.q.v>0?`quick commerce added ${fmt(B.q.v)} from nothing`:'';
-  const tail=[mtLine,qcLine].filter(Boolean),tot=tg==null?'':` The area as a whole ${tg>=0?'grew':'fell'} ${pct(Math.abs(tg)).replace(/^[+−-]/,'')}.`;
-  let ins;
-  if(!parts.length)ins=`No new modern trade or quick commerce store opened in this area between ${qLab(Q1)} and ${qLab(Q2)}, so there is nothing new to take GT sales away. GT ${gG>=0?'grew':'fell'} ${pct(Math.abs(gG)).replace(/^[+−-]/,'')}, against ${pct(exp)} expected for an area with no new stores.${tot}`;
-  else if(lost>0&&pts>=1)ins=`Though GT ${gG>=0?`grew ${pct(gG).replace(/^[+]/,'')}`:`fell ${pct(-gG).replace(/^[+]/,'')}`}, it should have grown ${pct(exp).replace(/^[+]/,'')} without the ${list(parts)} that opened here, so about ${fmt(lost)} of GT sales (${pts} points) looks taken by them. ${tail.length?Cap(list(tail))+(mG>0&&A.m.v>0&&B.m.v-A.m.v>lost?', more than making up for it.':'.'):''}${tot}`;
-  else ins=`GT held up: it moved ${pct(gG)} against ${pct(exp)} expected without the ${list(parts)} that opened here, so there is no sign of cannibalization. ${tail.length?Cap(list(tail))+'.':''}${tot}`;
-  $('cIns').innerHTML=esc(ins).replace(/^(Though GT[^,]*,|GT held up:|No new [^,]*,)/,'<b>$1</b>');
-  // what the field said: references written from the same events and numbers, never naming one salesman
-  const refs=cRefs(A,B,Q1,Q2,gG,exp,mG,qG);$('cFn').hidden=false;
-  $('cFn').innerHTML=`<p class="tbh">From the field</p>`+refs.map(fnHTML).join('');
-  $('cModel').textContent=`What-if simulation, regression-based catchment model: across all ${M.n} catchments, GT growth from ${qLab(Q1)} to ${qLab(Q2)} is modelled on the number of new modern trade and quick commerce stores in each ring; "expected" is the model's growth with no new stores (${pct(exp)}). Store counts and sales above are actuals.`;
-  res.classList.remove('go');void res.offsetWidth;res.classList.add('go');
-  if(res.scrollIntoView)setTimeout(()=>res.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'}),60);
-}
-$('cDraw').onclick=()=>{cRunId++;cDrawing=true;cDone=false;$('cRes').hidden=true;if(LCA){LCA.clearLayers();LCA._c=null}cArea=null;cP=null;renderCan()};
-$('cReset').onclick=cClear;
-$('cRun').onclick=cRun;
-$('cR').addEventListener('input',e=>{cR=+e.target.value;cStale();cLater()});
-$('cR').addEventListener('change',()=>cFit());
-$('cP1').addEventListener('change',e=>{const a=+e.target.value;cP=[a,Math.max(a+1,cP[1])];cStale();renderCan()});
-$('cP2').addEventListener('change',e=>{cP=[cP[0],+e.target.value];cStale();renderCan()});
-
 // ===== Field intel: salesman voice notes (Kannada), each tied to the sales line it talks about =====
 // ---------- Sales dashboard: every card has its own filters ----------
 const Q0=4,Q1=19,QSALE=['Modern trade','GT','Quick commerce'],CHL=['Modern trade','General trade','Quick commerce'];
@@ -1318,7 +1351,7 @@ function sdSum(){const s=SD.sum,p=s.p,ly=lyOf(p),f=sdF(s),v=[0,1,2].map(c=>S(p.a
   if(bd&&bd.p&&bd.c<bd.p&&I.length<3)I.push(`<b>${esc(D.brands[bd.b])} slipped:</b> ${pct(bd.c/bd.p-1)} vs ${esc(ly)}.`);
   $('sdIns').innerHTML=I.slice(0,3).map(x=>`<li>${x}</li>`).join('')||`<li>No sales last year to compare ${esc(p.lab)} with.</li>`;
   const tile=(c,big)=>{const x=c<0?T:v[c],y=c<0?TP:w[c],gr=y?x/y-1:NaN,nm=c<0?'All channels':CHL[c];
-    return `<div class="sdt${big?' big':''}" ${c>=0?`style="--c:var(${CV[c]})"`:''} data-pi="${c}"><h3>${c>=0?`<i class="dot" style="background:var(${CV[c]})"></i>`:''}${nm}</h3><div class="v">${fmt(x)}</div><div class="m"><span class="${cls(gr)}">${vsLY(gr)}</span>${c>=0?` · ${T?Math.round(x/T*100):0}% of sales`:` · ${esc(ly)}: ${fmt(y)}`}</div></div>`};
+    return `<div class="sdt${big?' big':''}" ${c>=0?`style="--c:var(${CV[c]})"`:''} data-pi="${c}"><h3><i class="ic">${c>=0?CICON[c]:IC.cart}</i>${nm}</h3><div class="v">${fmt(x)}</div><div class="m"><span class="${cls(gr)}">${vsLY(gr)}</span>${c>=0?` · ${T?Math.round(x/T*100):0}% of sales`:` · ${esc(ly)}: ${fmt(y)}`}</div></div>`};
   $('sdTiles').innerHTML=tile(-1,true)+`<div class="sdt3">${[0,1,2].map(c=>tile(c)).join('')}</div>`;
   $('sdTiles')._get=el=>{const c=+el.dataset.pi,x=c<0?T:v[c],y=c<0?TP:w[c],nm=c<0?'All channels':CHL[c];
     return [`<div class="h">${nm}, ${esc(p.lab)}</div><div class="p">${c==1?'Secondary sales to GT outlets':c<0?'Offtake in MT and quick commerce, secondary sales in GT':'Offtake'} · ₹ · ${esc(sdBLab(s.br))} · ${esc(sdCLab(s.c))}</div><table class="tbl"><tr><th></th><th>${esc(p.lab)}</th><th>${esc(ly)}</th><th>Growth</th></tr><tr><td>Sales</td><td>${fmt(x)}</td><td>${y?fmt(y):'None'}</td>${gCell(y?x/y-1:NaN)}</tr>${c>=0?`<tr><td>Share of sales</td><td>${T?(x/T*100).toFixed(1)+'%':''}</td><td>${TP?(y/TP*100).toFixed(1)+'%':''}</td><td>${T&&TP?ptsTxt((x/T-y/TP)*100):''}</td></tr>`:''}</table>`]}}
@@ -1569,12 +1602,12 @@ const aCat=v=>{if(v==null||v==='')return -1;const t=String(v).toLowerCase().trim
 const aNarrow=()=>innerWidth<900;
 const aAfter=f=>{if(aNarrow())aOpen(false);f()};
 const aShowSales=(p,open,target)=>aAfter(()=>{Object.assign(SD.sum,{p:{...p},br:null,c:'all'});Object.assign(SD.mix,{p:{...p},br:null,c:'all',ch:[0,1,2],open:open||{}});go('Sales');if(target)setTimeout(()=>{const e=$(target);e&&e.scrollIntoView&&e.scrollIntoView({behavior:RM?'auto':'smooth',block:'center'})},500)});
-const aShowMap=i=>aAfter(()=>{$('fStore').value=i==null?'all':String(i);mapT=M1;mapLay={mt:true,k:true,ds:true};go('Map & catchments')});
+const aShowMap=i=>aAfter(()=>{$('fStore').value=i==null?'all':String(i);mapT=M1;mapLay={mt:true,k:true,ds:true};mvSet('cat');go('Map & catchments')});
 // one area, two quarters: the same numbers the Cannibalization tab shows
-function aArea(i,r,Q1,Q2){const k=D.cat[i];cArea={lat:k.lat,lng:k.lng};cR=r;if(Q1==null)[Q1,Q2]=cDefault();cP=[Q1,Q2];cDrawing=false;cDone=false;
+function aArea(i,r,Q1,Q2){const k=D.cat[i];cCat=i;cArea={lat:k.lat,lng:k.lng};cR=r;if(Q1==null)[Q1,Q2]=cDefault();cP=[Q1,Q2];cDrawing=false;cDone=false;
   const A=cAt(Q1),B=cAt(Q2),M=cModel(Q1,Q2),g=(b,a)=>a>0?b/a-1:null,gG=g(B.g.v,A.g.v),mG=g(B.m.v,A.m.v),qG=g(B.q.v,A.q.v),N=Math.max(0,B.m.n-A.m.n)+Math.max(0,B.q.n-A.q.n);
-  return {k,r,Q1,Q2,A,B,M,gG,mG,qG,N,exp:M.a,expN:M.a+M.b*N,lost:A.g.v*(1+M.a)-B.g.v,refs:cRefs(A,B,Q1,Q2,gG,M.a,mG,qG)}}
-const aShowArea=()=>aAfter(()=>{go('Cannibalisation');if(!LC)return;if(LCA){LCA.clearLayers();LCA._c=null}cFit();cRun()});
+  return {k,r,Q1,Q2,A,B,M,gG,mG,qG,N,exp:M.a,expN:M.a+M.b*N,lost:A.g.v*(1+M.lo)-B.g.v,refs:cRefs(A,B,Q1,Q2,gG,M.a,mG,qG)}}
+const aShowArea=()=>aAfter(()=>{go('Cannibalisation');if(!LC)return;if(LCA){LCA.clearLayers();LCA._c=null;LCA._t=null;LCA._m=LCA._e=null}renderCan();cFit();cRun(2)});
 const aAreaTbl=x=>{const g=(b,a)=>a>0?aG(b,a):b>0?'New':'None',R2=(n,k)=>({c:[n,x.A[k].n,x.B[k].n,x.A[k].v?fmt(x.A[k].v):'None',x.B[k].v?fmt(x.B[k].v):'None',g(x.B[k].v,x.A[k].v)]});
   return aTbl(['Channel',`Stores ${qLab(x.Q1)}`,`Stores ${qLab(x.Q2)}`,`Sales ${qLab(x.Q1)}`,`Sales ${qLab(x.Q2)}`,'Growth'],[R2('General trade (outlets we serve)','g'),R2('Modern trade','m'),R2('Quick commerce','q')])};
 const aRefs=l=>`<p class="tbh">From the field</p><div class="afq">${l.map(fnHTML).join('')}</div>`;
@@ -1585,7 +1618,7 @@ const aPair=x=>rPair({lat:x.k.lat,lng:x.k.lng},x.r,x.A,x.B)+`<div class="legend 
 // y = the catchment ring, x = the what-if radius, same two quarters
 const aConc=(y,x)=>{const big=x.r>=y.r?x:y,inner=big===x?y:x,lab=z=>z===y?`${z.r} km ring`:`${z.r} km what-if`;
   return `<figure class="rfig"><figcaption><b>${esc(x.k.a)}</b> · stores at the end of ${qLab(x.Q2)}</figcaption>${ringSVG({lat:x.k.lat,lng:x.k.lng},big.r,big.B,big.A,[{r:big.r,dash:big===x?'6 5':'',lab:lab(big)},{r:inner.r,dash:inner===x?'6 5':'',lab:lab(inner)}],`${y.r} km ring and ${x.r} km what-if around ${x.k.a}`)}<p class="rcap">Solid line: the ${y.r} km catchment ring. Dotted line: the ${x.r} km what-if.</p></figure><div class="legend rleg">${rLeg()}</div>`};
-const aConcNote=(y,x)=>`<p>How to read it: the dots are the stores and the GT outlets we serve at the end of ${qLab(x.Q2)}. Red outlets sold 5% or more less than in ${qLab(x.Q1)}, and a ring marks a store that opened since then. The what-if keeps the same regression model and only re-counts the stores and sales inside the ${x.r} km circle: ${x.r>y.r?`it adds ${(x.B.g.n-y.B.g.n).toLocaleString('en-IN')} GT outlets that sit farther from the new stores`:`it drops ${(y.B.g.n-x.B.g.n).toLocaleString('en-IN')} GT outlets on the edge, closer in on the new stores`}.</p>`;
+const aConcNote=(y,x)=>`<p>How to read it: the dots are the stores and the GT outlets we serve at the end of ${qLab(x.Q2)}. Red outlets sold 5% or more less than in ${qLab(x.Q1)}, and a ring marks a store that opened since then. The what-if keeps the same XGBoost model and only re-counts the stores and sales inside the ${x.r} km circle: ${x.r>y.r?`it adds ${(x.B.g.n-y.B.g.n).toLocaleString('en-IN')} GT outlets that sit farther from the new stores`:`it drops ${(y.B.g.n-x.B.g.n).toLocaleString('en-IN')} GT outlets on the edge, closer in on the new stores`}.</p>`;
 function aRings(i,js){const k0=D.cat[i],ks=[i,...js],kx=111.32*Math.cos(k0.lat*Math.PI/180),ky=110.57,pt=j=>{const k=D.cat[j];return [(k.lng-k0.lng)*kx,-(k.lat-k0.lat)*ky,k.r]};
   let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;ks.forEach(j=>{const [x,y,r]=pt(j);x0=Math.min(x0,x-r);x1=Math.max(x1,x+r);y0=Math.min(y0,y-r);y1=Math.max(y1,y+r)});
   const W=300,pad=14,sc=(W-2*pad)/Math.max(x1-x0,y1-y0),H=Math.round((y1-y0)*sc+2*pad),P=([x,y])=>[pad+(x-x0)*sc,pad+(y-y0)*sc],f=v=>v.toFixed(1);
@@ -1600,8 +1633,8 @@ const ASK=[
    const l=ECA.map(i=>[i,S(a,b,r=>r.a==i),S(a-12,b-12,r=>r.a==i)]).sort((x,y)=>y[1]-x[1]);
    aShowSales({a,b,lab:'FY23',k:'y'},{2:true},'mixT');
    return `<p><b>Quick commerce is ${sh(E/T)} of our sales in FY23 (${fmt(E)}), up from ${sh(Ep/Tp)} in FY22; ${esc(D.acc[l[0][0]])} leads with ${fmt(l[0][1])}.</b></p>`+aBars(l.map(([i,c,p])=>({lab:D.acc[i],v:c,p,c:'--qc',t:`${fmt(c)} · ${E?Math.round(c/E*100):0}%`})),'Light bar: FY22. Solid bar: FY23. Figure: FY23 sales and share of quick commerce.')+aTbl(['App','FY23','FY22','Growth on FY22'],l.map(([i,c,p])=>({c:[esc(D.acc[i]),fmt(c),p?fmt(p):'None',aG(c,p)]})).concat([{t:1,c:['Quick commerce',fmt(E),fmt(Ep),aG(E,Ep)]}]))+`<p class="src">Quick commerce offtake, FY23 against FY22 · opened Sales with quick commerce split by app</p>`}},
- {g:'Field',q:'What are salesmen hearing in Hosur, and do the numbers back it?',async a(){await loadMap();const i=aCat('Hosur'),x=aArea(i,D.cat[i].r),bad=x.lost>0&&x.exp-x.gG>=.01;aShowArea();
-   return `<p><b>${bad?`Salesmen in Hosur were complaining about lost GT orders, and the numbers back them: GT in the ${x.r} km ring ${x.gG>=0?'grew':'fell'} ${pct(Math.abs(x.gG)).replace(/^[+−-]/,'')} from ${qLab(x.Q1)} to ${qLab(x.Q2)}, against ${pct(x.exp)} expected with no new stores, about ${fmt(x.lost)} taken.`:`Salesmen in Hosur report steady GT orders, and the numbers agree: GT in the ${x.r} km ring moved ${pct(x.gG)} from ${qLab(x.Q1)} to ${qLab(x.Q2)}, against ${pct(x.exp)} expected.`}</b></p>`+aPair(x)+aAreaTbl(x)+aRefs(x.refs)+`<p class="src">Field references follow the store openings and sales in this ring, ${qLab(x.Q1)} against ${qLab(x.Q2)}, the year around Hosur's newest DMart · opened Cannibalization for Hosur</p>`}},
+ {g:'Field',q:'What are salesmen hearing in Hosur, and do the numbers back it?',async a(){await loadMap();const i=aCat('Hosur'),x=aArea(i,D.cat[i].r),bad=x.lost>.2&&x.M.lo-x.gG>=.02;aShowArea();
+   return `<p><b>${bad?`Salesmen in Hosur were complaining about lost GT orders, and the numbers back them: GT in the ${x.r} km ring ${x.gG>=0?'grew':'fell'} ${pct(Math.abs(x.gG)).replace(/^[+−-]/,'')} from ${qLab(x.Q1)} to ${qLab(x.Q2)}, against ${rngTxt(x.M)} expected with no new stores, about ${fmt(x.lost)} taken.`:`${x.gG<-.03?`Salesmen in Hosur talk about lost GT orders, but the model reads the fall as the area's own trend: GT in the ${x.r} km ring moved ${pct(x.gG)} from ${qLab(x.Q1)} to ${qLab(x.Q2)}, close to the ${rngTxt(x.M)} expected with no new stores.`:`Salesmen in Hosur report steady GT orders, and the numbers agree: GT in the ${x.r} km ring moved ${pct(x.gG)} from ${qLab(x.Q1)} to ${qLab(x.Q2)}, against ${rngTxt(x.M)} expected.`}`}</b></p>`+aPair(x)+aAreaTbl(x)+aRefs(x.refs)+`<p class="src">Field references follow the store openings and sales in this ring, ${qLab(x.Q1)} against ${qLab(x.Q2)}, the year around Hosur's newest DMart · opened Cannibalization for Hosur</p>`}},
  {g:'Field',q:'Where are GT outlets ordering less, and what are salesmen hearing there?',async a(){await loadMap();
    const l=D.cat.map((k,i)=>{const o=MP.K.filter(x=>x.c==i),dn=o.filter(x=>x.q[19]<x.q[15]*.95).length,f=r=>r.c==i&&r.ch==1,c=S(57,59,f),p=S(45,47,f);return {i,n:o.length,dn,sh:o.length?dn/o.length:0,g:p?c/p-1:NaN}}).sort((x,y)=>y.sh-x.sh).slice(0,5);
    const top=l[0],x=aArea(top.i,D.cat[top.i].r,15,19);aShowMap(top.i);
@@ -1611,11 +1644,11 @@ const ASK=[
    return `<p><b>${esc(top.k.a)} has the most households per GT outlet we serve: ${Math.round(top.per).toLocaleString('en-IN')}, with ${top.out} outlets served of about ${top.kir.toLocaleString('en-IN')} GT outlets Google lists there.</b></p>`+aBars(l.map(x=>({lab:x.k.a,v:x.per,c:'--acc',t:Math.round(x.per).toLocaleString('en-IN')})),'Households per GT outlet we serve, Mar 2023.')+aTbl(['Catchment','Households','GT outlets we serve','GT outlets on Google','Households per outlet served'],l.map(x=>({c:[`${esc(x.k.a)} <small style="color:var(--mute)">(${esc(x.k.n)}, ${x.k.r} km)</small>`,Math.round(x.hh).toLocaleString('en-IN'),x.out,x.kir.toLocaleString('en-IN'),Math.round(x.per).toLocaleString('en-IN')]})))+`<p class="src">Households = WorldPop population ÷ 4.02, the Census 2011 average household size; GT outlets we serve as of Mar 2023; Google counts are a floor · opened Maps at ${esc(top.k.a)}</p>`}},
  {g:'Maps',q:'Which catchments overlap most?',a(){const l=D.cat.map((k,i)=>[i,D.cat.map((_,j)=>j).filter(j=>j!=i&&ringsMeet(k,D.cat[j]))]).filter(x=>x[1].length).sort((x,y)=>y[1].length-x[1].length).slice(0,5);aShowMap(null);
    return `<p><b>${esc(D.cat[l[0][0]].a)} has the most overlap: ${word(l[0][1].length)} other catchment rings touch it.</b></p>`+aRings(l[0][0],l[0][1])+aTbl(['Catchment','Rings touching','Which'],l.map(([i,n])=>({c:[esc(D.cat[i].a),n.length,esc(list(n.map(j=>D.cat[j].a)))]})))+`<p class="src">Catchment rings as of Mar 2023; two rings touch when their centres are closer than their two radii added · opened Maps</p>`}},
- {g:'Cannibalization',q:'How much GT did new stores take around Banashankari, Q1 FY22 to Q1 FY23?',async a(){await loadMap();const i=aCat('Banashankari'),x=aArea(i,D.cat[i].r,12,16);aShowArea();
-   return `<p><b>About ${fmt(Math.max(0,x.lost))} of GT sales in ${qLab(16)}: GT in the ${x.r} km ring ${x.gG>=0?'grew':'fell'} ${pct(Math.abs(x.gG)).replace(/^[+−-]/,'')} on ${qLab(12)}, against ${pct(x.exp)} expected with no new stores.</b></p>`+aPair(x)+aAreaTbl(x)+`<p class="src">What-if, regression-based catchment simulation for "expected"; store counts and sales are actuals, ${qLab(12)} against ${qLab(16)} · opened Cannibalization for Banashankari</p>`}},
- {g:'Cannibalization',q:'What if Banashankari\'s catchment were 5 km instead of 3 km?',async a(){await loadMap();const i=aCat('Banashankari'),k=D.cat[i],y=aArea(i,k.r,12,16),x=aArea(i,5,12,16);aShowArea();
+ {g:'Cannibalization',q:'How much GT did new stores take around Banashankari, Q3 FY22 to Q3 FY23?',async a(){await loadMap();const i=aCat('Banashankari'),x=aArea(i,D.cat[i].r,14,18);aShowArea();
+   return `<p><b>About ${fmt(Math.max(0,x.lost))} of GT sales in ${qLab(18)}: GT in the ${x.r} km ring ${x.gG>=0?'grew':'fell'} ${pct(Math.abs(x.gG)).replace(/^[+−-]/,'')} on ${qLab(14)}, against ${rngTxt(x.M)} expected with no new stores.</b></p>`+aPair(x)+aAreaTbl(x)+`<p class="src">What-if, XGBoost catchment model for "expected"; store counts and sales are actuals, ${qLab(14)} against ${qLab(18)} · opened Cannibalization for Banashankari</p>`}},
+ {g:'Cannibalization',q:'What if Banashankari\'s catchment were 5 km instead of 3 km?',async a(){await loadMap();const i=aCat('Banashankari'),k=D.cat[i],y=aArea(i,k.r,14,18),x=aArea(i,5,14,18);aShowArea();
    const row=(n,f)=>({c:[n,f(y),f(x)]});
-   return `<p><b>At 5 km the loss thins out: about ${fmt(Math.max(0,x.lost))} of GT looks taken by new stores, against ${fmt(Math.max(0,y.lost))} inside the ${k.r} km ring, because the wider circle adds ${(x.B.g.n-y.B.g.n).toLocaleString('en-IN')} GT outlets that sit farther from the new stores.</b></p>`+aConc(y,x)+aConcNote(y,x)+aTbl(['Measure',`${k.r} km (the ring)`,'5 km (what-if)'],[row('GT outlets we serve',z=>z.B.g.n.toLocaleString('en-IN')),row(`New MT and quick commerce stores, ${qLab(12)} to ${qLab(16)}`,z=>z.N),row(`GT sales ${qLab(16)}`,z=>fmt(z.B.g.v)),row('GT growth, actual',z=>aG(1+z.gG,1)),row('GT growth expected with no new stores',z=>pct(z.exp)),{t:1,c:['GT sales taken by new stores',fmt(Math.max(0,y.lost)),fmt(Math.max(0,x.lost))]}])+`<p class="src">What-if, regression-based catchment simulation: GT growth across all ${x.M.n} catchments modelled on new stores in each ring; counts and sales inside the 5 km circle are actuals, ${qLab(12)} against ${qLab(16)} · opened Cannibalization at 5 km</p>`}}
+   return `<p><b>${x.lost<.05?`At 5 km the gap disappears: GT in the wider circle stays within its expected range, against about ${fmt(Math.max(0,y.lost))} taken inside the ${k.r} km ring,`:`At 5 km the loss thins out: about ${fmt(Math.max(0,x.lost))} of GT looks taken by new stores, against ${fmt(Math.max(0,y.lost))} inside the ${k.r} km ring,`} because the wider circle adds ${(x.B.g.n-y.B.g.n).toLocaleString('en-IN')} GT outlets that sit farther from the new stores.</b></p>`+aConc(y,x)+aConcNote(y,x)+aTbl(['Measure',`${k.r} km (the ring)`,'5 km (what-if)'],[row('GT outlets we serve',z=>z.B.g.n.toLocaleString('en-IN')),row(`New MT and quick commerce stores, ${qLab(14)} to ${qLab(18)}`,z=>z.N),row(`GT sales ${qLab(18)}`,z=>fmt(z.B.g.v)),row('GT growth, actual',z=>aG(1+z.gG,1)),row('GT growth expected with no new stores',z=>rngTxt(z.M)),{t:1,c:['GT sales taken by new stores',fz(y.lost),fz(x.lost)]}])+`<p class="src">What-if, XGBoost catchment model: expected GT growth from the model trained across all ${x.M.n} catchments; counts and sales inside the 5 km circle are actuals, ${qLab(14)} against ${qLab(18)} · opened Cannibalization at 5 km</p>`}}
 ,{g:'Maps',q:'Is Sparkle selling where it should, given how premium each area is?',a(){SD.pv.b1=2;SD.pv.p={a:48,b:59,lab:'FY23',k:'y'};const d=pvData();aAfter(()=>{go('Map & catchments');pvRun();pvFocus()});
    return `<p><b>${d.H.ix<.95?`No: Sparkle is only ${pvSh(d.H.sh)} of our sales in the most premium catchments, against ${pvSh(d.s0)} everywhere, FY23.`:`Sparkle is ${pvSh(d.H.sh)} of our sales in the most premium catchments, against ${pvSh(d.s0)} everywhere, FY23.`}</b></p><ol>${pvPoints(d).slice(1).map(x=>`<li>${x}</li>`).join('')}</ol><p class="src">Our sales across all channels, Apr 2022–Mar 2023 against Apr 2021–Mar 2022 · land rates: Karnataka guidance values 2023-24 · opened the premiumness map in Maps &amp; Catchments</p>`}}
 ];
@@ -1626,8 +1659,8 @@ async function aCheck(q){await loadMap();const i=aCat(q.catchment);if(i<0)return
   aVQ.push(y?aConc(y,x)+aConcNote(y,x):aPair(x));
   return {catchment:x.k.a,radius_km:r,catchment_ring_km:x.k.r,what_if:r!=x.k.r,before:qLab(x.Q1),after:qLab(x.Q2),unit:'sales are ₹ lakh in the quarter (3 months)',
     general_trade:{before:sd(x.A.g),after:sd(x.B.g)},modern_trade:{before:sd(x.A.m),after:sd(x.B.m)},quick_commerce:{before:sd(x.A.q),after:sd(x.B.q)},
-    gt_growth_actual_pct:x.gG==null?null:+(x.gG*100).toFixed(1),gt_growth_expected_no_new_stores_pct:+(x.exp*100).toFixed(1),new_mt_and_qc_stores:x.N,gt_sales_taken_lakh:+Math.max(0,x.lost).toFixed(2),
-    method:'What-if, regression-based catchment simulation: GT growth across all catchments modelled on new modern trade and quick commerce stores in each ring. Counts and sales are actuals.',field_references:x.refs.map(fnTxt),opened_tab:q.open_tab!==false?'Cannibalization':null}}
+    gt_growth_actual_pct:x.gG==null?null:+(x.gG*100).toFixed(1),gt_growth_expected_no_new_stores_pct:+(x.exp*100).toFixed(1),gt_growth_expected_range_pct:[+(x.M.lo*100).toFixed(1),+(x.M.hi*100).toFixed(1)],new_mt_and_qc_stores:x.N,gt_sales_taken_lakh:+Math.max(0,x.lost).toFixed(2),
+    method:'What-if, XGBoost catchment model: expected GT growth from the model trained across all catchments. Counts and sales are actuals.',field_references:x.refs.map(fnTxt),opened_tab:q.open_tab!==false?'Cannibalization':null}}
 function aView(q){const t=String(q.tab||'').toLowerCase(),i=aCat(q.catchment),Q=aQtr(q.period),fy=/FY\s*'?(\d{2})/i.exec(String(q.period||''));
   const p=Q!=null?{a:Q*3,b:Q*3+2,lab:qLab(Q),k:'q'}:fy&&+fy[1]>=20&&+fy[1]<=23?{a:(+fy[1]-19)*12,b:(+fy[1]-19)*12+11,lab:'FY'+fy[1],k:'y'}:{...DEF};
   if(/sales/.test(t)){aShowSales(p,q.channel?{[/modern|mt/i.test(q.channel)?0:/quick|qc/i.test(q.channel)?2:1]:true}:{},'mixT');if(i>=0){SD.sum.c=SD.mix.c=String(i);if(TAB=='Sales')renderSD()}return {opened:'Sales',period:p.lab,catchment:i>=0?D.cat[i].a:'All catchments'}}
@@ -1664,7 +1697,7 @@ function aSales(q){const L=D.months.length-1;let a=aMon(q.from),b=aMon(q.to);if(
 function aSalesVis(o,by){if(o.rows.length>=2){const rs=o.rows.slice(0,12),chc=n=>by=='channel'?['--mt','--gt','--qc'][CH.indexOf(n)]||'--acc':'--acc';
   aVQ.push(aBars(rs.map(r=>({lab:r.name,v:r.value_lakh,p:r.last_year_lakh,c:chc(r.name),t:`${fmt(r.value_lakh)}${r.growth_pct!=null?' '+aG(1+r.growth_pct/100,1):''}`})),`Light bar: ${esc(o.compared_with)}. Solid bar: ${esc(o.period)}.${o.rows.length>12?` Top 12 of ${o.rows.length}.`:''}`))}return o}
 const ATOOLS=[{type:'function',function:{name:'sales',description:'Our sales (₹ lakh) for a period, with the same period a year earlier and growth. Data runs from 2019-04 to 2023-03.',parameters:{type:'object',properties:{from:{type:'string',description:'First month, YYYY-MM'},to:{type:'string',description:'Last month, YYYY-MM'},by:{type:'string',enum:['none','channel','account','catchment','brand','month','quarter']},channel:{type:'string',enum:['MT','GT','Quick commerce']},account:{type:'string'},catchment:{type:'string',description:'Area name, e.g. Vijayanagar'},brand:{type:'string'}},required:['from','to']}}},
- {type:'function',function:{name:'check_area',description:'Check one catchment for cannibalization between two quarters: stores and sales of GT, modern trade and quick commerce inside a circle around its DMart, GT growth against the regression model, and field references. radius_km other than the catchment ring is a what-if. Also opens the Cannibalization tab with the circle drawn and run.',parameters:{type:'object',properties:{catchment:{type:'string',description:'Area name, e.g. Banashankari'},radius_km:{type:'number',description:'1 to 15; leave out for the catchment ring'},before:{type:'string',description:'Quarter like Q1 FY22; leave both out for the year around the newest DMart there'},after:{type:'string',description:'Later quarter like Q1 FY23'}},required:['catchment']}}},
+ {type:'function',function:{name:'check_area',description:'Check one catchment for cannibalization between two quarters: stores and sales of GT, modern trade and quick commerce inside a circle around its DMart, GT growth against the XGBoost model, and field references. radius_km other than the catchment ring is a what-if. Also opens the Cannibalization tab with the circle drawn and run.',parameters:{type:'object',properties:{catchment:{type:'string',description:'Area name, e.g. Banashankari'},radius_km:{type:'number',description:'1 to 15; leave out for the catchment ring'},before:{type:'string',description:'Quarter like Q1 FY22; leave both out for the year around the newest DMart there'},after:{type:'string',description:'Later quarter like Q1 FY23'}},required:['catchment']}}},
  {type:'function',function:{name:'open_view',description:'Open a tab beside the answer so the user sees it: Story, Sales (at a period, optionally one catchment, optionally opening one channel), Maps (at one catchment), Maps premiumness (one brand against how premium each area is, by land rate; pass brand and period) or Field Intel.',parameters:{type:'object',properties:{tab:{type:'string',enum:['Story','Sales','Maps','Maps premiumness','Cannibalization','Field Intel']},period:{type:'string',description:'FY23 or Q4 FY23'},catchment:{type:'string'},channel:{type:'string',enum:['MT','GT','Quick commerce']},brand:{type:'string'}},required:['tab']}}}];
 const aSys=()=>`You answer questions about Kshetra, a sales dashboard for Aranya Consumer Products in Bengaluru, Hosur and Tumakuru.
 Data: monthly sales of our brands from Apr 2019 to Mar 2023, in ₹ lakh. FY runs Apr to Mar (FY23 = Apr 2022 to Mar 2023). Channels: MT (modern trade: ${MTA.map(i=>D.acc[i]).join(', ')}), GT (outlets our salesmen serve: GT outlets, bakeries, chemists, wholesale), Quick commerce (${ECA.map(i=>D.acc[i]).join(', ')}). Brands: ${D.brands.join(', ')}.
@@ -1679,7 +1712,7 @@ How to answer:
 - Use Indian trade words: secondary sales for GT, offtake for MT, GT outlets, quick commerce, catchment. Show money as ₹ lakh or ₹ crore.
 - If the data cannot answer it, say so in one line.
 - When the question is about a place, a channel or a period, call open_view (or check_area) so the user sees the view beside your answer.
-- For a different radius, call check_area with radius_km and label the answer "What-if, regression-based catchment simulation".
+- For a different radius, call check_area with radius_km and label the answer "What-if, XGBoost catchment model".
 - Field references: quote only check_area's field_references. Never name a salesman.
 - Last line: "Source: <tab> · <period> vs <period a year earlier>", where tab is Story, Sales, Maps & Catchments or Cannibalization.`;
 let aKeyV='',aBusy=false,aVQ=[];const AMODEL='gpt-4o-mini';
@@ -1691,7 +1724,7 @@ async function aLLM(q){aVQ=[];const msgs=[{role:'system',content:aSys()},{role:'
   return 'I could not finish that answer. Try asking it more simply.'}
 const AV_U='<span class="av u" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>',AV_K='<span class="av k" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>';
 const aAdd=(q,html)=>{const d=document.createElement('div');d.className='qa';d.innerHTML=`<div class="qrow"><div class="q">${esc(q)}</div>${AV_U}</div><div class="arow">${AV_K}<div class="ans">${html}</div></div>`;$('aLog').appendChild(d);aSize();return d};
-async function aLocal(i){const s=ASK[i],d=aAdd(s.q,'<p class="wait">Working it out…</p>');aEnd();try{d.querySelector('.ans').innerHTML=await s.a()}catch(e){console.warn('ask '+(e&&e.stack));d.querySelector('.ans').innerHTML='<p>That answer could not load. Refresh the page and try again.</p>'}aEnd()}
+async function aLocal(i){const s=ASK[i],d=aAdd(s.q,aWait());aEnd();try{const h=await s.a();await new Promise(r=>setTimeout(r,RM?0:900));d.querySelector('.ans').innerHTML=h}catch(e){console.warn('ask '+(e&&e.stack));d.querySelector('.ans').innerHTML='<p>That answer could not load. Refresh the page and try again.</p>'}aEnd()}
 const aEnd=()=>{const b=$('aBody');b.scrollTop=b.scrollHeight};
 let aInit=false;
 function renderAsk(){if(aInit)return;aInit=true;$('aSug').innerHTML=ASK.map((s,i)=>`<button data-i="${i}"><small>${esc(s.g)}</small>${esc(s.q)}</button>`).join('')}
@@ -1713,7 +1746,7 @@ $('aKey').addEventListener('input',e=>{aKeyV=e.target.value.trim();$('aKeyMsg').
 $('aForm').addEventListener('submit',async e=>{e.preventDefault();const q=$('aQ').value.trim();if(!q||aBusy)return;
   const k=ASK.findIndex(s=>s.q.toLowerCase().replace(/\W/g,'')==q.toLowerCase().replace(/\W/g,''));if(k>=0){$('aQ').value='';aLocal(k);return}
   if(!aKeyV){$('aMsg').textContent='Add your OpenAI key on the right (below on a phone) to ask your own question, or tap one of the ready questions.';$('aKey').focus();return}
-  aBusy=true;$('aGo').disabled=true;$('aMsg').textContent='';$('aQ').value='';const d=aAdd(q,'<p class="wait">Working it out…</p>');aEnd();
+  aBusy=true;$('aGo').disabled=true;$('aMsg').textContent='';$('aQ').value='';const d=aAdd(q,aWait());aEnd();
   try{const t=await aLLM(q);let h=aMd(t);const v=aVQ.slice(-2).join('');if(h&&v){const j=h.indexOf('</p>');h=j>=0?h.slice(0,j+4)+v+h.slice(j+4):v+h}d.querySelector('.ans').innerHTML=h||'<p>No answer came back. Try again.</p>';aEnd()}
   catch(x){d.querySelector('.ans').innerHTML=`<p>${esc(x instanceof TypeError?'Could not reach OpenAI. Check the connection; in a preview window outside sites may be blocked, so try the hosted page.':x.message)}</p>`}
   finally{aBusy=false;$('aGo').disabled=false}});
@@ -1787,7 +1820,7 @@ function pvShow(){if(!LP){LP=L.map('pmap',{center:[12.97,77.6],zoom:9,zoomContro
   else{LP.invalidateSize();pvDraw()}}
 $('pvGo').onclick=()=>{pvRun();const o=$('pvOut');if(o.scrollIntoView)o.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'})};
 $('pvP').addEventListener('click',e=>{const b=e.target.closest('.fchip');if(b){e.stopPropagation();fp.hidden||fpK!=b.dataset.f||fpX!=b.dataset.x?fpOpen(b):fpClose()}});
-const pvFocus=()=>{setTimeout(()=>{const p=$('pvP');if(p&&p.scrollIntoView)p.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})},350)};
+const pvFocus=()=>{mvSet('pv');setTimeout(()=>{const p=$('pvP');if(p&&p.scrollIntoView)p.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})},350)};
 const SOON={'Map & catchments':'Every catchment area on one map, with its modern trade stores, GT outlets and quick commerce stores. Slide through time from 2019 and draw your own catchment.','Cannibalisation':'Pick a catchment, or draw a circle, and see what we sold inside before and after a new DMart or quick commerce store arrived.','Field intel':'Salesman voice notes in Kannada, transcribed live, tagged to store and date, and lined up against the sales dip.','Ask':'Ask in plain English, for example “Why did Vijayanagar slow in FY23?”, and get the answer with the numbers behind it.'};
 const go=t=>{if(t=='Ask'){if(D)aOpen(true);return}closeSheet();TAB=t;$('load').hidden=!!D;document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.t==t?'page':'false'));
   $('overview').hidden=true;$('story').hidden=t!='Overview';$('sales').hidden=true;$('map').hidden=true;$('can').hidden=true;$('fi').hidden=true;$('fiSoon').hidden=true;fStop();stopPlay();const live=t=='Overview'||t=='Sales'||t=='Map & catchments'||t=='Cannibalisation';['pPer','pCh'].forEach(id=>$(id).hidden=t=='Cannibalisation');$('fStore').parentElement.hidden=t=='Cannibalisation';$('fNote').hidden=t!='Cannibalisation';$('soon').hidden=live||t=='Field intel'||t=='Ask';$('filters').hidden=t!='Sales';
@@ -1825,5 +1858,272 @@ popRows($('story'),()=>[`<div class="h">What a catchment is</div><div class="p" 
 // a link that opens a tab at the item it names: an opening, a field note or a catchment
 const follow=a=>{const d=a.dataset;if(d.fn!=null&&d.fn!==''){fCalc();fSel=+d.fn}if(d.c!=null&&d.c!==''&&d.go!='Cannibalisation')$('fStore').value=String(d.c);go(d.go)};
 ['ins','nx'].forEach(id=>$(id).addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();follow(a)}}));
+// ===== FMCG touches: line icons and short click effects (about a second, only after a click, off for reduced motion) =====
+const sv=(b,v='0 0 24 24')=>`<svg viewBox="${v}" aria-hidden="true">${b}</svg>`;
+const IC={
+  kirana:sv('<path d="M3.5 9.5 5 4h14l1.5 5.5"/><path d="M3.5 9.5h17v1a2.8 2.8 0 0 1-5.7.3 2.8 2.8 0 0 1-5.6 0 2.8 2.8 0 0 1-5.7-.3z"/><path d="M5 12.5V20h14v-7.5"/><path d="M10 20v-4.5h4V20"/>'),
+  trolley:sv('<path d="M2.5 4H5l2.3 10.2a1 1 0 0 0 1 .8h9a1 1 0 0 0 1-.8L20 7.5H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>'),
+  scooter:sv('<circle cx="6" cy="17.5" r="2.3"/><circle cx="18" cy="17.5" r="2.3"/><path d="M8.3 17.5h6.9l2.2-6.5H14"/><path d="M15.5 5.5h2l1.8 6"/><rect x="3" y="9" width="6.5" height="5" rx="1"/>'),
+  cart:sv('<path d="M4 8.5h16l-1.6 10.2a1.6 1.6 0 0 1-1.6 1.3H7.2a1.6 1.6 0 0 1-1.6-1.3z"/><path d="M8.5 8.5 12 4l3.5 4.5"/><path d="M9 12.5v4M12 12.5v4M15 12.5v4"/>'),
+  soap:sv('<rect x="3.5" y="9" width="17" height="10" rx="4.5"/><circle cx="9" cy="5.5" r="1.3"/><circle cx="13.5" cy="4" r="1"/><circle cx="16.5" cy="6.3" r=".8"/>'),
+  bottle:sv('<path d="M10 2.5h4v3l2.2 3.2V20a1.8 1.8 0 0 1-1.8 1.8H9.6A1.8 1.8 0 0 1 7.8 20V8.7L10 5.5z"/><path d="M7.8 12h8.4"/>'),
+  tube:sv('<path d="M3 9.5h12.5l4 2.5-4 2.5H3z"/><path d="M19.5 12H22"/><path d="M6.5 9.5v5"/>'),
+  drop:sv('<path d="M12 3.5c3 4 5.5 6.8 5.5 10a5.5 5.5 0 0 1-11 0c0-3.2 2.5-6 5.5-10z"/>'),
+  quote:sv('<path d="M4 6.5h16v9.5H11l-4.5 3.5V16H4z"/><path d="M8 10.5h8M8 13h5"/>'),
+  choc:sv('<rect x="2.5" y="6" width="13" height="12" rx="1.5"/><path d="M2.5 12h13M9 6v12"/><ellipse class="alm" cx="18.5" cy="12" rx="3.3" ry="2"/>'),
+  truck:sv('<path d="M1.5 6h12v9.5h-12z"/><path d="M13.5 9h4.2l3 3.3v3.2h-7.2"/><circle cx="5.5" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/>'),
+  tag:sv('<path d="M3 12.6V4.2A1.2 1.2 0 0 1 4.2 3h8.4l8.6 8.6a1.2 1.2 0 0 1 0 1.7l-7.9 7.9a1.2 1.2 0 0 1-1.7 0z"/><circle cx="8" cy="8" r="1.6"/>')};
+const CICON=[IC.trolley,IC.kirana,IC.scooter];
+let fxN=0;
+const FX={
+  // a bottle that fills: shampoo for Check for cannibalization, dishwash liquid for the Ask loader
+  bottle(kind,loop){const id='fxc'+(++fxN),body=kind=='dish'?'M17 4h6v4l-2 2h0l4 4v26a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V18l6-6V8z':'M15 3h10v6l3 3v6c2 2 3 4 3 7v14a4 4 0 0 1-4 4H13a4 4 0 0 1-4-4V25c0-3 1-5 3-7v-6l3-3z';
+    return `<svg viewBox="0 0 40 48" class="fxbot${loop?' loop':''}" aria-hidden="true"><defs><clipPath id="${id}"><path d="${body}"/></clipPath></defs><g clip-path="url(#${id})"><rect class="liq" x="0" y="0" width="40" height="48"/></g><path class="ol" d="${body}"/></svg>`},
+  float(anchor,html,cls,ms=950){return new Promise(res=>{if(RM||!anchor||!anchor.getBoundingClientRect){res();return}const r=anchor.getBoundingClientRect(),d=document.createElement('div');d.className='fxf '+cls;d.setAttribute('aria-hidden','true');d.innerHTML=html;
+    d.style.left=(r.left+r.width/2)+'px';d.style.top=r.top+'px';document.body.appendChild(d);setTimeout(()=>{d.remove();res()},ms)})},
+  fill(anchor,kind){return FX.float(anchor,FX.bottle(kind=='shampoo'?'sham':'dish'),'fill',980)},
+  drop(anchor){return FX.float(anchor,`<i class="oil">${IC.drop}</i><i class="rip"></i>`,'oildrop',820)},
+  core(el){if(RM||!el)return;const a=el.querySelector('.alm');if(a){a.classList.remove('go');void a.offsetWidth;a.classList.add('go')}},
+  shine(el){if(RM||!el)return;el.classList.remove('shine');void el.offsetWidth;el.classList.add('shine')},
+  // the tab bar: a trolley rolls under it from the old tab to the new one
+  trolley(from,to){if(RM||!from||!to||from===to)return;const n=$('nav'),nr=n.getBoundingClientRect(),a=from.getBoundingClientRect(),b=to.getBoundingClientRect(),d=document.createElement('i');
+    d.className='fxtrol';d.setAttribute('aria-hidden','true');d.innerHTML=IC.trolley;n.appendChild(d);const x0=a.left-nr.left+n.scrollLeft+a.width/2-9,x1=b.left-nr.left+n.scrollLeft+b.width/2-9;
+    d.animate([{transform:`translateX(${x0}px) scaleX(${x1<x0?-1:1})`,opacity:0},{opacity:1,offset:.15},{opacity:1,offset:.8},{transform:`translateX(${x1}px) scaleX(${x1<x0?-1:1})`,opacity:0}],{duration:900,easing:'cubic-bezier(.4,0,.2,1)'}).onfinish=()=>d.remove()},
+  // KPI tiles: a barcode-scan beam, then the numbers count up
+  scan(box){if(RM||!box)return;box.classList.remove('scan');void box.offsetWidth;box.classList.add('scan');
+    box.querySelectorAll('.v').forEach(el=>{const t=el.textContent,m=t.match(/^(₹)([\d.,]+)(.*)$/);if(!m)return;const to=parseFloat(m[2].replace(/,/g,'')),dp=(m[2].split('.')[1]||'').length;el.textContent=m[1]+(0).toFixed(dp)+m[3];
+      setTimeout(()=>{const t0=performance.now(),st=n=>{const p=Math.min(1,(n-t0)/600),e=1-Math.pow(1-p,3);el.textContent=p<1?m[1]+(to*e).toFixed(dp)+m[3]:t;if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)},380)})},
+  // Analyze: a price tag flips over to the verdict
+  tag(anchor){return FX.float(anchor,`<span class="tg"><b class="f">${IC.tag}₹</b><b class="k">${IC.tag}Verdict</b></span>`,'tagflip',900)}
+};
+// clicks: effects that follow a render only run when a person just clicked
+let fxClick=0;document.addEventListener('pointerdown',()=>{fxClick=Date.now()},true);
+const fxRecent=()=>Date.now()-fxClick<1200;
+
+// expected GT growth, no new stores: a ridge regression across all catchments for the two quarters,
+// on new modern trade and quick commerce stores in the ring, the ring's own GT trend, households and land-rate rank.
+// The two quarters are a year apart, so seasonality sits in the common baseline. Expected = the model with no new stores.
+const CMC={};
+const linSolve=(A,b)=>{const n=b.length,M=A.map((r,i)=>[...r,b[i]]);for(let c=0;c<n;c++){let p=c;for(let r=c+1;r<n;r++)if(Math.abs(M[r][c])>Math.abs(M[p][c]))p=r;[M[c],M[p]]=[M[p],M[c]];const d=M[c][c]||1e-9;for(let r=0;r<n;r++){if(r==c)continue;const f=M[r][c]/d;for(let k=c;k<=n;k++)M[r][k]-=f*M[c][k]}}return M.map((r,i)=>r[n]/(r[i]||1e-9))};
+function cModelFit(Q1,Q2){
+  const key=Q1+'_'+Q2;if(CMC[key])return CMC[key];
+  const t1=Q1*3+2,t2=Q2*3+2,Rk=lRanks(lAll()).r,NC=D.cat.length;
+  const X=D.cat.map((k,j)=>{const gk=MP.K.filter(x=>x.c==j),s=q=>q<0?0:gk.reduce((t,x)=>t+x.q[q],0),v1=s(Q1),v2=s(Q2),inR=p=>km(k,p)<=k.r;
+    const nw=D.cat.filter(q=>inR(q)&&q.open>t1&&q.open<=t2).length+MP.mt.filter(x=>x[4]>t1&&x[4]<=t2&&inR({lat:x[5],lng:x[6]})).length+MP.ds.filter(x=>x[2]>t1&&x[2]<=t2&&inR({lat:x[3],lng:x[4]})).length;
+    const p0=s(Q1-4),tr=p0>0?v1/p0-1:0;
+    return {j,y:v1>0?v2/v1-1:null,x:[nw,tr,Math.log(LI.hh[j]||1),(Rk[j]||NC)/NC]}});
+  const rows=X.filter(r=>r.y!=null),n=rows.length,P=4,mu=[],sd=[];
+  for(let c=0;c<P;c++){mu[c]=rows.reduce((t,r)=>t+r.x[c],0)/n;sd[c]=Math.sqrt(rows.reduce((t,r)=>t+(r.x[c]-mu[c])**2,0)/n)||1}
+  const Z=rows.map(r=>r.x.map((v,c)=>(v-mu[c])/sd[c])),my=rows.reduce((t,r)=>t+r.y,0)/n;
+  const A=[...Array(P)].map((_,a)=>[...Array(P)].map((_,b)=>Z.reduce((t,z)=>t+z[a]*z[b],0)+(a==b?n*.15:0))),bb=[...Array(P)].map((_,a)=>Z.reduce((t,z,i)=>t+z[a]*(rows[i].y-my),0));
+  const beta=linSolve(A,bb);
+  return CMC[key]={X,mu,sd,my,beta,n};
+}
+// expected growth for catchment i with no new stores (a), the model's effect of one new store (b), and how many catchments trained it (n)
+function cModel(Q1,Q2,i){const F=cModelFit(Q1,Q2),j=i==null?cNear():i,x=F.X[j].x.slice();x[0]=0;
+  const pr=v=>F.my+v.reduce((t,u,c)=>t+F.beta[c]*(u-F.mu[c])/F.sd[c],0);
+  return {a:pr(x),b:F.beta[0]/F.sd[0],n:F.n}}
+// the XGBoost model's answer, built offline (build/09_expected_model.py): [low, middle, high, with the new stores] per catchment
+let EXP=null;
+const expOf=(Q1,Q2,i)=>{const p=EXP&&EXP.pairs[Q1+'_'+Q2];return p&&p[i]?p[i]:null};
+{const lin=cModel;cModel=function(Q1,Q2,i){const j=i==null?cNear():i,e=expOf(Q1,Q2,j);if(!e){const m=lin(Q1,Q2,i);return {...m,lo:m.a-.01,hi:m.a+.01,ml:false}}
+  const t1=Q1*3+2,t2=Q2*3+2,k=D.cat[j],inR=p=>km(k,p)<=k.r,N=D.cat.filter(q=>inR(q)&&q.open>t1&&q.open<=t2).length+MP.mt.filter(x=>x[4]>t1&&x[4]<=t2&&inR({lat:x[5],lng:x[6]})).length+MP.ds.filter(x=>x[2]>t1&&x[2]<=t2&&inR({lat:x[3],lng:x[4]})).length;
+  return {a:e[1],lo:e[0],hi:e[2],b:N?(e[3]-e[1])/N:0,n:EXP.n_catchments,ml:true}}}
+const pr0=v=>Math.round(v*100);
+const sgn=x=>x<0?'−'+Math.abs(x)+'%':x+'%';
+const rngTxt=M=>{const a=pr0(M.lo),b=pr0(M.hi);return a==b?`about ${sgn(a)}`:a>=0?`${a} to ${b}%`:`${sgn(a)} to ${b>0?'+':''}${sgn(b)}`};
+
+const fz=v=>v<.005?'None':fmt(v);
+// ===== Cannibalization, one tab: each click opens the next level below, on the same screen =====
+let cCat=null,cLv=0,cRadI=0,cUnits=false,UN=null;
+const cNear=()=>{if(cCat!=null)return cCat;if(!cArea)return 0;let b=0,d=1e9;D.cat.forEach((k,i)=>{const x=km(cArea,k);if(x<d){d=x;b=i}});return b};
+const qMon=Q=>{const y=2018+Math.floor(Q/4),p=Q%4;return ['Apr–Jun '+y,'Jul–Sep '+y,'Oct–Dec '+y,'Jan–Mar '+(y+1)][p]};
+const qFull=Q=>`${qLab(Q)} (${qMon(Q)})`;
+const loadUnits=()=>UN?Promise.resolve():fetch('data/units.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(u=>{UN=u});
+const cStops=()=>{const b=cR,t=cCat!=null?D.cat[cCat].t:(cR>=8?'Outskirts':cR>=5?'Peri-urban':'Urban');
+  const s=t=='Urban'?[3,5,7,10]:t=='Peri-urban'?[5,7,10,15,20]:[10,20,30,40];return [...new Set([b,...s.filter(x=>x>b)])].sort((x,y)=>x-y)};
+// what sat inside a circle of radius r around the area at the end of quarter Q (same counts as cAt)
+const cAtR=(Q,r)=>{const k=cR;cR=r;try{return cAt(Q)}finally{cR=k}};
+function cInitUI(){
+  const sel=$('cCatSel');
+  sel.innerHTML=`<option value="">Choose a catchment</option>`+D.cat.map((k,i)=>[k,i]).sort((a,b)=>+a[0].n.replace(/\D/g,'')-+b[0].n.replace(/\D/g,'')).map(([k,i])=>`<option value="${i}">${esc(k.n)} · ${esc(k.a)} (${k.r} km)</option>`).join('')+`<option value="own" hidden>Your own area</option>`;
+  $('cLv').innerHTML=cHint();
+  sel.onchange=()=>{const v=sel.value;if(v===''){cClear();return}if(v=='own')return;cPick(+v)};
+}
+const cLayersClear=()=>{if(LCA){LCA.clearLayers();LCA._c=LCA._t=LCA._m=LCA._e=null}};
+function cPick(i,keepP){const k=D.cat[i];cCat=i;cArea={lat:k.lat,lng:k.lng};cR=k.r;cDrawing=false;if(!keepP)cP=cDefault();cResetLv();cLayersClear();cFit();renderCan()}
+function cResetLv(){cRunId++;cLv=0;cDone=false;cRadI=0;$('cLv').innerHTML=cHint();if(LCA&&LCA._t){LCA.removeLayer(LCA._t);LCA._t=null}}
+const cHint=()=>cArea?`<div class="lvhint"><b>${esc(cName())}</b>, ${cR} km ring. Pick the quarter and the year to compare it with, then press <b>Check for cannibalization</b>.</div>`
+  :`<div class="lvhint"><ol><li>Pick a catchment: tap a ring on the map or choose it in the list.</li><li>Pick a quarter and the same quarter in an earlier year.</li><li>Press <b>Check for cannibalization</b>, then dig deeper one level at a time.</li></ol></div>`;
+const cName=()=>cCat!=null?`${D.cat[cCat].n} · ${D.cat[cCat].a}`:'Your own area';
+function cClear(){cRunId++;cArea=null;cCat=null;cDrawing=false;cP=null;cDone=false;cR=3;cLayersClear();$('lcap').hidden=true;$('cCatSel').value='';cResetLv();if(LC){LC.closePopup();cFitAll()}renderCan()}
+function renderCan(){
+  if(!MP||!LC)return;
+  const C={acc:col('--acc'),gt:col('--gt'),dn:col('--down'),qc:col('--qc'),bg:col('--bg'),mute:col('--mute')};
+  LCG.clearLayers();
+  $('cDraw').setAttribute('aria-pressed',String(cDrawing));$('cDraw').textContent=cDrawing?'Now tap the map':'Draw your own area';
+  $('lcap').hidden=!cDrawing;
+  const sel=$('cCatSel');sel.value=cCat!=null?String(cCat):cArea?'own':'';sel.querySelector('option[value=own]').hidden=!(cArea&&cCat==null);
+  // quarter, and the same quarter in an earlier year
+  const okP=cArea&&cP;$('cP2').disabled=$('cP1').disabled=$('cRun').disabled=!okP;
+  if(okP){const [Q1,Q2]=cP,o2=[];for(let q=cQ1;q>=cQ0+4;q--)o2.push(`<option value="${q}"${q==Q2?' selected':''}>${qFull(q)}</option>`);$('cP2').innerHTML=o2.join('');
+    const o1=[];for(let q=Q2-4;q>=cQ0;q-=4)o1.push(`<option value="${q}"${q==Q1?' selected':''}>${qLab(q)}, ${(Q2-q)/4} year${Q2-q>4?'s':''} earlier</option>`);$('cP1').innerHTML=o1.join('')}
+  else{$('cP2').innerHTML='<option>Quarter</option>';$('cP1').innerHTML='<option>Same quarter, earlier year</option>'}
+  if(!cArea){
+    if(LCA._c)cLayersClear();
+    D.cat.forEach((k,i)=>{L.circle([k.lat,k.lng],{radius:k.r*1000,color:C.acc,weight:1.2,opacity:.55,fillColor:C.acc,fillOpacity:.05}).addTo(LCG).on('click',e=>{if(cDrawing)return;L.DomEvent.stopPropagation(e);cPick(i)}).bindTooltip(`<b>${esc(k.n)} · ${esc(k.a)}</b><br>${k.r} km ring around the anchor store · tap to pick`);
+      L.circleMarker([k.lat,k.lng],{radius:5,color:C.bg,weight:1.5,fillColor:C.acc,fillOpacity:1}).addTo(LCG).on('click',e=>{if(cDrawing)return;L.DomEvent.stopPropagation(e);cPick(i)}).bindTooltip(`<b>${esc(k.n)} · ${esc(k.a)}</b><br>Anchor store since ${mLab2(k.open)} · ${k.r} km ring`)});
+    $('cLeg').innerHTML=`<span><i class="dot" style="background:var(--acc)"></i>Catchment ring and its anchor store: tap one to pick it</span>`;
+    saveState();return}
+  if(!cP)cP=cDefault();
+  const [Q1,Q2]=cP,vr=Math.max(cR,cLv>=3?cStops()[cRadI]:cR),inV=p=>km(cArea,p)<=vr+1e-9;
+  if(!LCA._c){LCA._c=L.circle([cArea.lat,cArea.lng],{radius:cR*1000,color:C.acc,weight:2.5,fillColor:C.acc,fillOpacity:.08,dashArray:'6 5',interactive:false}).addTo(LCA);
+    if(cCat==null){const ic=c=>L.divIcon({className:'',html:`<div class="hdl${c}"></div>`,iconSize:[26,26],iconAnchor:[13,13]});
+      LCA._m=L.marker([cArea.lat,cArea.lng],{draggable:true,icon:ic(' c'),title:'Drag to move the area',autoPan:true}).addTo(LCA).on('drag',e=>{const p=e.target.getLatLng();cArea={lat:p.lat,lng:p.lng};cStale();cLater()});
+      LCA._e=L.marker(edgeOf(),{draggable:true,icon:ic(''),title:'Drag to resize the area',autoPan:true}).addTo(LCA).on('drag',e=>{cR=Math.max(1,Math.min(15,Math.round(km(cArea,e.target.getLatLng())*2)/2));cStale();cLater()}).on('dragend',()=>LCA._e.setLatLng(edgeOf()))}}
+  LCA._c.setLatLng([cArea.lat,cArea.lng]).setRadius(cR*1000);
+  if(LCA._m){if(!LCA._m.dragging._draggable||!LCA._m.dragging._draggable._moving)LCA._m.setLatLng([cArea.lat,cArea.lng]);
+    if(!LCA._e.dragging._draggable||!LCA._e.dragging._draggable._moving)LCA._e.setLatLng(edgeOf());LCA._e.unbindTooltip().bindTooltip(`${cR} km`,{permanent:true,direction:'right',offset:[14,0]})}
+  const T2=Q2*3+2,T1=Q1*3+2;
+  MP.K.filter(inV).forEach(k=>L.circleMarker([k.lat,k.lng],{radius:2.6,stroke:false,fillColor:k.q[Q2]<k.q[Q1]*.95?C.dn:C.gt,fillOpacity:.85}).addTo(LCG).bindTooltip(`<b>${esc(k.nm)}</b><br>GT outlet · ${fk(k.q[Q1])} a month in ${qLab(Q1)} → ${fk(k.q[Q2])} in ${qLab(Q2)}`));
+  MP.mt.filter(x=>x[4]<=T2&&inV({lat:x[5],lng:x[6]})).forEach(x=>L.circleMarker([x[5],x[6]],{radius:5,color:C.acc,weight:2.5,fillColor:C.bg,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>${esc(x[2])}</b><br>Modern trade${x[4]>T1?` · new since ${qLab(Q1)}`:''}`));
+  MP.ds.filter(x=>x[2]<=T2&&inV({lat:x[3],lng:x[4]})).forEach(x=>L.circleMarker([x[3],x[4]],{radius:5,color:C.bg,weight:1.5,fillColor:C.qc,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>${esc(D.acc[x[0]])} quick commerce store</b><br>Since ${mLab2(x[2])}${x[2]>T1?` · new since ${qLab(Q1)}`:''}`));
+  D.cat.forEach(k=>{if(!inV(k)||k.open>T2)return;L.circleMarker([k.lat,k.lng],{radius:7,color:C.bg,weight:2,fillColor:C.acc,fillOpacity:1}).addTo(LCG).bindTooltip(`<b>Anchor store, ${esc(k.a)}</b><br>Since ${mLab2(k.open)}${k.open>T1?` · new since ${qLab(Q1)}`:''}`)});
+  $('cLeg').innerHTML=`<span><i class="ic">${IC.trolley}</i>Modern trade</span><span><i class="ic qc">${IC.scooter}</i>Quick commerce</span><span><i class="ic gt">${IC.kirana}</i>GT outlet we serve</span><span><i class="dot" style="background:var(--down)"></i>GT outlet down 5%+</span><span>Stores as of ${qLab(Q2)}</span>`;
+  saveState();
+}
+const cStale=()=>{if(cLv){cResetLv()}};
+// level 1: one line on the whole catchment
+function cL1(){const [Q1,Q2]=cP,A=cAt(Q1),B=cAt(Q2),tA=A.g.v+A.m.v+A.q.v,tB=B.g.v+B.m.v+B.q.v,g=tA>0?tB/tA-1:NaN;
+  return `<section class="lv" id="lv1"><p class="lvk"><span>1</span>The whole catchment</p>
+    <p class="core"><span class="alm" aria-hidden="true">${IC.choc}</span><span><b>${esc(cName())}, ${cR} km: our sales ${isFinite(g)?(g>=0?'grew ':'fell ')+pct(Math.abs(g)).replace(/^[+−]/,''):'are new'}</b> in ${qLab(Q2)}, <span class="v" data-pi="t2">${fmt(tB)}</span> against <span class="v" data-pi="t1">${fmt(tA)}</span> in ${qLab(Q1)}.</p>
+    <p class="note">Every channel inside the ring, all brands, 3 months each. Hover a figure for its detail.</p>
+    <button class="dig" data-lv="2" type="button">${IC.drop}See the channel split</button></section>`}
+// expected GT path: the start quarter grown to the model's expected value, shaped by the seasonality of GT across all catchments
+function cCurve(Q1,Q2,a1,exp){const tot=q=>MP.K.reduce((t,k)=>t+k.q[q],0),T1=tot(Q1),T2=tot(Q2),out=[];
+  for(let q=Q1;q<=Q2;q++){const f=(q-Q1)/(Q2-Q1),s=tot(q)/(T1*Math.pow(T2/T1,f));out.push({q,v:a1*Math.pow(1+exp,f)*s})}return out}
+const smooth=pts=>pts.map((p,i)=>{if(!i)return `M${p[0].toFixed(1)},${p[1].toFixed(1)}`;const a=pts[i-2]||pts[i-1],b=pts[i-1],c=p,d=pts[i+1]||p,t=6;
+  return `C${(b[0]+(c[0]-a[0])/t).toFixed(1)},${(b[1]+(c[1]-a[1])/t).toFixed(1)} ${(c[0]-(d[0]-b[0])/t).toFixed(1)},${(c[1]-(d[1]-b[1])/t).toFixed(1)} ${c[0].toFixed(1)},${c[1].toFixed(1)}`}).join('');
+function cChart(Q1,Q2,M){const exp=M.a,act=[];for(let q=Q1;q<=Q2;q++)act.push({q,v:cAt(q).g.v});const ex=cCurve(Q1,Q2,act[0].v,exp),eL=cCurve(Q1,Q2,act[0].v,M.lo),eH=cCurve(Q1,Q2,act[0].v,M.hi);
+  const W=520,H=190,pl=8,pr=118,pt=14,pb=26,all=[...act,...ex,...eL,...eH].map(x=>x.v),lo=Math.min(...all)*.94,hi=Math.max(...all)*1.04,X=i=>pl+i*(W-pl-pr)/(act.length-1),Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);
+  const pa=act.map((x,i)=>[X(i),Y(x.v)]),pe=ex.map((x,i)=>[X(i),Y(x.v)]),last=act.length-1;
+  cChart.D={act,ex,eL,eH};const bl=eL.map((x,i)=>[X(i),Y(x.v)]),bh=eH.map((x,i)=>[X(i),Y(x.v)]);
+  return `<svg class="ecurve" viewBox="0 0 ${W} ${H}" role="img" aria-label="GT sales by quarter against the expected curve">
+    <path d="${smooth(bh)}L${[...bl].reverse().map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join('L')}Z" class="band"/><path d="${smooth(pe)}" class="ex"/><path d="${pa.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+','+p[1].toFixed(1)).join('')}" class="ac"/>
+    ${pa.map((p,i)=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" class="acd" data-pi="q${i}"/>`).join('')}
+    ${act.map((x,i)=>i==0||i==last||act.length<=5?`<text x="${X(i).toFixed(1)}" y="${H-6}" text-anchor="middle" class="ax">${qLab(x.q)}</text>`:'').join('')}
+    <text x="${(X(last)+10).toFixed(1)}" y="${(pe[last][1]+(pe[last][1]<pa[last][1]?-4:12)).toFixed(1)}" class="lb ex">Expected ${fmt(eL[last].v)}–${fmt(eH[last].v).replace('₹','')}</text>
+    <text x="${(X(last)+10).toFixed(1)}" y="${(pa[last][1]+(pe[last][1]<pa[last][1]?12:-4)).toFixed(1)}" class="lb ac">Actual ${fmt(act[last].v)}</text></svg>`}
+// level 2: the channel split, with actual against expected growth
+function cL2(){const [Q1,Q2]=cP,A=cAt(Q1),B=cAt(Q2),M=cModel(Q1,Q2),exp=M.a,g=(b,a)=>a>0?b/a-1:null,gG=g(B.g.v,A.g.v),un=cUnits&&cCat!=null&&UN;
+  const uq=(ch,Q,k='u')=>{let t=0;for(let m=Q*3;m<=Q*3+2;m++)t+=UN[k][cCat][ch][m];return t},UC={g:1,m:0,q:2};
+  const row=(lab,sub,k,ic,icc)=>{const a=A[k],b=B[k];let v1,v2,gr;
+    if(un){v1=uq(UC[k],Q1);v2=uq(UC[k],Q2);gr=g(v2,v1)}else{v1=a.v;v2=b.v;gr=g(v2,v1)}
+    const f=un?(x=>x?Math.round(x).toLocaleString('en-IN'):'None'):(x=>x?fmt(x):'None');
+    const ex=k=='g'?`<td class="ex" data-pi="exg">${rngTxt(M)}</td>`:`<td class="na" data-pi="exn">Not modelled</td>`;
+    return `<tr data-pi="r${k}"><td><span class="chn"><i class="ic ${icc}">${ic}</i>${lab}</span><small>${sub}</small></td><td>${a.n.toLocaleString('en-IN')}</td><td>${b.n.toLocaleString('en-IN')}</td><td>${f(v1)}</td><td>${f(v2)}</td><td class="${gr==null?'':cls(gr)}">${gr==null?(v2>0?'New':'None'):pct(gr)}</td>${un&&k=='g'?'<td class="na" data-pi="exn">Not modelled</td>':ex}</tr>`};
+  const tA=un?[0,1,2].reduce((t,c)=>t+uq(c,Q1),0):A.g.v+A.m.v+A.q.v,tB=un?[0,1,2].reduce((t,c)=>t+uq(c,Q2),0):B.g.v+B.m.v+B.q.v,tg=g(tB,tA),f=un?(x=>Math.round(x).toLocaleString('en-IN')):fmt;
+  const hd=un?['Units, '+qLab(Q1),'Units, '+qLab(Q2)]:['Sales, '+qLab(Q1),'Sales, '+qLab(Q2)];
+  const gp=gG==null?0:Math.round(gG*100),where=gG==null?'':gp<pr0(M.lo)?'below':gp>pr0(M.hi)?'above':'within';
+  const sent=gG==null?`GT had no sales here in ${qLab(Q1)} to grow from.`:`Going by the trend, with no new modern trade or quick commerce store, GT was expected to ${M.hi<0?'change by':'grow'} ${rngTxt(M)}; it ${gG>=0?'grew':'fell'} ${Math.abs(gp)}%, ${where} that range.`;
+  const refs=cRefs(A,B,Q1,Q2,gG??0,exp,g(B.m.v,A.m.v)??0,g(B.q.v,A.q.v)??0);cL2.refs=refs;
+  return `<section class="lv" id="lv2"><div class="lvh"><p class="lvk"><span>2</span>By channel</p>
+      <div class="seg useg" role="group" aria-label="Measure"><button type="button" data-u="0" aria-pressed="${!un}">₹ Sales</button><button type="button" data-u="1" aria-pressed="${!!un}"${cCat==null?' disabled title="Units need a catchment, not a drawn area"':''}>${IC.soap}Units, bar soaps</button></div></div>
+    <div class="tscroll"><table class="tbl ctab"><tr><th>Channel</th><th>Stores, ${qLab(Q1)}</th><th>Stores, ${qLab(Q2)}</th><th>${hd[0]}</th><th>${hd[1]}</th><th>Actual growth</th><th>Expected growth</th></tr>
+      ${row('General trade','outlets we serve','g',IC.kirana,'gt')}${row('Modern trade','anchor store and other chains','m',IC.trolley,'mt')}${row('Quick commerce','app stores in the ring','q',IC.scooter,'qc')}
+      <tr class="t" data-pi="rt"><td><span class="chn"><i class="ic">${IC.cart}</i>All channels</span></td><td>${A.g.n+A.m.n+A.q.n}</td><td>${B.g.n+B.m.n+B.q.n}</td><td>${f(tA)}</td><td>${f(tB)}</td><td class="${tg==null?'':cls(tg)}">${tg==null?'':pct(tg)}</td><td></td></tr></table></div>
+    ${un?`<p class="note">Bar soaps only, soap against soap: GT sells smaller packs than modern trade, so units and rupees tell different stories. Units count every store we sell to in the catchment. Hover a row for kilograms.</p>`:''}
+    <div class="l2g"><div><p class="eins">${esc(sent)}</p>
+      <button class="ffield" type="button" data-pi="ff">${IC.quote}From the field · ${refs.length} note${refs.length>1?'s':''}</button>
+      <p class="note mnote">Expected growth comes from our gradient boosting model (XGBoost), trained on GT store count, SKU count, value and quantity per SKU, sales trend, demography, location intelligence and seasonality. The range is what GT would have done with no new store in the ring.</p></div>
+      <div class="cfig">${cChart(Q1,Q2,M)}<div class="legend"><span><i class="dot" style="background:var(--gt)"></i>GT actual, each quarter</span><span><i class="dsh"></i>Expected range, no new stores</span></div></div></div>
+    <button class="dig" data-lv="3" type="button">${IC.drop}Test a wider radius</button></section>`}
+// level 3: how much of the change is real growth, and how much moved within GT or from nearby catchments
+function cDecomp(r){const [Q1,Q2]=cP,A=cAtR(Q1,r),B=cAtR(Q2,r),A0=cAt(Q1),B0=cAt(Q2),M=cModel(Q1,Q2),exp=M.a;
+  const sh=(a,b)=>Math.max(0,a.g.v*(1+M.lo)-b.g.v),S0=sh(A0,B0),S=Math.max(S0,sh(A,B)),G=Math.max(0,(B.m.v-A.m.v)+(B.q.v-A.q.v));
+  const inC=Math.min(G,S0),nb=Math.min(G-inC,Math.max(0,S-S0)),real=G-inC-nb,tA=A.g.v+A.m.v+A.q.v,tB=B.g.v+B.m.v+B.q.v;
+  const nN=(B.m.n-A.m.n)+(B.q.n-A.q.n);return {r,A,B,G,inC,nb,real,dT:tB-tA,tA,tB,nN,gG:A.g.v>0?B.g.v/A.g.v-1:null,exp}}
+const cWhy=()=>`<section class="lv why" id="lvWhy"><p class="lvk"><span>✓</span>Why Kshetra</p>
+    <div class="wy"><b>1</b><div><h3>Sales numbers tell you who dropped, not why.</h3><p>Two kiranas are both down 10%. One sits next to a new DMart: that is a channel shift no salesman can fix. The other has no new store nearby: that is execution, or a competitor. Same drop, opposite actions.</p></div></div>
+    <div class="wy"><b>2</b><div><h3>Kshetra predicts which outlets get hit when a new DMart opens, before sales fall.</h3></div></div></section>`;
+function cL3(){return `<section class="lv" id="lv3"><p class="lvk"><span>3</span>Real growth or sales transfer</p>
+    <div class="rsl"><input type="range" id="cRad" min="0" max="${cStops().length-1}" step="1" value="${cRadI}" aria-label="Radius to test"><div class="tks">${cStops().map((r,i)=>`<button type="button" data-ri="${i}" aria-pressed="${i==cRadI}">${r} km</button>`).join('')}</div></div>
+    <div id="cDec"></div></section>`}
+function cDecDraw(){const st=cStops(),x=cDecomp(st[cRadI]),all=st.map(cDecomp),[Q1,Q2]=cP,mx=Math.max(...all.map(d=>d.G),.001);
+  const seg=(v,c,l)=>v>0?`<i class="${c}" style="width:${(v/mx*100).toFixed(1)}%" data-pi="s${l}"></i>`:'';
+  const head=x.G<=0?`No new modern trade or quick commerce store gained sales within ${x.r} km, so no sales moved to new stores. Our sales here ${x.dT>=0?'grew':'fell'} ${pct(Math.abs(x.tA?x.dT/x.tA:0)).replace(/^[+−]/,'')}${x.gG!=null?`, with GT ${x.gG>=0?'up':'down'} ${pct(Math.abs(x.gG)).replace(/^[+−]/,'')} against ${pct(x.exp)} expected`:''}.`
+    :x.inC+x.nb<.005?`Within ${x.r} km, modern trade and quick commerce gained ${fmt(x.G)}, and GT held within its expected range: on this reading it is all real new sales, with no sign of sales moving out of GT.`:`Within ${x.r} km, modern trade and quick commerce gained ${fmt(x.G)}: ${fmt(x.real)} is real new sales, ${fmt(x.inC)} moved from our GT in the catchment${x.r>cR?` and ${fz(x.nb)} from GT in nearby areas`:''}.`;
+  $('cDec').innerHTML=`<p class="eins e3">${esc(head)}</p>
+    <div class="dbar" aria-hidden="true">${seg(x.real,'rl','r')}${seg(x.inC,'mc','c')}${seg(x.nb,'mn','n')}</div>
+    <div class="legend"><span><i class="dot rl"></i>Real new sales</span><span><i class="dot mc"></i>Moved from our GT in the catchment</span><span><i class="dot mn"></i>Moved from GT in nearby areas</span></div>
+    <div class="tscroll"><table class="tbl ctab dtab"><tr><th>Radius</th><th>New stores</th><th>MT and QC gain</th><th>Real new sales</th><th>From our GT</th><th>From nearby</th><th>All our sales</th></tr>
+    ${all.map((d,i)=>`<tr class="${i==cRadI?'on':''}" data-ri="${i}" data-pi="dr${i}"><td>${d.r} km</td><td>${d.nN>0?'+'+d.nN:d.nN}</td><td>${fz(d.G)}</td><td>${fz(d.real)}</td><td>${fz(d.inC)}</td><td>${d.r>cR?fz(d.nb):'–'}</td><td class="${cls(d.dT)}">${pct(d.tA?d.dT/d.tA:NaN)}</td></tr>`).join('')}</table></div>
+    <p class="note">${qLab(Q2)} against ${qLab(Q1)}. "From our GT" is how far GT fell short of the low end of its expected range inside the ${cR} km catchment; "from nearby" is the extra shortfall in the wider ring. An estimate: the rest of the modern trade and quick commerce gain counts as real new sales.</p>`;
+  cDecomp.all=all;
+}
+const cGo=async(lv,btn,quiet)=>{const id=cRunId;if(lv==1){cLv=1;$('cLv').innerHTML=cL1();cDone=true;if(!quiet)FX.core($('lv1'))}
+  else if(lv==2){if(cUnits&&cCat!=null)await loadUnits().catch(()=>{cUnits=false});if(id!=cRunId)return;cLv=2;$('lv2')&&$('lv2').remove();$('lv3')&&$('lv3').remove();$('cLv').insertAdjacentHTML('beforeend',cL2());if(!quiet)FX.shine($('lv2').querySelector('.eins'))}
+  else if(lv==3){cLv=3;$('lv3')&&$('lv3').remove();$('lvWhy')&&$('lvWhy').remove();$('cLv').insertAdjacentHTML('beforeend',cL3()+cWhy());cDecDraw();cRing(false);renderCan();setTimeout(()=>{const y=$('lvWhy');y&&y.classList.add('in')},RM?0:500)}
+  const el=$('lv'+lv);if(el){el.classList.add('in');if(!quiet&&el.scrollIntoView)setTimeout(()=>el.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'}),60)}
+  if(btn)btn.remove()};
+// the tested ring on the map: grows like a ring of soap foam
+function cRing(anim){if(!LCA||!cArea)return;const r=cStops()[cRadI]*1000,C=col('--acc');
+  if(!LCA._t)LCA._t=L.circle([cArea.lat,cArea.lng],{radius:cR*1000,color:C,weight:2,opacity:.9,fill:false,dashArray:'2 6',lineCap:'round',interactive:false}).addTo(LCA);
+  const t=LCA._t,r0=t.getRadius();t.setLatLng([cArea.lat,cArea.lng]);
+  if(RM||!anim){t.setRadius(r);t.setStyle({weight:2,dashArray:'2 6'});return}
+  const t0=performance.now();t.setStyle({weight:7,dashArray:'0.5 9',opacity:.55});
+  const st=n=>{const p=Math.min(1,(n-t0)/900),e=1-Math.pow(1-p,3);t.setRadius(r0+(r-r0)*e);if(p<1)requestAnimationFrame(st);else t.setStyle({weight:2,dashArray:'2 6',opacity:.9})};requestAnimationFrame(st)}
+const cSetRad=i=>{cRadI=i;const s=$('cRad');if(s)s.value=i;document.querySelectorAll('#lv3 .tks button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.ri==i)));cDecDraw();renderCan();cRing(true);
+  const r=cStops()[i]*1.15,dy=r/111,dx=r/(111*Math.cos(cArea.lat*Math.PI/180));try{if(LC.getSize().x>0)LC.flyToBounds([[cArea.lat-dy,cArea.lng-dx],[cArea.lat+dy,cArea.lng+dx]],{duration:RM?0:.8})}catch(e){}};
+// details on hover or tap, for every figure in the levels
+function cPop(r){const k=r.dataset.pi,[Q1,Q2]=cP||[0,0],A=cP&&cAt(Q1),B=cP&&cAt(Q2),ring=`${esc(cName())}, ${cR} km ring`;
+  if(k=='t1'||k=='t2'){const S=k=='t1'?A:B,Q=k=='t1'?Q1:Q2;return [`<div class="h">${qFull(Q)}</div><div class="p">${ring} · our sales of all brands, 3 months · ${k=='t2'?'compared with '+qLab(Q1):'the year-earlier quarter'}</div><table class="tbl"><tr><th></th><th>Sales</th><th>Stores</th></tr><tr><td>General trade</td><td>${fmt(S.g.v)}</td><td>${S.g.n.toLocaleString('en-IN')}</td></tr><tr><td>Modern trade</td><td>${fmt(S.m.v)}</td><td>${S.m.n}</td></tr><tr><td>Quick commerce</td><td>${fmt(S.q.v)}</td><td>${S.q.n}</td></tr></table>`]}
+  if(k=='ff')return [`<div class="h">From the field</div><div class="p">What salesmen in this catchment said, never one name</div>`+(cL2.refs||[]).map(o=>`<blockquote class="fq"><p>“${esc(o.t)}”</p><cite>${mLab2(o.m)}</cite></blockquote>`).join('')];
+  if(k=='exg'){const M=cModel(Q1,Q2);return [`<div class="h">Expected GT growth: ${rngTxt(M)}</div><div class="p" style="white-space:normal">What GT in this ring would have done from ${qLab(Q1)} to ${qLab(Q2)} going by the trend, had no new modern trade or quick commerce store opened. Gradient boosting model (XGBoost), trained on ${EXP?EXP.n_pairs:'600'} catchment-and-quarter pairs across all ${M.n} catchments; the range is the middle half of 20 versions of the model, each trained on resampled data. Its middle estimate: ${pct(M.a)}.</div>`]}
+  if(k=='exn')return [`<div class="h">Not modelled</div><div class="p" style="white-space:normal">Expected growth is modelled for GT, the channel that new stores can take sales from.</div>`];
+  if(k[0]=='r'&&k.length==2&&A){const c=k[1],nm={g:'General trade',m:'Modern trade',q:'Quick commerce',t:'All channels'}[c];
+    const v1=c=='t'?A.g.v+A.m.v+A.q.v:A[c].v,v2=c=='t'?B.g.v+B.m.v+B.q.v:B[c].v;
+    let u='';if(cCat!=null&&UN){const ch=c=='g'?[1]:c=='m'?[0]:c=='q'?[2]:[0,1,2],s=(Q,key)=>{let t=0;for(const h of ch)for(let m=Q*3;m<=Q*3+2;m++)t+=UN[key][cCat][h][m];return t};
+      u=`<tr><td>Bar soap units</td><td>${Math.round(s(Q1,'u')).toLocaleString('en-IN')}</td><td>${Math.round(s(Q2,'u')).toLocaleString('en-IN')}</td></tr><tr><td>Bar soap kg</td><td>${Math.round(s(Q1,'kg')).toLocaleString('en-IN')}</td><td>${Math.round(s(Q2,'kg')).toLocaleString('en-IN')}</td></tr>`}
+    return [`<div class="h">${nm}</div><div class="p">${ring} · 3 months · ${qLab(Q2)} against ${qLab(Q1)}</div><table class="tbl"><tr><th></th><th>${qLab(Q1)}</th><th>${qLab(Q2)}</th></tr><tr><td>Sales</td><td>${fmt(v1)}</td><td>${fmt(v2)}</td></tr>${u}</table>`]}
+  if(k[0]=='q'&&cChart.D){const i=+k.slice(1),a=cChart.D.act[i],e=cChart.D.ex[i];return [`<div class="h">GT, ${qFull(a.q)}</div><div class="p">${ring} · our GT secondary sales, 3 months</div><table class="tbl"><tr><td>Actual</td><td>${fmt(a.v)}</td></tr><tr><td>Expected range, no new stores</td><td>${fmt(cChart.D.eL[i].v)} to ${fmt(cChart.D.eH[i].v)}</td></tr></table>`]}
+  if(k.startsWith('dr')||k[0]=='s'){const d=k.startsWith('dr')?cDecomp.all[+k.slice(2)]:cDecomp(cStops()[cRadI]);if(!d)return [''];
+    return [`<div class="h">${d.r} km around ${esc(cCat!=null?D.cat[cCat].a:'your point')}</div><div class="p">${qLab(Q2)} against ${qLab(Q1)}, ₹, 3 months</div><table class="tbl"><tr><td>Modern trade and quick commerce gain</td><td>${fz(d.G)}</td></tr><tr><td>Real new sales</td><td>${fz(d.real)}</td></tr><tr><td>Moved from our GT in the catchment</td><td>${fz(d.inC)}</td></tr><tr><td>Moved from GT in nearby areas</td><td>${d.r>cR?fz(d.nb):'–'}</td></tr><tr><td>All our sales in the ring</td><td>${fmt(d.tA)} → ${fmt(d.tB)}</td></tr></table>`]}
+  return ['']}
+function cRun(lv){if(!cArea)return;cRunId++;cResetLv();cGo(1,null,!!lv);if(lv>=2)cGo(2,null,true);if(lv>=3)cGo(3,null,true)}
+$('cRun').onclick=async e=>{if(!cArea)return;const b=e.currentTarget;b.disabled=true;await FX.fill(b,'shampoo');b.disabled=false;cRun()};
+$('cLv').addEventListener('click',async e=>{const d=e.target.closest('.dig');if(d){d.disabled=true;await FX.drop(d);cGo(+d.dataset.lv,d);return}
+  const u=e.target.closest('[data-u]');if(u&&!u.disabled){cUnits=u.dataset.u=='1';if(cUnits)await loadUnits().catch(()=>{cUnits=false});const keep3=cLv>=3;cGo(2,null,true);if(keep3){cLv=2;const b=$('lv2').querySelector('.dig');if(b)b.remove();cGo(3,null,true)}return}
+  const t=e.target.closest('[data-ri]');if(t&&$('lv3')){cSetRad(+t.dataset.ri)}});
+$('cLv').addEventListener('input',e=>{if(e.target.id=='cRad')cSetRad(+e.target.value)});
+popRows($('cLv'),cPop);
+$('cDraw').onclick=()=>{cRunId++;cDrawing=true;cCat=null;cArea=null;cP=null;cLayersClear();cResetLv();renderCan()};
+$('cReset').onclick=cClear;
+$('cP2').addEventListener('change',e=>{const q=+e.target.value;cP=[q-4,q];cStale();renderCan();if(!cLv)$('cLv').innerHTML=cHint()});
+$('cP1').addEventListener('change',e=>{cP=[+e.target.value,cP[1]];cStale();renderCan()});
+
+// ===== Sales: small sub-tabs inside the page =====
+let SUB='mix';
+const SUBS=[['mix','Channels',CICON[0]],['qtr','By quarter',IC.cart],['ba','GT per outlet',IC.kirana],['brand','Brands & SKUs',IC.soap],['share','Category share',IC.bottle]];
+$('sTabs').innerHTML=SUBS.map(([k,l,i])=>`<button role="tab" type="button" data-sub="${k}" aria-selected="${k==SUB}">${i}${l}</button>`).join('');
+const subApply=()=>{$('sales').classList.add('subon');document.querySelectorAll('#sales [data-sub]').forEach(el=>{if(el.closest('#sTabs'))return;el.hidden=!el.dataset.sub.split(' ').includes(SUB)});
+  document.querySelectorAll('#sTabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.sub==SUB)))};
+$('sTabs').addEventListener('click',e=>{const b=e.target.closest('button[data-sub]');if(!b||b.dataset.sub==SUB)return;SUB=b.dataset.sub;hidePop();subApply();
+  try{if(SUB=='qtr')sdQtr();else if(SUB=='ba')sdBA();else if(SUB=='mix')sdMix();else if(K)renderSales()}catch(x){console.warn(x)}});
+subApply();
+// ===== Maps: one view at a time, brand against premiumness first =====
+let MV='pv';
+const mvSet=v=>{MV=v;document.querySelectorAll('#map [data-mv]').forEach(el=>el.hidden=el.dataset.mv!=v);document.querySelectorAll('#mTog button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.m==v)));
+  if(TAB=='Map & catchments'){if(v=='cat'&&LM){LM.invalidateSize();try{renderMap()}catch(x){}}if(v=='pv'&&LP){LP.invalidateSize();pvDraw()}}};
+$('mTog').addEventListener('click',e=>{const b=e.target.closest('button[data-m]');if(b)mvSet(b.dataset.m)});
+mvSet('pv');
+// ===== Analyze: a price tag flips over to the verdict =====
+$('pvGo').onclick=async e=>{const b=e.currentTarget;b.disabled=true;await FX.tag(b);b.disabled=false;pvRun();const o=$('pvOut');if(o.scrollIntoView)o.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'})};
+// ===== tab bar: a trolley rolls under it to the new tab =====
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{const old=document.querySelector('nav button[aria-current=page]');go(b.dataset.t);FX.trolley(old,b)});
+// ===== Sales KPI tiles: barcode beam and count-up after a click =====
+{const f=sdSum;sdSum=function(){f.apply(this,arguments);if(fxRecent())FX.scan($('sdTiles'))}}
+
+const aWait=()=>`<p class="wait"><span class="wbot">${FX.bottle('dish',1)}</span>Working it out…</p>`;
 }
 </script>
